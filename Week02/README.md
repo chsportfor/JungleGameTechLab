@@ -20,7 +20,7 @@
 | 소스 | [`Engine/`](Engine) |
 | 솔루션 | `Engine/Week2.slnx` (Visual Studio 2022 17.13+ / 2026) |
 | 원본 팀 저장소 | https://github.com/2eelee/TechlabWeek2 |
-| 실행 파일 | [Release week02]({{REPO}}/releases/tag/week02) |
+| 실행 파일 | [Release week02](https://github.com/chsportfor/JungleGameTechLab/releases/tag/week02) |
 
 ## 핵심 키워드
 Vector · Matrix · Dot/Cross · Inverse · Model/View/Projection · Picking · Ray Casting · JSON Serialize · ImGui Property/Console

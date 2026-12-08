@@ -20,7 +20,7 @@
 | 솔루션 | `Engine/Project1.sln` (Visual Studio) |
 | 외부 의존성 | NuGet `directxtk_desktop_win10` — 솔루션 열면 패키지 복원 |
 | 원본 팀 저장소 | https://github.com/Hminnim/GameTechLabWeek1 |
-| 실행 파일 | [Release week01]({{REPO}}/releases/tag/week01) |
+| 실행 파일 | [Release week01](https://github.com/chsportfor/JungleGameTechLab/releases/tag/week01) |
 
 ## 핵심 키워드
 Win32 메시지 루프 · GetAsyncKeyState · 2D 충돌 · 게임 루프 · 사운드 출력

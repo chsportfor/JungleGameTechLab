@@ -23,7 +23,7 @@
 | 빌드 | `Engine/SlnGenerator.bat`(premake) → `Hitori.slnx`, vcpkg 매니페스트 |
 | 제외된 파일 | `Assets/Models`, `TestExport` (외부 모델·내보내기 사본) |
 | 원본 팀 저장소 | https://github.com/chsportfor/GameLabWeek10 |
-| 실행 파일 | [Release week10]({{REPO}}/releases/tag/week10) |
+| 실행 파일 | [Release week10](https://github.com/chsportfor/JungleGameTechLab/releases/tag/week10) |
 
 ## 핵심 키워드
 Weight · Bone · Root Bone · Influence · FBX · Reference Pose · Skinning · Hierarchy · Decal Volume · OBB · SAT · NDC · discard

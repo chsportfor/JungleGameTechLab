@@ -22,7 +22,7 @@
 | [Week 15](Week15) | The stage is set (Game Jam #4) | 자체 엔진으로 게임 완성 — *Junglefinder* | Kurisu |
 
 ## 실행 파일
-주차별 실행 가능한 빌드(에셋 포함)는 [Releases]({{REPO}}/releases)에 `weekNN` 태그로 올라가 있습니다. (Week 09는 별도 빌드 없음)
+주차별 실행 가능한 빌드(에셋 포함)는 [Releases](https://github.com/chsportfor/JungleGameTechLab/releases)에 `weekNN` 태그로 올라가 있습니다. (Week 09는 별도 빌드 없음)
 
 ## 이 저장소에서 뺀 것
 원본 팀 프로젝트와 비교해 아래 항목은 용량·라이선스 문제로 저장소에 넣지 않았습니다.

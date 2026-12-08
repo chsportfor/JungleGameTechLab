@@ -20,7 +20,7 @@
 | 외부 의존성 | PhysX 4.1, NvCloth 1.1.6 — 미리 빌드된 lib은 저장소에서 제외, `Engine/Setup` 참고해 직접 빌드 |
 | 제외된 파일 | `Assets/Models`, `Assets/FBX` (외부 모델·차량) |
 | 원본 팀 저장소 | https://github.com/grukall/Week13_Team7 |
-| 실행 파일 | [Release week13]({{REPO}}/releases/tag/week13) |
+| 실행 파일 | [Release week13](https://github.com/chsportfor/JungleGameTechLab/releases/tag/week13) |
 
 ## 핵심 키워드
 Degree of Freedom · Constraint · PxJoint 계열 · Physical Material · simulate · PVD · Character Controller · NvCloth · Depth of Field · Focal · Aperture

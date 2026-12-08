@@ -20,7 +20,7 @@
 | 솔루션 | `Engine/JungleEngine.sln` (EngineLib / EngineApp / UnitTest) |
 | 외부 의존성 | NuGet 패키지 — 솔루션 열면 복원 |
 | 원본 팀 저장소 | https://github.com/ksang9609/week3 |
-| 실행 파일 | [Release week03]({{REPO}}/releases/tag/week03) |
+| 실행 파일 | [Release week03](https://github.com/chsportfor/JungleGameTechLab/releases/tag/week03) |
 
 ## 핵심 키워드
 Screen-Aligned Quad · SubUV · Texture Atlas · Batch Rendering · World Grid · AABB · UUID · Left-handed Coordinate · RTTI · Name Sub-system

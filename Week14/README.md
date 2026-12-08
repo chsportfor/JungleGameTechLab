@@ -23,7 +23,7 @@
 | 외부 의존성 | PhysX · NvCloth · Recast 미리 빌드된 lib 중 1MB 이하만 포함, **FBX SDK 제외** — `Engine/Setup` 참고 |
 | 제외된 파일 | `DefaultProject/Content/FBX`, `DefaultProject/SourceArt` (외부 캐릭터·씬 모델) |
 | 원본 팀 저장소 | https://github.com/hhj-ini/WEEK14_TEAM6 |
-| 실행 파일 | [Release week14]({{REPO}}/releases/tag/week14) |
+| 실행 파일 | [Release week14](https://github.com/chsportfor/JungleGameTechLab/releases/tag/week14) |
 
 ## 핵심 키워드
 Heightmap · Heightfield Collision · Geomipmapping · Crack Stitching · Splat Map · Central Difference · Walkable Slope · NavMesh · A* · Funnel Algorithm · dtNavMeshQuery

@@ -19,7 +19,7 @@
 | 빌드 | `Engine/SlnGenerator.bat`(premake) → `Hitori.slnx` |
 | 제외된 파일 | `Assets/Models` (외부·팬메이드 모델) |
 | 원본 팀 저장소 | https://github.com/Seokwon-Park/Techlab4_Week05_Team5 |
-| 실행 파일 | [Release week05]({{REPO}}/releases/tag/week05) |
+| 실행 파일 | [Release week05](https://github.com/chsportfor/JungleGameTechLab/releases/tag/week05) |
 
 ## 핵심 키워드
 Frustum Culling · Scene Graph · SIMD · BVH · Octree · K-d tree · RAII · Performance Profiling · Sorting · Draw Call · Render State

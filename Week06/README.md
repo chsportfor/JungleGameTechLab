@@ -22,7 +22,7 @@
 | 빌드 | `Engine/SlnGenerator.bat`(premake) → `Hitori.slnx` |
 | 제외된 파일 | `Assets/Models` (외부·팬메이드 모델) |
 | 원본 팀 저장소 | https://github.com/Kimyoungkyun-jg/week6_team5 |
-| 실행 파일 | [Release week06]({{REPO}}/releases/tag/week06) |
+| 실행 파일 | [Release week06](https://github.com/chsportfor/JungleGameTechLab/releases/tag/week06) |
 
 ## 핵심 키워드
 Play In Editor · Tick · Begin/End Play · Object Duplication · Component Pattern · Sprite · Pixel Shader · Height Fog · Full Screen Quad · Post Process

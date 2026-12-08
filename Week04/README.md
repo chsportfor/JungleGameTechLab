@@ -20,7 +20,7 @@
 | 빌드 | `premake5.lua` → 프로젝트 생성 후 Visual Studio로 빌드 |
 | 제외된 파일 | 68MB 한글 폰트 아틀라스(`KoreanFullAtlas.uasset`) — 용량 문제로 저장소에서 제외, 실행 파일에는 포함 |
 | 원본 팀 저장소 | https://github.com/chsportfor/GameLabWeek4 |
-| 실행 파일 | [Release week04]({{REPO}}/releases/tag/week04) |
+| 실행 파일 | [Release week04](https://github.com/chsportfor/JungleGameTechLab/releases/tag/week04) |
 
 ## 핵심 키워드
 Raw/Cooked Data · StaticMesh · Material · Texture · RSSetViewports · Iterator · Wavefront OBJ · Parser · Serializer · Multiple Configuration

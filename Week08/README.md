@@ -22,7 +22,7 @@
 | 빌드 | `Engine/SlnGenerator.bat`(premake) → `Hitori.slnx` |
 | 제외된 파일 | `Assets/Models` (외부·팬메이드 모델) |
 | 원본 팀 저장소 | https://github.com/taehun01/techlab_week8 |
-| 실행 파일 | [Release week08]({{REPO}}/releases/tag/week08) |
+| 실행 파일 | [Release week08](https://github.com/chsportfor/JungleGameTechLab/releases/tag/week08) |
 
 ## 핵심 키워드
 Depth Buffer · Constant/Slope-Scaled Bias · Cube Map · PCF · PCSS · Umbra/Penumbra · Cascaded Shadow · Shadow Atlas · TextureCubeArray

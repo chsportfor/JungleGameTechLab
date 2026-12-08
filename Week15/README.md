@@ -22,7 +22,7 @@
 | 외부 의존성 | PhysX · NvCloth 미리 빌드된 lib 중 1MB 이하만 포함, **FBX SDK 제외** — `Engine/Setup` 참고 |
 | 제외된 파일 | `Content/Models`, `Content/FBX`, `EngineResources/Models`, 패키지 빌드, 1MB 넘는 `PhotoPuzzle` 베이크 데이터 |
 | 원본 팀 저장소 | https://github.com/taehun01/techlab_week15 |
-| 실행 파일 | [Release week15]({{REPO}}/releases/tag/week15) |
+| 실행 파일 | [Release week15](https://github.com/chsportfor/JungleGameTechLab/releases/tag/week15) |
 
 ## 핵심 키워드
 Lua Script · Sense of Hitting · Cut Scene

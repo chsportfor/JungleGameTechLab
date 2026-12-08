@@ -21,7 +21,7 @@
 | 외부 의존성 | **Autodesk FBX SDK** — 저장소에서 제외, 설치 후 `Source/ThirdParty/FBXSDK`에 배치 |
 | 제외된 파일 | `Assets/Models` (외부 모델) |
 | 원본 팀 저장소 | https://github.com/kimpro4214/Techlab4_Week12_Team5 |
-| 실행 파일 | [Release week12]({{REPO}}/releases/tag/week12) |
+| 실행 파일 | [Release week12](https://github.com/chsportfor/JungleGameTechLab/releases/tag/week12) |
 
 ## 핵심 키워드
 Module · Cascade · LifeTime · Payload · Dynamic Vertex Buffer · Sprite/Mesh Emitter · Blend State · Spawn/Kill · MiniDump · Symbol Server

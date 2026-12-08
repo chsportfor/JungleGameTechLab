@@ -20,7 +20,7 @@
 | 소스 | [`Engine/`](Engine) |
 | 빌드 | `Engine/GenerateProjects.bat`(premake) → `WEEK7TEAM5.slnx` |
 | 원본 팀 저장소 | https://github.com/rurain7763/WEEK7TEAM5 |
-| 실행 파일 | [Release week07]({{REPO}}/releases/tag/week07) |
+| 실행 파일 | [Release week07](https://github.com/chsportfor/JungleGameTechLab/releases/tag/week07) |
 
 ## 핵심 키워드
 Uber Shader · Preprocessor Definition · Cone · Radius · Saturate · Normal Map · Tangent Space · Tile-based Culling · Intensity
