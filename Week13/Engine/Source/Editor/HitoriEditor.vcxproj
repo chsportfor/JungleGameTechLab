@@ -1,0 +1,636 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Shipping|x64">
+      <Configuration>Shipping</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="ObjViewer|x64">
+      <Configuration>ObjViewer</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="DebugPublishSymbols|x64">
+      <Configuration>DebugPublishSymbols</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="ReleasePublishSymbols|x64">
+      <Configuration>ReleasePublishSymbols</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{FBEE0E97-E751-9E3B-90D7-D6F17C196ABE}</ProjectGuid>
+    <IgnoreWarnCompileDuplicatedFilename>true</IgnoreWarnCompileDuplicatedFilename>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>HitoriEditor</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ObjViewer|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='DebugPublishSymbols|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ReleasePublishSymbols|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="../../Build/PhysX/PhysXOptions.props" />
+  </ImportGroup>
+  <Import Project="../../Setup/PhysXBuild.props" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" />
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="../../Build/PhysX/PhysXOptions.props" />
+  </ImportGroup>
+  <Import Project="../../Setup/PhysXBuild.props" Condition="'$(Configuration)|$(Platform)'=='Release|x64'" />
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='ObjViewer|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='DebugPublishSymbols|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='ReleasePublishSymbols|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>$(ProjectDir)..\..\Build\Bin\Debug-windows-x86_64\</OutDir>
+    <IntDir>$(ProjectDir)..\..\Build\Intermediate\Debug-windows-x86_64\Debug\HitoriEditor\</IntDir>
+    <TargetName>HitoriEditor</TargetName>
+    <TargetExt>.exe</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+    <OutDir>$(ProjectDir)..\..\Build\Bin\Release-windows-x86_64\</OutDir>
+    <IntDir>$(ProjectDir)..\..\Build\Intermediate\Release-windows-x86_64\Release\HitoriEditor\</IntDir>
+    <TargetName>HitoriEditor</TargetName>
+    <TargetExt>.exe</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">
+    <LinkIncremental>false</LinkIncremental>
+    <OutDir>$(ProjectDir)..\..\Build\Bin\Shipping-windows-x86_64\</OutDir>
+    <IntDir>$(ProjectDir)..\..\Build\Intermediate\Shipping-windows-x86_64\Shipping\HitoriEditor\</IntDir>
+    <TargetName>HitoriEditor</TargetName>
+    <TargetExt>.exe</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ObjViewer|x64'">
+    <LinkIncremental>false</LinkIncremental>
+    <OutDir>$(ProjectDir)..\..\Build\Bin\ObjViewer-windows-x86_64\</OutDir>
+    <IntDir>$(ProjectDir)..\..\Build\Intermediate\ObjViewer-windows-x86_64\ObjViewer\HitoriEditor\</IntDir>
+    <TargetName>ObjViewer</TargetName>
+    <TargetExt>.exe</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='DebugPublishSymbols|x64'">
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>$(ProjectDir)..\..\Build\Bin\DebugPublishSymbols-windows-x86_64\</OutDir>
+    <IntDir>$(ProjectDir)..\..\Build\Intermediate\DebugPublishSymbols-windows-x86_64\DebugPublishSymbols\HitoriEditor\</IntDir>
+    <TargetName>HitoriEditor</TargetName>
+    <TargetExt>.exe</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ReleasePublishSymbols|x64'">
+    <LinkIncremental>false</LinkIncremental>
+    <OutDir>$(ProjectDir)..\..\Build\Bin\ReleasePublishSymbols-windows-x86_64\</OutDir>
+    <IntDir>$(ProjectDir)..\..\Build\Intermediate\ReleasePublishSymbols-windows-x86_64\ReleasePublishSymbols\HitoriEditor\</IntDir>
+    <TargetName>HitoriEditor</TargetName>
+    <TargetExt>.exe</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>EnginePCH.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_DEBUG;$(HitoriDebugDefine);$(HitoriPhysXDefines);FBXSDK_SHARED;NV_CLOTH_IMPORT=;NV_CLOTH_ENABLE_CUDA=1;NV_CLOTH_ENABLE_DX11=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\..\Intermediate\PhysX-4.1\physx\include;..\..\Intermediate\PhysX-4.1\pxshared\include;C:\Program Files\Autodesk\FBX\FBX SDK\2020.3.11\include;..;..\Runtime;..\Programs;..\..\Intermediate\Generated\Runtime;..\..\Intermediate\Generated\Editor;..\ThirdParty\ImGui;..\ThirdParty\ImGui\backends;..\ThirdParty\ImGuiNodeEditor;..\ThirdParty\stb;..\ThirdParty\json;..\ThirdParty\lua\src;..\ThirdParty\sol2\include;..\ThirdParty\nanosvg;..\ThirdParty\NvCloth\NvCloth\include;..\ThirdParty\NvCloth\NvCloth\extensions\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+      <MinimalRebuild>false</MinimalRebuild>
+      <RuntimeLibrary>$(HitoriDebugRuntime)</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_DEBUG;$(HitoriDebugDefine);$(HitoriPhysXDefines);FBXSDK_SHARED;NV_CLOTH_IMPORT=;NV_CLOTH_ENABLE_CUDA=1;NV_CLOTH_ENABLE_DX11=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\..\Intermediate\PhysX-4.1\physx\include;..\..\Intermediate\PhysX-4.1\pxshared\include;C:\Program Files\Autodesk\FBX\FBX SDK\2020.3.11\include;..;..\Runtime;..\Programs;..\..\Intermediate\Generated\Runtime;..\..\Intermediate\Generated\Editor;..\ThirdParty\ImGui;..\ThirdParty\ImGui\backends;..\ThirdParty\ImGuiNodeEditor;..\ThirdParty\stb;..\ThirdParty\json;..\ThirdParty\lua\src;..\ThirdParty\sol2\include;..\ThirdParty\nanosvg;..\ThirdParty\NvCloth\NvCloth\include;..\ThirdParty\NvCloth\NvCloth\extensions\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>PhysXExtensions_static_64.lib;PhysXPvdSDK_static_64.lib;PhysXVehicle_static_64.lib;PhysX_64.lib;PhysXFoundation_64.lib;PhysXCommon_64.lib;PhysXCooking_64.lib;libfbxsdk.lib;cuda.lib;delayimp.lib;d3d11.lib;dxgi.lib;dxguid.lib;d3dcompiler.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>..\..\Intermediate\PhysX-4.1\physx\bin\win.x86_64.vc142.md\$(HitoriPhysXDebug);C:\Program Files\Autodesk\FBX\FBX SDK\2020.3.11\lib\x64\$(HitoriDebugFbx);C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v10.0\lib\x64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>/DELAYLOAD:nvcuda.dll /WHOLEARCHIVE:HitoriEngine %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+    <Manifest>
+      <AdditionalManifestFiles>../Runtime/Launch/HitoriApp.manifest;%(AdditionalManifestFiles)</AdditionalManifestFiles>
+    </Manifest>
+    <PreBuildEvent>
+      <Command>"$(SolutionDir)/Build/Bin/Debug-windows-x86_64/HitoriHeaderTool.exe" Editor "$(SolutionDir)/Intermediate/Generated/Editor" "$(SolutionDir)/Source/Editor" "$(SolutionDir)/Source/Programs/ObjViewer" "$(SolutionDir)/Source/Programs/Benchmark"</Command>
+    </PreBuildEvent>
+    <PostBuildEvent>
+      <Command>copy /B /Y "$(SolutionDir)\Intermediate\PhysX-4.1\physx\bin\win.x86_64.vc142.md\$(HitoriPhysXDebug)\PhysX_64.dll" "..\..\Build\Bin\Debug-windows-x86_64" || exit 1
+copy /B /Y "$(SolutionDir)\Intermediate\PhysX-4.1\physx\bin\win.x86_64.vc142.md\$(HitoriPhysXDebug)\PhysXFoundation_64.dll" "..\..\Build\Bin\Debug-windows-x86_64" || exit 1
+copy /B /Y "$(SolutionDir)\Intermediate\PhysX-4.1\physx\bin\win.x86_64.vc142.md\$(HitoriPhysXDebug)\PhysXCommon_64.dll" "..\..\Build\Bin\Debug-windows-x86_64" || exit 1
+copy /B /Y "$(SolutionDir)\Intermediate\PhysX-4.1\physx\bin\win.x86_64.vc142.md\$(HitoriPhysXDebug)\PhysXCooking_64.dll" "..\..\Build\Bin\Debug-windows-x86_64" || exit 1
+copy /B /Y "C:\Program Files\Autodesk\FBX\FBX SDK\2020.3.11\lib\x64\$(HitoriDebugFbx)\libfbxsdk.dll" "..\..\Build\Bin\Debug-windows-x86_64"</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>EnginePCH.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_RELEASE;NDEBUG;$(HitoriPhysXDefines);FBXSDK_SHARED;NV_CLOTH_IMPORT=;NV_CLOTH_ENABLE_CUDA=1;NV_CLOTH_ENABLE_DX11=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\..\Intermediate\PhysX-4.1\physx\include;..\..\Intermediate\PhysX-4.1\pxshared\include;C:\Program Files\Autodesk\FBX\FBX SDK\2020.3.11\include;..;..\Runtime;..\Programs;..\..\Intermediate\Generated\Runtime;..\..\Intermediate\Generated\Editor;..\ThirdParty\ImGui;..\ThirdParty\ImGui\backends;..\ThirdParty\ImGuiNodeEditor;..\ThirdParty\stb;..\ThirdParty\json;..\ThirdParty\lua\src;..\ThirdParty\sol2\include;..\ThirdParty\nanosvg;..\ThirdParty\NvCloth\NvCloth\include;..\ThirdParty\NvCloth\NvCloth\extensions\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Full</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_RELEASE;NDEBUG;$(HitoriPhysXDefines);FBXSDK_SHARED;NV_CLOTH_IMPORT=;NV_CLOTH_ENABLE_CUDA=1;NV_CLOTH_ENABLE_DX11=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\..\Intermediate\PhysX-4.1\physx\include;..\..\Intermediate\PhysX-4.1\pxshared\include;C:\Program Files\Autodesk\FBX\FBX SDK\2020.3.11\include;..;..\Runtime;..\Programs;..\..\Intermediate\Generated\Runtime;..\..\Intermediate\Generated\Editor;..\ThirdParty\ImGui;..\ThirdParty\ImGui\backends;..\ThirdParty\ImGuiNodeEditor;..\ThirdParty\stb;..\ThirdParty\json;..\ThirdParty\lua\src;..\ThirdParty\sol2\include;..\ThirdParty\nanosvg;..\ThirdParty\NvCloth\NvCloth\include;..\ThirdParty\NvCloth\NvCloth\extensions\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <AdditionalDependencies>PhysXExtensions_static_64.lib;PhysXPvdSDK_static_64.lib;PhysXVehicle_static_64.lib;PhysX_64.lib;PhysXFoundation_64.lib;PhysXCommon_64.lib;PhysXCooking_64.lib;libfbxsdk.lib;cuda.lib;delayimp.lib;d3d11.lib;dxgi.lib;dxguid.lib;d3dcompiler.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>..\..\Intermediate\PhysX-4.1\physx\bin\win.x86_64.vc142.md\$(HitoriPhysXRelease);C:\Program Files\Autodesk\FBX\FBX SDK\2020.3.11\lib\x64\release;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v10.0\lib\x64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>/DELAYLOAD:nvcuda.dll /WHOLEARCHIVE:HitoriEngine %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+    <Manifest>
+      <AdditionalManifestFiles>../Runtime/Launch/HitoriApp.manifest;%(AdditionalManifestFiles)</AdditionalManifestFiles>
+    </Manifest>
+    <PreBuildEvent>
+      <Command>"$(SolutionDir)/Build/Bin/Release-windows-x86_64/HitoriHeaderTool.exe" Editor "$(SolutionDir)/Intermediate/Generated/Editor" "$(SolutionDir)/Source/Editor" "$(SolutionDir)/Source/Programs/ObjViewer" "$(SolutionDir)/Source/Programs/Benchmark"</Command>
+    </PreBuildEvent>
+    <PostBuildEvent>
+      <Command>copy /B /Y "$(SolutionDir)\Intermediate\PhysX-4.1\physx\bin\win.x86_64.vc142.md\$(HitoriPhysXRelease)\PhysX_64.dll" "..\..\Build\Bin\Release-windows-x86_64" || exit 1
+copy /B /Y "$(SolutionDir)\Intermediate\PhysX-4.1\physx\bin\win.x86_64.vc142.md\$(HitoriPhysXRelease)\PhysXFoundation_64.dll" "..\..\Build\Bin\Release-windows-x86_64" || exit 1
+copy /B /Y "$(SolutionDir)\Intermediate\PhysX-4.1\physx\bin\win.x86_64.vc142.md\$(HitoriPhysXRelease)\PhysXCommon_64.dll" "..\..\Build\Bin\Release-windows-x86_64" || exit 1
+copy /B /Y "$(SolutionDir)\Intermediate\PhysX-4.1\physx\bin\win.x86_64.vc142.md\$(HitoriPhysXRelease)\PhysXCooking_64.dll" "..\..\Build\Bin\Release-windows-x86_64" || exit 1
+copy /B /Y "C:\Program Files\Autodesk\FBX\FBX SDK\2020.3.11\lib\x64\release\libfbxsdk.dll" "..\..\Build\Bin\Release-windows-x86_64"</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>EnginePCH.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_RELEASE;ENGINE_SHIPPING;NDEBUG;PX_SUPPORT_PVD=0;FBXSDK_SHARED;NV_CLOTH_IMPORT=;NV_CLOTH_ENABLE_CUDA=1;NV_CLOTH_ENABLE_DX11=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\..\Intermediate\PhysX-4.1\physx\include;..\..\Intermediate\PhysX-4.1\pxshared\include;C:\Program Files\Autodesk\FBX\FBX SDK\2020.3.11\include;..;..\Runtime;..\Programs;..\..\Intermediate\Generated\Runtime;..\..\Intermediate\Generated\Editor;..\ThirdParty\ImGui;..\ThirdParty\ImGui\backends;..\ThirdParty\ImGuiNodeEditor;..\ThirdParty\stb;..\ThirdParty\json;..\ThirdParty\lua\src;..\ThirdParty\sol2\include;..\ThirdParty\nanosvg;..\ThirdParty\NvCloth\NvCloth\include;..\ThirdParty\NvCloth\NvCloth\extensions\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_RELEASE;ENGINE_SHIPPING;NDEBUG;PX_SUPPORT_PVD=0;FBXSDK_SHARED;NV_CLOTH_IMPORT=;NV_CLOTH_ENABLE_CUDA=1;NV_CLOTH_ENABLE_DX11=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\..\Intermediate\PhysX-4.1\physx\include;..\..\Intermediate\PhysX-4.1\pxshared\include;C:\Program Files\Autodesk\FBX\FBX SDK\2020.3.11\include;..;..\Runtime;..\Programs;..\..\Intermediate\Generated\Runtime;..\..\Intermediate\Generated\Editor;..\ThirdParty\ImGui;..\ThirdParty\ImGui\backends;..\ThirdParty\ImGuiNodeEditor;..\ThirdParty\stb;..\ThirdParty\json;..\ThirdParty\lua\src;..\ThirdParty\sol2\include;..\ThirdParty\nanosvg;..\ThirdParty\NvCloth\NvCloth\include;..\ThirdParty\NvCloth\NvCloth\extensions\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <AdditionalDependencies>PhysXExtensions_static_64.lib;PhysXPvdSDK_static_64.lib;PhysXVehicle_static_64.lib;PhysX_64.lib;PhysXFoundation_64.lib;PhysXCommon_64.lib;PhysXCooking_64.lib;libfbxsdk.lib;cuda.lib;delayimp.lib;d3d11.lib;dxgi.lib;dxguid.lib;d3dcompiler.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>..\..\Intermediate\PhysX-4.1\physx\bin\win.x86_64.vc142.md\release;C:\Program Files\Autodesk\FBX\FBX SDK\2020.3.11\lib\x64\release;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v10.0\lib\x64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>/DELAYLOAD:nvcuda.dll /WHOLEARCHIVE:HitoriEngine %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+    <Manifest>
+      <AdditionalManifestFiles>../Runtime/Launch/HitoriApp.manifest;%(AdditionalManifestFiles)</AdditionalManifestFiles>
+    </Manifest>
+    <PreBuildEvent>
+      <Command>"$(SolutionDir)/Build/Bin/Shipping-windows-x86_64/HitoriHeaderTool.exe" Editor "$(SolutionDir)/Intermediate/Generated/Editor" "$(SolutionDir)/Source/Editor" "$(SolutionDir)/Source/Programs/ObjViewer" "$(SolutionDir)/Source/Programs/Benchmark"</Command>
+    </PreBuildEvent>
+    <PostBuildEvent>
+      <Command>copy /B /Y "$(SolutionDir)\Intermediate\PhysX-4.1\physx\bin\win.x86_64.vc142.md\release\PhysX_64.dll" "..\..\Build\Bin\Shipping-windows-x86_64" || exit 1
+copy /B /Y "$(SolutionDir)\Intermediate\PhysX-4.1\physx\bin\win.x86_64.vc142.md\release\PhysXFoundation_64.dll" "..\..\Build\Bin\Shipping-windows-x86_64" || exit 1
+copy /B /Y "$(SolutionDir)\Intermediate\PhysX-4.1\physx\bin\win.x86_64.vc142.md\release\PhysXCommon_64.dll" "..\..\Build\Bin\Shipping-windows-x86_64" || exit 1
+copy /B /Y "$(SolutionDir)\Intermediate\PhysX-4.1\physx\bin\win.x86_64.vc142.md\release\PhysXCooking_64.dll" "..\..\Build\Bin\Shipping-windows-x86_64" || exit 1
+copy /B /Y "C:\Program Files\Autodesk\FBX\FBX SDK\2020.3.11\lib\x64\release\libfbxsdk.dll" "..\..\Build\Bin\Shipping-windows-x86_64"</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='ObjViewer|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>EnginePCH.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_RELEASE;NDEBUG;OBJ_VIEWER;PX_SUPPORT_PVD=0;FBXSDK_SHARED;NV_CLOTH_IMPORT=;NV_CLOTH_ENABLE_CUDA=1;NV_CLOTH_ENABLE_DX11=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\..\Intermediate\PhysX-4.1\physx\include;..\..\Intermediate\PhysX-4.1\pxshared\include;C:\Program Files\Autodesk\FBX\FBX SDK\2020.3.11\include;..;..\Runtime;..\Programs;..\..\Intermediate\Generated\Runtime;..\..\Intermediate\Generated\Editor;..\ThirdParty\ImGui;..\ThirdParty\ImGui\backends;..\ThirdParty\ImGuiNodeEditor;..\ThirdParty\stb;..\ThirdParty\json;..\ThirdParty\lua\src;..\ThirdParty\sol2\include;..\ThirdParty\nanosvg;..\ThirdParty\NvCloth\NvCloth\include;..\ThirdParty\NvCloth\NvCloth\extensions\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Full</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_RELEASE;NDEBUG;OBJ_VIEWER;PX_SUPPORT_PVD=0;FBXSDK_SHARED;NV_CLOTH_IMPORT=;NV_CLOTH_ENABLE_CUDA=1;NV_CLOTH_ENABLE_DX11=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\..\Intermediate\PhysX-4.1\physx\include;..\..\Intermediate\PhysX-4.1\pxshared\include;C:\Program Files\Autodesk\FBX\FBX SDK\2020.3.11\include;..;..\Runtime;..\Programs;..\..\Intermediate\Generated\Runtime;..\..\Intermediate\Generated\Editor;..\ThirdParty\ImGui;..\ThirdParty\ImGui\backends;..\ThirdParty\ImGuiNodeEditor;..\ThirdParty\stb;..\ThirdParty\json;..\ThirdParty\lua\src;..\ThirdParty\sol2\include;..\ThirdParty\nanosvg;..\ThirdParty\NvCloth\NvCloth\include;..\ThirdParty\NvCloth\NvCloth\extensions\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <AdditionalDependencies>PhysXExtensions_static_64.lib;PhysXPvdSDK_static_64.lib;PhysXVehicle_static_64.lib;PhysX_64.lib;PhysXFoundation_64.lib;PhysXCommon_64.lib;PhysXCooking_64.lib;libfbxsdk.lib;cuda.lib;delayimp.lib;d3d11.lib;dxgi.lib;dxguid.lib;d3dcompiler.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>..\..\Intermediate\PhysX-4.1\physx\bin\win.x86_64.vc142.md\release;C:\Program Files\Autodesk\FBX\FBX SDK\2020.3.11\lib\x64\release;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v10.0\lib\x64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>/DELAYLOAD:nvcuda.dll /WHOLEARCHIVE:HitoriEngine %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+    <Manifest>
+      <AdditionalManifestFiles>../Runtime/Launch/HitoriApp.manifest;%(AdditionalManifestFiles)</AdditionalManifestFiles>
+    </Manifest>
+    <PreBuildEvent>
+      <Command>"$(SolutionDir)/Build/Bin/ObjViewer-windows-x86_64/HitoriHeaderTool.exe" Editor "$(SolutionDir)/Intermediate/Generated/Editor" "$(SolutionDir)/Source/Editor" "$(SolutionDir)/Source/Programs/ObjViewer" "$(SolutionDir)/Source/Programs/Benchmark"</Command>
+    </PreBuildEvent>
+    <PostBuildEvent>
+      <Command>copy /B /Y "$(SolutionDir)\Intermediate\PhysX-4.1\physx\bin\win.x86_64.vc142.md\release\PhysX_64.dll" "..\..\Build\Bin\ObjViewer-windows-x86_64" || exit 1
+copy /B /Y "$(SolutionDir)\Intermediate\PhysX-4.1\physx\bin\win.x86_64.vc142.md\release\PhysXFoundation_64.dll" "..\..\Build\Bin\ObjViewer-windows-x86_64" || exit 1
+copy /B /Y "$(SolutionDir)\Intermediate\PhysX-4.1\physx\bin\win.x86_64.vc142.md\release\PhysXCommon_64.dll" "..\..\Build\Bin\ObjViewer-windows-x86_64" || exit 1
+copy /B /Y "$(SolutionDir)\Intermediate\PhysX-4.1\physx\bin\win.x86_64.vc142.md\release\PhysXCooking_64.dll" "..\..\Build\Bin\ObjViewer-windows-x86_64" || exit 1
+copy /B /Y "C:\Program Files\Autodesk\FBX\FBX SDK\2020.3.11\lib\x64\release\libfbxsdk.dll" "..\..\Build\Bin\ObjViewer-windows-x86_64"</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='DebugPublishSymbols|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>EnginePCH.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_DEBUG;_DEBUG;PX_DEBUG=1;PX_CHECKED=1;PX_SUPPORT_PVD=1;FBXSDK_SHARED;NV_CLOTH_IMPORT=;NV_CLOTH_ENABLE_CUDA=1;NV_CLOTH_ENABLE_DX11=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\..\Intermediate\PhysX-4.1\physx\include;..\..\Intermediate\PhysX-4.1\pxshared\include;C:\Program Files\Autodesk\FBX\FBX SDK\2020.3.11\include;..;..\Runtime;..\Programs;..\..\Intermediate\Generated\Runtime;..\..\Intermediate\Generated\Editor;..\ThirdParty\ImGui;..\ThirdParty\ImGui\backends;..\ThirdParty\ImGuiNodeEditor;..\ThirdParty\stb;..\ThirdParty\json;..\ThirdParty\lua\src;..\ThirdParty\sol2\include;..\ThirdParty\nanosvg;..\ThirdParty\NvCloth\NvCloth\include;..\ThirdParty\NvCloth\NvCloth\extensions\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+      <MinimalRebuild>false</MinimalRebuild>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_DEBUG;_DEBUG;PX_DEBUG=1;PX_CHECKED=1;PX_SUPPORT_PVD=1;FBXSDK_SHARED;NV_CLOTH_IMPORT=;NV_CLOTH_ENABLE_CUDA=1;NV_CLOTH_ENABLE_DX11=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\..\Intermediate\PhysX-4.1\physx\include;..\..\Intermediate\PhysX-4.1\pxshared\include;C:\Program Files\Autodesk\FBX\FBX SDK\2020.3.11\include;..;..\Runtime;..\Programs;..\..\Intermediate\Generated\Runtime;..\..\Intermediate\Generated\Editor;..\ThirdParty\ImGui;..\ThirdParty\ImGui\backends;..\ThirdParty\ImGuiNodeEditor;..\ThirdParty\stb;..\ThirdParty\json;..\ThirdParty\lua\src;..\ThirdParty\sol2\include;..\ThirdParty\nanosvg;..\ThirdParty\NvCloth\NvCloth\include;..\ThirdParty\NvCloth\NvCloth\extensions\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>PhysXExtensions_static_64.lib;PhysXPvdSDK_static_64.lib;PhysXVehicle_static_64.lib;PhysX_64.lib;PhysXFoundation_64.lib;PhysXCommon_64.lib;PhysXCooking_64.lib;libfbxsdk.lib;cuda.lib;delayimp.lib;d3d11.lib;dxgi.lib;dxguid.lib;d3dcompiler.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>..\..\Intermediate\PhysX-4.1\physx\bin\win.x86_64.vc142.md\debug;C:\Program Files\Autodesk\FBX\FBX SDK\2020.3.11\lib\x64\debug;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v10.0\lib\x64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>/DELAYLOAD:nvcuda.dll /WHOLEARCHIVE:HitoriEngine %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+    <Manifest>
+      <AdditionalManifestFiles>../Runtime/Launch/HitoriApp.manifest;%(AdditionalManifestFiles)</AdditionalManifestFiles>
+    </Manifest>
+    <PreBuildEvent>
+      <Command>"$(SolutionDir)/Build/Bin/DebugPublishSymbols-windows-x86_64/HitoriHeaderTool.exe" Editor "$(SolutionDir)/Intermediate/Generated/Editor" "$(SolutionDir)/Source/Editor" "$(SolutionDir)/Source/Programs/ObjViewer" "$(SolutionDir)/Source/Programs/Benchmark"</Command>
+    </PreBuildEvent>
+    <PostBuildEvent>
+      <Command>copy /B /Y "$(SolutionDir)\Intermediate\PhysX-4.1\physx\bin\win.x86_64.vc142.md\debug\PhysX_64.dll" "..\..\Build\Bin\DebugPublishSymbols-windows-x86_64" || exit 1
+copy /B /Y "$(SolutionDir)\Intermediate\PhysX-4.1\physx\bin\win.x86_64.vc142.md\debug\PhysXFoundation_64.dll" "..\..\Build\Bin\DebugPublishSymbols-windows-x86_64" || exit 1
+copy /B /Y "$(SolutionDir)\Intermediate\PhysX-4.1\physx\bin\win.x86_64.vc142.md\debug\PhysXCommon_64.dll" "..\..\Build\Bin\DebugPublishSymbols-windows-x86_64" || exit 1
+copy /B /Y "$(SolutionDir)\Intermediate\PhysX-4.1\physx\bin\win.x86_64.vc142.md\debug\PhysXCooking_64.dll" "..\..\Build\Bin\DebugPublishSymbols-windows-x86_64" || exit 1
+copy /B /Y "C:\Program Files\Autodesk\FBX\FBX SDK\2020.3.11\lib\x64\debug\libfbxsdk.dll" "..\..\Build\Bin\DebugPublishSymbols-windows-x86_64"
+call "$(SolutionDir)PublishSymbols.bat" "$(Configuration)" "Post-build" --no-pause</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='ReleasePublishSymbols|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>EnginePCH.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_RELEASE;NDEBUG;PX_SUPPORT_PVD=0;FBXSDK_SHARED;NV_CLOTH_IMPORT=;NV_CLOTH_ENABLE_CUDA=1;NV_CLOTH_ENABLE_DX11=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\..\Intermediate\PhysX-4.1\physx\include;..\..\Intermediate\PhysX-4.1\pxshared\include;C:\Program Files\Autodesk\FBX\FBX SDK\2020.3.11\include;..;..\Runtime;..\Programs;..\..\Intermediate\Generated\Runtime;..\..\Intermediate\Generated\Editor;..\ThirdParty\ImGui;..\ThirdParty\ImGui\backends;..\ThirdParty\ImGuiNodeEditor;..\ThirdParty\stb;..\ThirdParty\json;..\ThirdParty\lua\src;..\ThirdParty\sol2\include;..\ThirdParty\nanosvg;..\ThirdParty\NvCloth\NvCloth\include;..\ThirdParty\NvCloth\NvCloth\extensions\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Full</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_RELEASE;NDEBUG;PX_SUPPORT_PVD=0;FBXSDK_SHARED;NV_CLOTH_IMPORT=;NV_CLOTH_ENABLE_CUDA=1;NV_CLOTH_ENABLE_DX11=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\..\Intermediate\PhysX-4.1\physx\include;..\..\Intermediate\PhysX-4.1\pxshared\include;C:\Program Files\Autodesk\FBX\FBX SDK\2020.3.11\include;..;..\Runtime;..\Programs;..\..\Intermediate\Generated\Runtime;..\..\Intermediate\Generated\Editor;..\ThirdParty\ImGui;..\ThirdParty\ImGui\backends;..\ThirdParty\ImGuiNodeEditor;..\ThirdParty\stb;..\ThirdParty\json;..\ThirdParty\lua\src;..\ThirdParty\sol2\include;..\ThirdParty\nanosvg;..\ThirdParty\NvCloth\NvCloth\include;..\ThirdParty\NvCloth\NvCloth\extensions\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <AdditionalDependencies>PhysXExtensions_static_64.lib;PhysXPvdSDK_static_64.lib;PhysXVehicle_static_64.lib;PhysX_64.lib;PhysXFoundation_64.lib;PhysXCommon_64.lib;PhysXCooking_64.lib;libfbxsdk.lib;cuda.lib;delayimp.lib;d3d11.lib;dxgi.lib;dxguid.lib;d3dcompiler.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>..\..\Intermediate\PhysX-4.1\physx\bin\win.x86_64.vc142.md\release;C:\Program Files\Autodesk\FBX\FBX SDK\2020.3.11\lib\x64\release;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v10.0\lib\x64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>/DELAYLOAD:nvcuda.dll /WHOLEARCHIVE:HitoriEngine %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+    <Manifest>
+      <AdditionalManifestFiles>../Runtime/Launch/HitoriApp.manifest;%(AdditionalManifestFiles)</AdditionalManifestFiles>
+    </Manifest>
+    <PreBuildEvent>
+      <Command>"$(SolutionDir)/Build/Bin/ReleasePublishSymbols-windows-x86_64/HitoriHeaderTool.exe" Editor "$(SolutionDir)/Intermediate/Generated/Editor" "$(SolutionDir)/Source/Editor" "$(SolutionDir)/Source/Programs/ObjViewer" "$(SolutionDir)/Source/Programs/Benchmark"</Command>
+    </PreBuildEvent>
+    <PostBuildEvent>
+      <Command>copy /B /Y "$(SolutionDir)\Intermediate\PhysX-4.1\physx\bin\win.x86_64.vc142.md\release\PhysX_64.dll" "..\..\Build\Bin\ReleasePublishSymbols-windows-x86_64" || exit 1
+copy /B /Y "$(SolutionDir)\Intermediate\PhysX-4.1\physx\bin\win.x86_64.vc142.md\release\PhysXFoundation_64.dll" "..\..\Build\Bin\ReleasePublishSymbols-windows-x86_64" || exit 1
+copy /B /Y "$(SolutionDir)\Intermediate\PhysX-4.1\physx\bin\win.x86_64.vc142.md\release\PhysXCommon_64.dll" "..\..\Build\Bin\ReleasePublishSymbols-windows-x86_64" || exit 1
+copy /B /Y "$(SolutionDir)\Intermediate\PhysX-4.1\physx\bin\win.x86_64.vc142.md\release\PhysXCooking_64.dll" "..\..\Build\Bin\ReleasePublishSymbols-windows-x86_64" || exit 1
+copy /B /Y "C:\Program Files\Autodesk\FBX\FBX SDK\2020.3.11\lib\x64\release\libfbxsdk.dll" "..\..\Build\Bin\ReleasePublishSymbols-windows-x86_64"
+call "$(SolutionDir)PublishSymbols.bat" "$(Configuration)" "Post-build" --no-pause</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="..\Programs\Benchmark\BenchmarkApp.h" />
+    <ClInclude Include="..\Programs\ObjViewer\ObjViewerApp.h" />
+    <ClInclude Include="AnimBlueprintEditor\AnimBlueprintAssetCreator.h" />
+    <ClInclude Include="AnimBlueprintEditor\AnimBlueprintEditor.h" />
+    <ClInclude Include="AnimBlueprintEditor\AnimBlueprintEditorTab.h" />
+    <ClInclude Include="AnimBlueprintEditor\Panels\AnimBlueprintDetailsPanel.h" />
+    <ClInclude Include="AnimBlueprintEditor\Panels\AnimBlueprintGraphPanel.h" />
+    <ClInclude Include="AnimSequenceEditor\AnimSequenceEditor.h" />
+    <ClInclude Include="AnimSequenceEditor\AnimSequenceEditorTab.h" />
+    <ClInclude Include="AnimSequenceEditor\Panels\AnimBrowserPanels.h" />
+    <ClInclude Include="AnimSequenceEditor\Panels\AnimSequenceDetailsPanel.h" />
+    <ClInclude Include="AnimSequenceEditor\Panels\AnimTimelinePanel.h" />
+    <ClInclude Include="Asset\FbxImporter\FbxImporter.h" />
+    <ClInclude Include="AssetEditor\AssetEditor.h" />
+    <ClInclude Include="AssetEditor\AssetEditorPanel.h" />
+    <ClInclude Include="AssetEditor\AssetEditorTab.h" />
+    <ClInclude Include="AssetEditor\DockedAssetEditorTab.h" />
+    <ClInclude Include="AssetEditor\EditorManager.h" />
+    <ClInclude Include="AssetEditor\FPreviewScene.h" />
+    <ClInclude Include="BlendSpaceEditor\BlendSpaceAssetCreator.h" />
+    <ClInclude Include="BlendSpaceEditor\BlendSpaceEditor.h" />
+    <ClInclude Include="BlendSpaceEditor\BlendSpaceEditorTab.h" />
+    <ClInclude Include="BlendSpaceEditor\Panels\BlendSpacePlayPanel.h" />
+    <ClInclude Include="ContentDrawer\ContentDrawerPanel.h" />
+    <ClInclude Include="Details\ClothDetails.h" />
+    <ClInclude Include="Details\DetailsPanel.h" />
+    <ClInclude Include="Details\PropertyEditor.h" />
+    <ClInclude Include="EditorControls\EditorControlsPanel.h" />
+    <ClInclude Include="EditorModeManager.h" />
+    <ClInclude Include="EditorUI\EditorCommand.h" />
+    <ClInclude Include="EditorUI\EditorIcons.h" />
+    <ClInclude Include="EditorUI\EditorPanel.h" />
+    <ClInclude Include="EditorUI\EditorTab.h" />
+    <ClInclude Include="EditorUI\EditorTabContainer.h" />
+    <ClInclude Include="EditorUI\EditorTitleBar.h" />
+    <ClInclude Include="EditorUI\ImGuiRenderer.h" />
+    <ClInclude Include="Gizmo\Gizmo.h" />
+    <ClInclude Include="Gizmo\GizmoRenderer.h" />
+    <ClInclude Include="HitoriEd\Editor.h" />
+    <ClInclude Include="HitoriEd\EditorDragDrop.h" />
+    <ClInclude Include="HitoriEd\EditorEngine.h" />
+    <ClInclude Include="HitoriEd\EditorFileUtils.h" />
+    <ClInclude Include="HitoriEd\GamePackager.h" />
+    <ClInclude Include="HitoriEd\PlayInEditorDataTypes.h" />
+    <ClInclude Include="LevelEditor\LevelEditorTab.h" />
+    <ClInclude Include="LevelEditor\LevelEditorToolbar.h" />
+    <ClInclude Include="LevelViewportLayout.h" />
+    <ClInclude Include="Outliner\OutlinerPanel.h" />
+    <ClInclude Include="OutputLog\OutputLogPanel.h" />
+    <ClInclude Include="ParticleEditor\Panels\ParticleEditorPanels.h" />
+    <ClInclude Include="ParticleEditor\ParticleSystemEditor.h" />
+    <ClInclude Include="ParticleEditor\ParticleSystemEditorTab.h" />
+    <ClInclude Include="PhysicsAssetEditor\Panels\PhysicsAssetConstraintsPanel.h" />
+    <ClInclude Include="PhysicsAssetEditor\Panels\PhysicsAssetDetailsPanel.h" />
+    <ClInclude Include="PhysicsAssetEditor\Panels\PhysicsAssetEditorPanel.h" />
+    <ClInclude Include="PhysicsAssetEditor\Panels\PhysicsAssetSettingsPanel.h" />
+    <ClInclude Include="PhysicsAssetEditor\Panels\PhysicsAssetSkeletonTreePanel.h" />
+    <ClInclude Include="PhysicsAssetEditor\Panels\PhysicsAssetToolPanel.h" />
+    <ClInclude Include="PhysicsAssetEditor\Panels\PhysicsAssetViewportPanel.h" />
+    <ClInclude Include="PhysicsAssetEditor\PhysicsAssetEditor.h" />
+    <ClInclude Include="PhysicsAssetEditor\PhysicsAssetEditorTab.h" />
+    <ClInclude Include="ProjectBrowser\ProjectBrowser.h" />
+    <ClInclude Include="Rendering\CascadeFloorRenderer.h" />
+    <ClInclude Include="Rendering\GridRenderer.h" />
+    <ClInclude Include="Rendering\OutLineRenderer.h" />
+    <ClInclude Include="Rendering\Outline.h" />
+    <ClInclude Include="Rendering\SceneDepthRenderer.h" />
+    <ClInclude Include="Selection.h" />
+    <ClInclude Include="Sequencer\SequencerPanel.h" />
+    <ClInclude Include="Settings\SettingsPanel.h" />
+    <ClInclude Include="SkeletalMeshEditor\Panels\BoneHierarchyPanel.h" />
+    <ClInclude Include="SkeletalMeshEditor\Panels\SkeletalMeshDetailsPanel.h" />
+    <ClInclude Include="SkeletalMeshEditor\Panels\SkeletalMeshEditorPanel.h" />
+    <ClInclude Include="SkeletalMeshEditor\Panels\SkeletalMeshInfoPanel.h" />
+    <ClInclude Include="SkeletalMeshEditor\Panels\SkeletalMeshSettingsPanel.h" />
+    <ClInclude Include="SkeletalMeshEditor\Panels\SkeletalMeshViewportPanel.h" />
+    <ClInclude Include="SkeletalMeshEditor\SkeletalMeshEditor.h" />
+    <ClInclude Include="SkeletalMeshEditor\SkeletalMeshEditorTab.h" />
+    <ClInclude Include="SkeletalPreviewEditor\SkeletalPreviewEditor.h" />
+    <ClInclude Include="SkeletalPreviewEditor\SkeletalPreviewViewportPanel.h" />
+    <ClInclude Include="StaticMeshEditor\Panels\StaticMeshDetailsPanel.h" />
+    <ClInclude Include="StaticMeshEditor\Panels\StaticMeshEditorPanel.h" />
+    <ClInclude Include="StaticMeshEditor\Panels\StaticMeshInfoPanel.h" />
+    <ClInclude Include="StaticMeshEditor\Panels\StaticMeshSettingsPanel.h" />
+    <ClInclude Include="StaticMeshEditor\Panels\StaticMeshViewportPanel.h" />
+    <ClInclude Include="StaticMeshEditor\StaticMeshEditor.h" />
+    <ClInclude Include="StaticMeshEditor\StaticMeshEditorTab.h" />
+    <ClInclude Include="UIEditor\Panels\UIEditorPanels.h" />
+    <ClInclude Include="UIEditor\UIEditor.h" />
+    <ClInclude Include="UIEditor\UIEditorTab.h" />
+    <ClInclude Include="UnrealWidgetFwd.h" />
+    <ClInclude Include="Viewports\EditorViewportClient.h" />
+    <ClInclude Include="Viewports\EditorViewportToolbar.h" />
+    <ClInclude Include="Viewports\LevelEditorViewport.h" />
+    <ClInclude Include="Viewports\ViewportsPanel.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\Programs\Benchmark\BenchmarkApp.cpp" />
+    <ClCompile Include="..\Programs\ObjViewer\ObjViewerApp.cpp" />
+    <ClCompile Include="AnimBlueprintEditor\AnimBlueprintAssetCreator.cpp" />
+    <ClCompile Include="AnimBlueprintEditor\AnimBlueprintEditor.cpp" />
+    <ClCompile Include="AnimBlueprintEditor\AnimBlueprintEditorTab.cpp" />
+    <ClCompile Include="AnimBlueprintEditor\Panels\AnimBlueprintDetailsPanel.cpp" />
+    <ClCompile Include="AnimBlueprintEditor\Panels\AnimBlueprintGraphPanel.cpp" />
+    <ClCompile Include="AnimSequenceEditor\AnimSequenceEditor.cpp" />
+    <ClCompile Include="AnimSequenceEditor\AnimSequenceEditorTab.cpp" />
+    <ClCompile Include="AnimSequenceEditor\Panels\AnimBrowserPanels.cpp" />
+    <ClCompile Include="AnimSequenceEditor\Panels\AnimSequenceDetailsPanel.cpp" />
+    <ClCompile Include="AnimSequenceEditor\Panels\AnimTimelinePanel.cpp" />
+    <ClCompile Include="Asset\FbxImporter\FbxImporter.cpp" />
+    <ClCompile Include="AssetEditor\AssetEditor.cpp" />
+    <ClCompile Include="AssetEditor\AssetEditorPanel.cpp" />
+    <ClCompile Include="AssetEditor\AssetEditorTab.cpp" />
+    <ClCompile Include="AssetEditor\DockedAssetEditorTab.cpp" />
+    <ClCompile Include="AssetEditor\EditorManager.cpp" />
+    <ClCompile Include="AssetEditor\FPreviewScene.cpp" />
+    <ClCompile Include="BlendSpaceEditor\BlendSpaceAssetCreator.cpp" />
+    <ClCompile Include="BlendSpaceEditor\BlendSpaceEditor.cpp" />
+    <ClCompile Include="BlendSpaceEditor\BlendSpaceEditorTab.cpp" />
+    <ClCompile Include="BlendSpaceEditor\Panels\BlendSpacePlayPanel.cpp" />
+    <ClCompile Include="ContentDrawer\ContentDrawerPanel.cpp" />
+    <ClCompile Include="Details\DetailsPanel.cpp" />
+    <ClCompile Include="EditorControls\EditorControlsPanel.cpp" />
+    <ClCompile Include="EditorEntryPoint.cpp" />
+    <ClCompile Include="EditorModeManager.cpp" />
+    <ClCompile Include="EditorPCH.cpp">
+      <PrecompiledHeader>Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="EditorUI\EditorCommand.cpp" />
+    <ClCompile Include="EditorUI\EditorIcons.cpp" />
+    <ClCompile Include="EditorUI\EditorTabContainer.cpp" />
+    <ClCompile Include="EditorUI\EditorTitleBar.cpp" />
+    <ClCompile Include="EditorUI\ImGuiRenderer.cpp" />
+    <ClCompile Include="Gizmo\Gizmo.cpp" />
+    <ClCompile Include="Gizmo\GizmoRenderer.cpp" />
+    <ClCompile Include="HitoriEd\EditorEngine.cpp" />
+    <ClCompile Include="HitoriEd\EditorFileUtils.cpp" />
+    <ClCompile Include="HitoriEd\GamePackager.cpp" />
+    <ClCompile Include="HitoriEd\PlayLevel.cpp" />
+    <ClCompile Include="LevelEditor\LevelEditorTab.cpp" />
+    <ClCompile Include="LevelEditor\LevelEditorToolbar.cpp" />
+    <ClCompile Include="Outliner\OutlinerPanel.cpp" />
+    <ClCompile Include="OutputLog\OutputLogPanel.cpp" />
+    <ClCompile Include="ParticleEditor\Panels\ParticleEditorPanels.cpp" />
+    <ClCompile Include="ParticleEditor\ParticleSystemEditor.cpp" />
+    <ClCompile Include="ParticleEditor\ParticleSystemEditorTab.cpp" />
+    <ClCompile Include="PhysicsAssetEditor\Panels\PhysicsAssetConstraintsPanel.cpp" />
+    <ClCompile Include="PhysicsAssetEditor\Panels\PhysicsAssetDetailsPanel.cpp" />
+    <ClCompile Include="PhysicsAssetEditor\Panels\PhysicsAssetEditorPanel.cpp" />
+    <ClCompile Include="PhysicsAssetEditor\Panels\PhysicsAssetSettingsPanel.cpp" />
+    <ClCompile Include="PhysicsAssetEditor\Panels\PhysicsAssetSkeletonTreePanel.cpp" />
+    <ClCompile Include="PhysicsAssetEditor\Panels\PhysicsAssetToolPanel.cpp" />
+    <ClCompile Include="PhysicsAssetEditor\Panels\PhysicsAssetViewportPanel.cpp" />
+    <ClCompile Include="PhysicsAssetEditor\PhysicsAssetEditor.cpp" />
+    <ClCompile Include="PhysicsAssetEditor\PhysicsAssetEditorTab.cpp" />
+    <ClCompile Include="ProjectBrowser\ProjectBrowser.cpp" />
+    <ClCompile Include="Rendering\CascadeFloorRenderer.cpp" />
+    <ClCompile Include="Rendering\GridRenderer.cpp" />
+    <ClCompile Include="Rendering\OutLineRenderer.cpp" />
+    <ClCompile Include="Rendering\SceneDepthRenderer.cpp" />
+    <ClCompile Include="Sequencer\SequencerPanel.cpp" />
+    <ClCompile Include="Settings\SettingsPanel.cpp" />
+    <ClCompile Include="SkeletalMeshEditor\Panels\BoneHierarchyPanel.cpp" />
+    <ClCompile Include="SkeletalMeshEditor\Panels\SkeletalMeshDetailsPanel.cpp" />
+    <ClCompile Include="SkeletalMeshEditor\Panels\SkeletalMeshEditorPanel.cpp" />
+    <ClCompile Include="SkeletalMeshEditor\Panels\SkeletalMeshInfoPanel.cpp" />
+    <ClCompile Include="SkeletalMeshEditor\Panels\SkeletalMeshSettingsPanel.cpp" />
+    <ClCompile Include="SkeletalMeshEditor\Panels\SkeletalMeshViewportPanel.cpp" />
+    <ClCompile Include="SkeletalMeshEditor\SkeletalMeshEditor.cpp" />
+    <ClCompile Include="SkeletalMeshEditor\SkeletalMeshEditorTab.cpp" />
+    <ClCompile Include="SkeletalPreviewEditor\SkeletalPreviewEditor.cpp" />
+    <ClCompile Include="SkeletalPreviewEditor\SkeletalPreviewViewportPanel.cpp" />
+    <ClCompile Include="StaticMeshEditor\Panels\StaticMeshDetailsPanel.cpp" />
+    <ClCompile Include="StaticMeshEditor\Panels\StaticMeshEditorPanel.cpp" />
+    <ClCompile Include="StaticMeshEditor\Panels\StaticMeshInfoPanel.cpp" />
+    <ClCompile Include="StaticMeshEditor\Panels\StaticMeshSettingsPanel.cpp" />
+    <ClCompile Include="StaticMeshEditor\Panels\StaticMeshViewportPanel.cpp" />
+    <ClCompile Include="StaticMeshEditor\StaticMeshEditor.cpp" />
+    <ClCompile Include="StaticMeshEditor\StaticMeshEditorTab.cpp" />
+    <ClCompile Include="UIEditor\Panels\UIEditorPanels.cpp" />
+    <ClCompile Include="UIEditor\UIEditor.cpp" />
+    <ClCompile Include="UIEditor\UIEditorTab.cpp" />
+    <ClCompile Include="Viewports\EditorViewportClient.cpp" />
+    <ClCompile Include="Viewports\EditorViewportToolbar.cpp" />
+    <ClCompile Include="Viewports\LevelEditorViewport.cpp" />
+    <ClCompile Include="Viewports\ViewportsPanel.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\Runtime\Launch\HitoriApp.manifest" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="EngineProject.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Runtime\HitoriEngine.vcxproj">
+      <Project>{4A9CC297-36FF-513C-DF84-8AF2CBC61DBF}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\ThirdParty\ImGui\ImGui.vcxproj">
+      <Project>{C0FF640D-2C14-8DBE-F595-301E616989EF}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\ThirdParty\lua\Lua.vcxproj">
+      <Project>{A705880B-130F-887C-9C8A-9E7C0893937C}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\ThirdParty\NvCloth\NvCloth.vcxproj">
+      <Project>{A3643890-0F44-B72B-185C-420284BA1D8D}</Project>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

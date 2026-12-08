@@ -1,0 +1,219 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Common">
+      <UniqueIdentifier>{8EEA3EAC-7A8C-6982-6347-7DD64F88F0D2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Depth">
+      <UniqueIdentifier>{7AD0060D-E6E4-2EBE-AF66-D21D1B3A2BEF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Editor">
+      <UniqueIdentifier>{8C1A20B0-78BC-4A86-6177-5EDA4DB8D1D6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Effects">
+      <UniqueIdentifier>{C5078FB8-31E7-0D54-3AFF-982AA65D74B5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Lighting">
+      <UniqueIdentifier>{5B1EC029-47EB-1A35-7004-09DD5C3050C3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="PostProcess">
+      <UniqueIdentifier>{4A4DE2DA-B602-5BD0-3FF7-54A7ABAB51D4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shadows">
+      <UniqueIdentifier>{1ED88DF2-8AB7-0C8E-93CF-9764FF2D73EF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Surface">
+      <UniqueIdentifier>{6E631512-DA42-94AD-E35A-1F844FB9FA0E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI">
+      <UniqueIdentifier>{83755900-6F01-880B-D8AF-880BC45A880B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Uncategorized">
+      <UniqueIdentifier>{998438ED-0545-B423-CE7F-FDA03AFFF8FF}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="..\..\EngineResources\Shaders\BillboardShader.hlsl">
+      <Filter>Effects</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\BoundingBoxShader.hlsl">
+      <Filter>Editor</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\CameraOverlay.hlsl">
+      <Filter>PostProcess</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\CascadeFloorShader.hlsl">
+      <Filter>Shadows</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\ClothPaintOverlay.hlsl">
+      <Filter>Uncategorized</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\DOFVisualize.hlsl">
+      <Filter>Uncategorized</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\DOF_Background.hlsl">
+      <Filter>Uncategorized</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\DOF_Finalize.hlsl">
+      <Filter>Uncategorized</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\DOF_Foreground.hlsl">
+      <Filter>Uncategorized</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\DecalShader.hlsl">
+      <Filter>Surface</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\DefaultShader.hlsl">
+      <Filter>Surface</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\DepthPrepass.hlsl">
+      <Filter>Depth</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\ExposureMeter.hlsl">
+      <Filter>Uncategorized</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\FxaaShader.hlsl">
+      <Filter>PostProcess</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\GizmoShader.hlsl">
+      <Filter>Editor</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\GridShader.hlsl">
+      <Filter>Editor</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\GridShaderBatch.hlsl">
+      <Filter>Editor</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\HeightFogShader.hlsl">
+      <Filter>PostProcess</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\LandscapeLODOverlay.hlsl">
+      <Filter>Uncategorized</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\LensFlareBlur.hlsl">
+      <Filter>Uncategorized</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\LensFlareBokeh.hlsl">
+      <Filter>Uncategorized</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\LensFlareBright.hlsl">
+      <Filter>Uncategorized</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\LensFlareComposite.hlsl">
+      <Filter>Uncategorized</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\LensFlareGhost.hlsl">
+      <Filter>Uncategorized</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\LightCullingDebug.hlsl">
+      <Filter>Lighting</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\MaterialOutline.hlsl">
+      <Filter>Uncategorized</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\OutlineShader.hlsl">
+      <Filter>PostProcess</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\ParticleSpriteShader.hlsl">
+      <Filter>Uncategorized</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\ParticleTrailShader.hlsl">
+      <Filter>Uncategorized</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\PhotoFilter.hlsl">
+      <Filter>Uncategorized</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\PhysicsBodyShader.hlsl">
+      <Filter>Uncategorized</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\PortalWindow.hlsl">
+      <Filter>Uncategorized</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\RewindVhs.hlsl">
+      <Filter>PostProcess</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\SceneDepthShader.hlsl">
+      <Filter>Depth</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\ShadowDepth.hlsl">
+      <Filter>Shadows</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\ShadowPreview.hlsl">
+      <Filter>Shadows</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\ShadowProjection.hlsl">
+      <Filter>Shadows</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\SkyboxShader.hlsl">
+      <Filter>Surface</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\StaticMeshTranslucentShader.hlsl">
+      <Filter>Surface</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\TextShader.hlsl">
+      <Filter>UI</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\ThumbnailCheckerShader.hlsl">
+      <Filter>Uncategorized</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\TileBasedLightCulling.hlsl">
+      <Filter>Lighting</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\ToneMapShader.hlsl">
+      <Filter>PostProcess</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\UIShader.hlsl">
+      <Filter>UI</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\EngineResources\Shaders\UberLit.hlsl">
+      <Filter>Surface</Filter>
+    </FxCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\..\EngineResources\Shaders\ColorSpace.hlsli">
+      <Filter>Common</Filter>
+    </None>
+    <None Include="..\..\EngineResources\Shaders\DOFCommon.hlsli">
+      <Filter>Common</Filter>
+    </None>
+    <None Include="..\..\EngineResources\Shaders\GpuSkinCommon.hlsli">
+      <Filter>Common</Filter>
+    </None>
+    <None Include="..\..\EngineResources\Shaders\LandscapeSplat.hlsli">
+      <Filter>Common</Filter>
+    </None>
+    <None Include="..\..\EngineResources\Shaders\LightCullingCommon.hlsli">
+      <Filter>Common</Filter>
+    </None>
+    <None Include="..\..\EngineResources\Shaders\LightData.hlsli">
+      <Filter>Common</Filter>
+    </None>
+    <None Include="..\..\EngineResources\Shaders\LightEvaluation.hlsli">
+      <Filter>Common</Filter>
+    </None>
+    <None Include="..\..\EngineResources\Shaders\LightGridCommon.hlsli">
+      <Filter>Common</Filter>
+    </None>
+    <None Include="..\..\EngineResources\Shaders\ParticleInstanceCommon.hlsli">
+      <Filter>Common</Filter>
+    </None>
+    <None Include="..\..\EngineResources\Shaders\PhotoStyle.hlsli">
+      <Filter>Common</Filter>
+    </None>
+    <None Include="..\..\EngineResources\Shaders\VF_GpuSkin.hlsli">
+      <Filter>Common</Filter>
+    </None>
+    <None Include="..\..\EngineResources\Shaders\VF_Landscape.hlsli">
+      <Filter>Common</Filter>
+    </None>
+    <None Include="..\..\EngineResources\Shaders\VF_Local.hlsli">
+      <Filter>Common</Filter>
+    </None>
+    <None Include="..\..\EngineResources\Shaders\VF_MeshParticle.hlsli">
+      <Filter>Common</Filter>
+    </None>
+    <None Include="..\..\EngineResources\Shaders\VertexFactory.hlsli">
+      <Filter>Common</Filter>
+    </None>
+  </ItemGroup>
+</Project>

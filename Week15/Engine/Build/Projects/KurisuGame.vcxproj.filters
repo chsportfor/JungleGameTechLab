@@ -1,0 +1,217 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Game">
+      <UniqueIdentifier>{7FA9857C-6BE0-860D-14CD-6C1000E3020F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game\Resources">
+      <UniqueIdentifier>{A9F90BE7-95C7-FFEC-7E5B-70136AC8DB51}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Gameplay">
+      <UniqueIdentifier>{D5936B32-C160-C63D-EA79-B4E5D6A5FBCB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Gameplay\Animation">
+      <UniqueIdentifier>{04DB3614-F0BE-F769-591F-F2BC4522E2EB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Gameplay\MainMenu">
+      <UniqueIdentifier>{5EA64223-CABC-40B9-1334-CCDA7F891141}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Gameplay\Moon">
+      <UniqueIdentifier>{BDE0F847-29A1-747E-F2DB-BDFB5E5BB95A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Gameplay\PhotoPuzzle">
+      <UniqueIdentifier>{B867D5C8-A4F6-5E92-4D15-738D39836F38}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Gameplay\Vehicle">
+      <UniqueIdentifier>{245A2DFD-1053-4C4F-3985-31D425DD2B5B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Runtime">
+      <UniqueIdentifier>{4995DAC4-B574-5960-BE8C-E4362AEBBFC1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Runtime\Launch">
+      <UniqueIdentifier>{B3329D15-9F00-911B-8894-014274016D80}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\Source\Gameplay\Animation\AnimNotifyState_AttackWindow.h">
+      <Filter>Gameplay\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Gameplay\Animation\KurisuAnimInstance.h">
+      <Filter>Gameplay\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Gameplay\Animation\MyAnimInstance.h">
+      <Filter>Gameplay\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Gameplay\EarthGameMode.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Gameplay\KurisuCharacter.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Gameplay\KurisuGameMode.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Gameplay\MainMenu\MainMenu.h">
+      <Filter>Gameplay\MainMenu</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Gameplay\Moon\MoonGameMode.h">
+      <Filter>Gameplay\Moon</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Gameplay\Moon\MoonPlayerController.h">
+      <Filter>Gameplay\Moon</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Gameplay\MyCharacter.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Gameplay\MyPlayerController.h">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Gameplay\PhotoPuzzle\CatActor.h">
+      <Filter>Gameplay\PhotoPuzzle</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Gameplay\PhotoPuzzle\PerspectivePhoto.h">
+      <Filter>Gameplay\PhotoPuzzle</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Gameplay\PhotoPuzzle\PerspectivePhotoMath.h">
+      <Filter>Gameplay\PhotoPuzzle</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoAsset.h">
+      <Filter>Gameplay\PhotoPuzzle</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoAudio.h">
+      <Filter>Gameplay\PhotoPuzzle</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoBackdropCapture.h">
+      <Filter>Gameplay\PhotoPuzzle</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoCaptureCamera.h">
+      <Filter>Gameplay\PhotoPuzzle</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoCaptureCameraMath.h">
+      <Filter>Gameplay\PhotoPuzzle</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoCuttableComponent.h">
+      <Filter>Gameplay\PhotoPuzzle</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoGameplayState.h">
+      <Filter>Gameplay\PhotoPuzzle</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoGimmicks.h">
+      <Filter>Gameplay\PhotoPuzzle</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoInteraction.h">
+      <Filter>Gameplay\PhotoPuzzle</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoPlacementSafety.h">
+      <Filter>Gameplay\PhotoPuzzle</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoProtection.h">
+      <Filter>Gameplay\PhotoPuzzle</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoPuzzle.h">
+      <Filter>Gameplay\PhotoPuzzle</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Gameplay\Vehicle\Rover.h">
+      <Filter>Gameplay\Vehicle</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\Source\Game\GameEntryPoint.cpp">
+      <Filter>Game</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Game\GamePCH.cpp">
+      <Filter>Game</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Gameplay\Animation\AnimNotifyState_AttackWindow.cpp">
+      <Filter>Gameplay\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Gameplay\Animation\KurisuAnimInstance.cpp">
+      <Filter>Gameplay\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Gameplay\Animation\MyAnimInstance.cpp">
+      <Filter>Gameplay\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Gameplay\EarthGameMode.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Gameplay\KurisuCharacter.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Gameplay\KurisuGameMode.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Gameplay\MainMenu\MainMenu.cpp">
+      <Filter>Gameplay\MainMenu</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Gameplay\Moon\MoonGameMode.cpp">
+      <Filter>Gameplay\Moon</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Gameplay\Moon\MoonPlayerController.cpp">
+      <Filter>Gameplay\Moon</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Gameplay\MyCharacter.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Gameplay\MyPlayerController.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Gameplay\PhotoPuzzle\CatActor.cpp">
+      <Filter>Gameplay\PhotoPuzzle</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Gameplay\PhotoPuzzle\PerspectivePhoto.cpp">
+      <Filter>Gameplay\PhotoPuzzle</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Gameplay\PhotoPuzzle\PerspectivePhotoMath.cpp">
+      <Filter>Gameplay\PhotoPuzzle</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoAsset.cpp">
+      <Filter>Gameplay\PhotoPuzzle</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoAudio.cpp">
+      <Filter>Gameplay\PhotoPuzzle</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoBackdropCapture.cpp">
+      <Filter>Gameplay\PhotoPuzzle</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoCaptureCamera.cpp">
+      <Filter>Gameplay\PhotoPuzzle</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoCaptureCameraMath.cpp">
+      <Filter>Gameplay\PhotoPuzzle</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoCuttableComponent.cpp">
+      <Filter>Gameplay\PhotoPuzzle</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoGameplayState.cpp">
+      <Filter>Gameplay\PhotoPuzzle</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoGimmicks.cpp">
+      <Filter>Gameplay\PhotoPuzzle</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoInteraction.cpp">
+      <Filter>Gameplay\PhotoPuzzle</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoPlacementSafety.cpp">
+      <Filter>Gameplay\PhotoPuzzle</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoProtection.cpp">
+      <Filter>Gameplay\PhotoPuzzle</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoPuzzle.cpp">
+      <Filter>Gameplay\PhotoPuzzle</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Gameplay\Vehicle\Rover.cpp">
+      <Filter>Gameplay\Vehicle</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\..\Source\Runtime\Launch\KurisuApp.manifest">
+      <Filter>Runtime\Launch</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="..\..\Source\Game\Resources\KurisuGame.rc">
+      <Filter>Game\Resources</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>

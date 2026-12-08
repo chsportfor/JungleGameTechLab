@@ -1,0 +1,602 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Assets">
+      <UniqueIdentifier>{3824E0A7-24C6-0A7E-0D81-1ED2F9C191CE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Fonts">
+      <UniqueIdentifier>{7158FC89-5DBB-8B2E-0641-C4E4F28257B1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Meshes">
+      <UniqueIdentifier>{6C1729D9-D8D7-A40F-A112-EE8C0D92E9EB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Meshes\Apple">
+      <UniqueIdentifier>{EDFB69BB-595D-47C9-E2CA-8D7B4E2B7E88}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Scenes">
+      <UniqueIdentifier>{6846FCE6-D406-781D-9D41-C19A09C1BCF9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Shaders">
+      <UniqueIdentifier>{1101E1D1-FDCE-D4D7-E662-45FED2CFB03C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Textures">
+      <UniqueIdentifier>{0B35254A-77C0-920E-80D1-1503ECDBEE0E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ImGui">
+      <UniqueIdentifier>{C0FF640D-2C14-8DBE-F595-301E616989EF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Stb">
+      <UniqueIdentifier>{4E23880B-BA2C-887C-43A8-9E7CAFB0937C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ThirdParty">
+      <UniqueIdentifier>{107145F9-FC28-8746-6530-60A251072237}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ThirdParty\meshoptimizer">
+      <UniqueIdentifier>{EF502750-DB75-76D0-04C1-5B60F04475EE}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="AHeightFog.h" />
+    <ClInclude Include="ASpotLight.h" />
+    <ClInclude Include="Actor.h" />
+    <ClInclude Include="ActorComponent.h" />
+    <ClInclude Include="AssetDragDrop.h" />
+    <ClInclude Include="AssetFileIOs.h" />
+    <ClInclude Include="Assets.h" />
+    <ClInclude Include="Camera.h" />
+    <ClInclude Include="Circle.h" />
+    <ClInclude Include="Console.h" />
+    <ClInclude Include="Core.h" />
+    <ClInclude Include="Cube.h" />
+    <ClInclude Include="CubeComponent.h" />
+    <ClInclude Include="EngineMathLibrary.h" />
+    <ClInclude Include="EngineStatics.h" />
+    <ClInclude Include="FAABB.h" />
+    <ClInclude Include="FArchive.h" />
+    <ClInclude Include="FAsset.h" />
+    <ClInclude Include="FAssetEditor.h" />
+    <ClInclude Include="FAssetManager.h" />
+    <ClInclude Include="FBVH.h" />
+    <ClInclude Include="FComponentVisualizer.h" />
+    <ClInclude Include="FComputePipeline.h" />
+    <ClInclude Include="FContentBrowser.h" />
+    <ClInclude Include="FDepthPreviewProcess.h" />
+    <ClInclude Include="FDuplicatedDataRW.h" />
+    <ClInclude Include="FEditorEngine.h" />
+    <ClInclude Include="FEditorUIManager.h" />
+    <ClInclude Include="FEditorViewportClient.h" />
+    <ClInclude Include="FEngine.h" />
+    <ClInclude Include="FFXAAProcess.h" />
+    <ClInclude Include="FFogProcess.h" />
+    <ClInclude Include="FFontAtlas.h" />
+    <ClInclude Include="FFontManager.h" />
+    <ClInclude Include="FFrustum.h" />
+    <ClInclude Include="FGBuffer.h" />
+    <ClInclude Include="FGuid.h" />
+    <ClInclude Include="FHiZOcclusionManager.h" />
+    <ClInclude Include="FInstrumentor.h" />
+    <ClInclude Include="FLightShader.h" />
+    <ClInclude Include="FLogManager.h" />
+    <ClInclude Include="FMainToolbar.h" />
+    <ClInclude Include="FMaterialEditor.h" />
+    <ClInclude Include="FMaterialImporter.h" />
+    <ClInclude Include="FMeshDescription.h" />
+    <ClInclude Include="FMeshLODBuilder.h" />
+    <ClInclude Include="FMeshPickingOctree.h" />
+    <ClInclude Include="FName.h" />
+    <ClInclude Include="FNormalPreviewProcess.h" />
+    <ClInclude Include="FObjInfo.h" />
+    <ClInclude Include="FObjViewer.h" />
+    <ClInclude Include="FOutlinerWindow.h" />
+    <ClInclude Include="FPostProcess.h" />
+    <ClInclude Include="FPropertyWindow.h" />
+    <ClInclude Include="FQuaternion.h" />
+    <ClInclude Include="FRenderGraph.h" />
+    <ClInclude Include="FRenderPipeline.h" />
+    <ClInclude Include="FStaticMeshImporter.h" />
+    <ClInclude Include="FTextBuilder.h" />
+    <ClInclude Include="FTexture2DImporter.h" />
+    <ClInclude Include="FileManager.h" />
+    <ClInclude Include="FrameTimer.h" />
+    <ClInclude Include="Gizmo.h" />
+    <ClInclude Include="GizmoArrow.h" />
+    <ClInclude Include="GraphicsManager.h" />
+    <ClInclude Include="ImGui\imconfig.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\imgui.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\imgui_impl_dx11.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\imgui_impl_win32.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\imgui_internal.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\imstb_rectpack.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\imstb_textedit.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\imstb_truetype.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="InputState.h" />
+    <ClInclude Include="JsonUtil.h" />
+    <ClInclude Include="LaunchEngineLoop.h" />
+    <ClInclude Include="MathUtility.h" />
+    <ClInclude Include="Matrix.h" />
+    <ClInclude Include="MatrixRegister.h" />
+    <ClInclude Include="NativeFileDialog.h" />
+    <ClInclude Include="NvapiHelpers.h" />
+    <ClInclude Include="ObejctID.h" />
+    <ClInclude Include="Object.h" />
+    <ClInclude Include="ObjectFactory.h" />
+    <ClInclude Include="Plane.h" />
+    <ClInclude Include="Primitive.h" />
+    <ClInclude Include="PrimitiveComponent.h" />
+    <ClInclude Include="Projection.h" />
+    <ClInclude Include="RayCast.h" />
+    <ClInclude Include="RenderInfo.h" />
+    <ClInclude Include="RenderUtils.h" />
+    <ClInclude Include="Renderer.h" />
+    <ClInclude Include="Rotator.h" />
+    <ClInclude Include="SceneComponent.h" />
+    <ClInclude Include="SceneData.h" />
+    <ClInclude Include="Serializers.h" />
+    <ClInclude Include="ShowFlags.h" />
+    <ClInclude Include="Sphere.h" />
+    <ClInclude Include="SphereComponent.h" />
+    <ClInclude Include="Stb\stb_image.h">
+      <Filter>Stb</Filter>
+    </ClInclude>
+    <ClInclude Include="TActiveTickList.h" />
+    <ClInclude Include="TArray.h" />
+    <ClInclude Include="TMap.h" />
+    <ClInclude Include="TQueue.h" />
+    <ClInclude Include="TRangePool.h" />
+    <ClInclude Include="TSet.h" />
+    <ClInclude Include="TSparseArray.h" />
+    <ClInclude Include="Test11.h" />
+    <ClInclude Include="ThirdParty\meshoptimizer\meshoptimizer.h">
+      <Filter>ThirdParty\meshoptimizer</Filter>
+    </ClInclude>
+    <ClInclude Include="Transform.h" />
+    <ClInclude Include="Triangle.h" />
+    <ClInclude Include="UAmbientLightComponent.h" />
+    <ClInclude Include="UAtlasAnimationComponent.h" />
+    <ClInclude Include="UBillboardComponent.h" />
+    <ClInclude Include="UDirectionalLightComponent.h" />
+    <ClInclude Include="UHeightFogComponent.h" />
+    <ClInclude Include="ULightComponentBase.h" />
+    <ClInclude Include="UPlaneComponent.h" />
+    <ClInclude Include="UPointLightComponent.h" />
+    <ClInclude Include="UProjectileMovementComponent.h" />
+    <ClInclude Include="URotationMovementComponent.h" />
+    <ClInclude Include="USpotLightComponent.h" />
+    <ClInclude Include="UStaticMeshComponent.h" />
+    <ClInclude Include="UTextComponent.h" />
+    <ClInclude Include="Vector.h" />
+    <ClInclude Include="VectorRegister.h" />
+    <ClInclude Include="VectorRegister_SSE.h" />
+    <ClInclude Include="WindowApplication.h" />
+    <ClInclude Include="World.h" />
+    <ClInclude Include="enum.h" />
+    <ClInclude Include="pch.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Actor.cpp" />
+    <ClCompile Include="ActorComponent.cpp" />
+    <ClCompile Include="AssetFileIOs.cpp" />
+    <ClCompile Include="Assets.cpp" />
+    <ClCompile Include="Camera.cpp" />
+    <ClCompile Include="Console.cpp" />
+    <ClCompile Include="Core.cpp" />
+    <ClCompile Include="CubeComponent.cpp" />
+    <ClCompile Include="EngineStatics.cpp" />
+    <ClCompile Include="FAssetManager.cpp" />
+    <ClCompile Include="FComputePipeline.cpp" />
+    <ClCompile Include="FContentBrowser.cpp" />
+    <ClCompile Include="FDepthPreviewProcess.cpp" />
+    <ClCompile Include="FEditorEngine.cpp" />
+    <ClCompile Include="FEditorUIManager.cpp" />
+    <ClCompile Include="FEditorViewportClient.cpp" />
+    <ClCompile Include="FEngine.cpp" />
+    <ClCompile Include="FFXAAProcess.cpp" />
+    <ClCompile Include="FFogProcess.cpp" />
+    <ClCompile Include="FGuid.cpp" />
+    <ClCompile Include="FHiZOcclusionManager.cpp" />
+    <ClCompile Include="FMainToolbar.cpp" />
+    <ClCompile Include="FMaterialImporter.cpp" />
+    <ClCompile Include="FMeshLODBuilder.cpp" />
+    <ClCompile Include="FName.cpp" />
+    <ClCompile Include="FNormalPreviewProcess.cpp" />
+    <ClCompile Include="FObjViewer.cpp" />
+    <ClCompile Include="FOutlinerWindow.cpp" />
+    <ClCompile Include="FPostProcess.cpp" />
+    <ClCompile Include="FPropertyWindow.cpp" />
+    <ClCompile Include="FQuaternion.cpp" />
+    <ClCompile Include="FRenderGraph.cpp" />
+    <ClCompile Include="FRenderPipeline.cpp" />
+    <ClCompile Include="FStaticMeshImporter.cpp" />
+    <ClCompile Include="FTexture2DImporter.cpp" />
+    <ClCompile Include="FileManager.cpp" />
+    <ClCompile Include="Gizmo.cpp" />
+    <ClCompile Include="GraphicsManager.cpp" />
+    <ClCompile Include="ImGui\imgui.cpp">
+      <Filter>ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui_demo.cpp">
+      <Filter>ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui_draw.cpp">
+      <Filter>ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui_impl_dx11.cpp">
+      <Filter>ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui_impl_win32.cpp">
+      <Filter>ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui_tables.cpp">
+      <Filter>ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui_widgets.cpp">
+      <Filter>ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="JsonUtil.cpp" />
+    <ClCompile Include="LaunchEngineLoop.cpp" />
+    <ClCompile Include="MathUtility.cpp" />
+    <ClCompile Include="MatrixRegister.cpp" />
+    <ClCompile Include="NativeFileDialog.cpp" />
+    <ClCompile Include="NvapiHelpers.cpp" />
+    <ClCompile Include="Object.cpp" />
+    <ClCompile Include="ObjectFactory.cpp" />
+    <ClCompile Include="PrimitiveComponent.cpp" />
+    <ClCompile Include="RenderInfo.cpp" />
+    <ClCompile Include="Renderer.cpp" />
+    <ClCompile Include="SceneComponent.cpp" />
+    <ClCompile Include="SceneData.cpp" />
+    <ClCompile Include="SphereComponent.cpp" />
+    <ClCompile Include="Stb\stb_image.cpp">
+      <Filter>Stb</Filter>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\meshoptimizer\allocator.cpp">
+      <Filter>ThirdParty\meshoptimizer</Filter>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\meshoptimizer\simplifier.cpp">
+      <Filter>ThirdParty\meshoptimizer</Filter>
+    </ClCompile>
+    <ClCompile Include="UAmbientLightComponent.cpp" />
+    <ClCompile Include="UAtlasAnimationComponent.cpp" />
+    <ClCompile Include="UDirectionalLightComponent.cpp" />
+    <ClCompile Include="ULightComponentBase.cpp" />
+    <ClCompile Include="UPointLightComponent.cpp" />
+    <ClCompile Include="USpotLightComponent.cpp" />
+    <ClCompile Include="UStaticMeshComponent.cpp" />
+    <ClCompile Include="Vector.cpp" />
+    <ClCompile Include="World.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="pch.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\Assets\Fonts\BMKkubulimTTF.ttf">
+      <Filter>Assets\Fonts</Filter>
+    </None>
+    <None Include="..\Assets\Fonts\HMKMRHD.TTF">
+      <Filter>Assets\Fonts</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\12221_Cat_v1_l3.mtl">
+      <Filter>Assets\Meshes</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\12221_Cat_v1_l3.obj">
+      <Filter>Assets\Meshes</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\Apple\Bitten_Apple_tgyociqpa_Mid_2K_BaseColor.uasset">
+      <Filter>Assets\Meshes\Apple</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\Apple\Freshly_Bitten_Apple_tgzpdhlpa_Mid_2K_BaseColor.uasset">
+      <Filter>Assets\Meshes\Apple</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\Apple\MatID_1.001.uasset">
+      <Filter>Assets\Meshes\Apple</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\Apple\MatID_1.uasset">
+      <Filter>Assets\Meshes\Apple</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\Apple\NewMaterial.uasset">
+      <Filter>Assets\Meshes\Apple</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\Apple\NewMaterial_1.uasset">
+      <Filter>Assets\Meshes\Apple</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\Apple\NewMaterial_2.uasset">
+      <Filter>Assets\Meshes\Apple</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\Apple\NewMaterial_3.uasset">
+      <Filter>Assets\Meshes\Apple</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\Apple\apple_mid.uasset">
+      <Filter>Assets\Meshes\Apple</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\Apple\bitten_apple_mid.uasset">
+      <Filter>Assets\Meshes\Apple</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\Apple\brick_wall_001_diffuse_1k.uasset">
+      <Filter>Assets\Meshes\Apple</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\Apple\brick_wall_001_nor_dx_1k.uasset">
+      <Filter>Assets\Meshes\Apple</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\Apple\tiled_floor_001_diffuse_1k.uasset">
+      <Filter>Assets\Meshes\Apple</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\Apple\tiled_floor_001_nor_dx_1k.uasset">
+      <Filter>Assets\Meshes\Apple</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\arm_graphics.dds">
+      <Filter>Assets\Meshes</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\blade.dds">
+      <Filter>Assets\Meshes</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\clear.dds">
+      <Filter>Assets\Meshes</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\cvoidPlaque.dds">
+      <Filter>Assets\Meshes</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\foil_n.dds">
+      <Filter>Assets\Meshes</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\glass.dds">
+      <Filter>Assets\Meshes</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\mars_2020_01.dds">
+      <Filter>Assets\Meshes</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\mars_2020_01_n.dds">
+      <Filter>Assets\Meshes</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\mars_2020_02.dds">
+      <Filter>Assets\Meshes</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\mars_2020_02_n.dds">
+      <Filter>Assets\Meshes</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\mars_2020_03.dds">
+      <Filter>Assets\Meshes</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\mars_2020_04.dds">
+      <Filter>Assets\Meshes</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\mars_2020_05.dds">
+      <Filter>Assets\Meshes</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\mars_2020_05_n.dds">
+      <Filter>Assets\Meshes</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\mars_2020_05_r.dds">
+      <Filter>Assets\Meshes</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\mars_2020_06.dds">
+      <Filter>Assets\Meshes</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\mars_2020_06_n.dds">
+      <Filter>Assets\Meshes</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\mars_2020_07_BLACKOUT.dds">
+      <Filter>Assets\Meshes</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\mars_2020_hub.dds">
+      <Filter>Assets\Meshes</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\mars_2020_hub_n.dds">
+      <Filter>Assets\Meshes</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\mars_2020_spring_n.dds">
+      <Filter>Assets\Meshes</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\model.bin">
+      <Filter>Assets\Meshes</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\model.mtl">
+      <Filter>Assets\Meshes</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\model.obj">
+      <Filter>Assets\Meshes</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\nameplate.dds">
+      <Filter>Assets\Meshes</Filter>
+    </None>
+    <None Include="..\Assets\Meshes\sample_handling_door.dds">
+      <Filter>Assets\Meshes</Filter>
+    </None>
+    <None Include="..\Assets\Scenes\Presentation1.Scene">
+      <Filter>Assets\Scenes</Filter>
+    </None>
+    <None Include="..\Assets\Scenes\Presentation2.Scene">
+      <Filter>Assets\Scenes</Filter>
+    </None>
+    <None Include="..\Assets\Scenes\Test_00100.scene">
+      <Filter>Assets\Scenes</Filter>
+    </None>
+    <None Include="..\Assets\Scenes\Test_00500.scene">
+      <Filter>Assets\Scenes</Filter>
+    </None>
+    <None Include="..\Assets\Scenes\Test_01000.scene">
+      <Filter>Assets\Scenes</Filter>
+    </None>
+    <None Include="..\Assets\Scenes\Test_02500.scene">
+      <Filter>Assets\Scenes</Filter>
+    </None>
+    <None Include="..\Assets\Scenes\Test_05000.scene">
+      <Filter>Assets\Scenes</Filter>
+    </None>
+    <None Include="..\Assets\Scenes\Test_10000.scene">
+      <Filter>Assets\Scenes</Filter>
+    </None>
+    <None Include="..\Assets\Scenes\Test_25000.scene">
+      <Filter>Assets\Scenes</Filter>
+    </None>
+    <None Include="..\Assets\Scenes\Test_50000.scene">
+      <Filter>Assets\Scenes</Filter>
+    </None>
+    <None Include="..\Assets\Shaders\Circle2D.hlsl">
+      <Filter>Assets\Shaders</Filter>
+    </None>
+    <None Include="..\Assets\Shaders\DepthPreviewProcess.hlsl">
+      <Filter>Assets\Shaders</Filter>
+    </None>
+    <None Include="..\Assets\Shaders\FXAAProcess.hlsl">
+      <Filter>Assets\Shaders</Filter>
+    </None>
+    <None Include="..\Assets\Shaders\FogProcess.hlsl">
+      <Filter>Assets\Shaders</Filter>
+    </None>
+    <None Include="..\Assets\Shaders\HiZCulling.hlsl">
+      <Filter>Assets\Shaders</Filter>
+    </None>
+    <None Include="..\Assets\Shaders\HiZDownsampleInit.hlsl">
+      <Filter>Assets\Shaders</Filter>
+    </None>
+    <None Include="..\Assets\Shaders\HiZDownsampleMip.hlsl">
+      <Filter>Assets\Shaders</Filter>
+    </None>
+    <None Include="..\Assets\Shaders\LightCulling.hlsl">
+      <Filter>Assets\Shaders</Filter>
+    </None>
+    <None Include="..\Assets\Shaders\LightCullingCountCopy.hlsl">
+      <Filter>Assets\Shaders</Filter>
+    </None>
+    <None Include="..\Assets\Shaders\LightCullingCounts.hlsl">
+      <Filter>Assets\Shaders</Filter>
+    </None>
+    <None Include="..\Assets\Shaders\Line.hlsl">
+      <Filter>Assets\Shaders</Filter>
+    </None>
+    <None Include="..\Assets\Shaders\Line2D.hlsl">
+      <Filter>Assets\Shaders</Filter>
+    </None>
+    <None Include="..\Assets\Shaders\NormalPreviewProcess.hlsl">
+      <Filter>Assets\Shaders</Filter>
+    </None>
+    <None Include="..\Assets\Shaders\PostOutline.hlsl">
+      <Filter>Assets\Shaders</Filter>
+    </None>
+    <None Include="..\Assets\Shaders\PreDepth.hlsl">
+      <Filter>Assets\Shaders</Filter>
+    </None>
+    <None Include="..\Assets\Shaders\PreOutline.hlsl">
+      <Filter>Assets\Shaders</Filter>
+    </None>
+    <None Include="..\Assets\Shaders\Quad.hlsl">
+      <Filter>Assets\Shaders</Filter>
+    </None>
+    <None Include="..\Assets\Shaders\Quad2D.hlsl">
+      <Filter>Assets\Shaders</Filter>
+    </None>
+    <None Include="..\Assets\Shaders\ShaderW0.hlsl">
+      <Filter>Assets\Shaders</Filter>
+    </None>
+    <None Include="..\Assets\Shaders\StaticMeshShader.hlsl">
+      <Filter>Assets\Shaders</Filter>
+    </None>
+    <None Include="..\Assets\Shaders\Triangle2D.hlsl">
+      <Filter>Assets\Shaders</Filter>
+    </None>
+    <None Include="..\Assets\Shaders\US_StaticMesh.hlsl">
+      <Filter>Assets\Shaders</Filter>
+    </None>
+    <None Include="..\Assets\Shaders\WorldAxis.hlsl">
+      <Filter>Assets\Shaders</Filter>
+    </None>
+    <None Include="..\Assets\Shaders\WorldGrid.hlsl">
+      <Filter>Assets\Shaders</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="..\Assets\Meshes\arm_graphics.png">
+      <Filter>Assets\Meshes</Filter>
+    </Image>
+    <Image Include="..\Assets\Meshes\blade.png">
+      <Filter>Assets\Meshes</Filter>
+    </Image>
+    <Image Include="..\Assets\Meshes\clear.png">
+      <Filter>Assets\Meshes</Filter>
+    </Image>
+    <Image Include="..\Assets\Meshes\cvoidPlaque.png">
+      <Filter>Assets\Meshes</Filter>
+    </Image>
+    <Image Include="..\Assets\Meshes\foil_n.jpg">
+      <Filter>Assets\Meshes</Filter>
+    </Image>
+    <Image Include="..\Assets\Meshes\foil_n.png">
+      <Filter>Assets\Meshes</Filter>
+    </Image>
+    <Image Include="..\Assets\Meshes\glass.png">
+      <Filter>Assets\Meshes</Filter>
+    </Image>
+    <Image Include="..\Assets\Meshes\mars_2020_01.png">
+      <Filter>Assets\Meshes</Filter>
+    </Image>
+    <Image Include="..\Assets\Meshes\mars_2020_01_n.png">
+      <Filter>Assets\Meshes</Filter>
+    </Image>
+    <Image Include="..\Assets\Meshes\mars_2020_02.png">
+      <Filter>Assets\Meshes</Filter>
+    </Image>
+    <Image Include="..\Assets\Meshes\mars_2020_02_n.png">
+      <Filter>Assets\Meshes</Filter>
+    </Image>
+    <Image Include="..\Assets\Meshes\mars_2020_03.png">
+      <Filter>Assets\Meshes</Filter>
+    </Image>
+    <Image Include="..\Assets\Meshes\mars_2020_04.png">
+      <Filter>Assets\Meshes</Filter>
+    </Image>
+    <Image Include="..\Assets\Meshes\mars_2020_05.png">
+      <Filter>Assets\Meshes</Filter>
+    </Image>
+    <Image Include="..\Assets\Meshes\mars_2020_05_n.png">
+      <Filter>Assets\Meshes</Filter>
+    </Image>
+    <Image Include="..\Assets\Meshes\mars_2020_05_r.png">
+      <Filter>Assets\Meshes</Filter>
+    </Image>
+    <Image Include="..\Assets\Meshes\mars_2020_06.png">
+      <Filter>Assets\Meshes</Filter>
+    </Image>
+    <Image Include="..\Assets\Meshes\mars_2020_06_n.png">
+      <Filter>Assets\Meshes</Filter>
+    </Image>
+    <Image Include="..\Assets\Meshes\mars_2020_07_BLACKOUT.png">
+      <Filter>Assets\Meshes</Filter>
+    </Image>
+    <Image Include="..\Assets\Meshes\mars_2020_hub.png">
+      <Filter>Assets\Meshes</Filter>
+    </Image>
+    <Image Include="..\Assets\Meshes\mars_2020_hub_n.png">
+      <Filter>Assets\Meshes</Filter>
+    </Image>
+    <Image Include="..\Assets\Meshes\mars_2020_spring_n.png">
+      <Filter>Assets\Meshes</Filter>
+    </Image>
+    <Image Include="..\Assets\Meshes\nameplate.png">
+      <Filter>Assets\Meshes</Filter>
+    </Image>
+    <Image Include="..\Assets\Meshes\sample_handling_door.png">
+      <Filter>Assets\Meshes</Filter>
+    </Image>
+    <Image Include="..\Assets\Textures\Cat_bump.jpg">
+      <Filter>Assets\Textures</Filter>
+    </Image>
+    <Image Include="..\Assets\Textures\Cat_diffuse.jpg">
+      <Filter>Assets\Textures</Filter>
+    </Image>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="ImGuiNodeEditor">
+      <UniqueIdentifier>{0D1D5786-79A8-C44A-82B9-473FEEC3204B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="backends">
+      <UniqueIdentifier>{00057006-ECD1-CA11-15EB-B8B9011700A0}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\ImGuiNodeEditor\crude_json.h">
+      <Filter>ImGuiNodeEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ImGuiNodeEditor\imgui_bezier_math.h">
+      <Filter>ImGuiNodeEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ImGuiNodeEditor\imgui_bezier_math.inl">
+      <Filter>ImGuiNodeEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ImGuiNodeEditor\imgui_canvas.h">
+      <Filter>ImGuiNodeEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ImGuiNodeEditor\imgui_extra_math.h">
+      <Filter>ImGuiNodeEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ImGuiNodeEditor\imgui_extra_math.inl">
+      <Filter>ImGuiNodeEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ImGuiNodeEditor\imgui_node_editor.h">
+      <Filter>ImGuiNodeEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ImGuiNodeEditor\imgui_node_editor_internal.h">
+      <Filter>ImGuiNodeEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ImGuiNodeEditor\imgui_node_editor_internal.inl">
+      <Filter>ImGuiNodeEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="backends\imgui_impl_dx11.h">
+      <Filter>backends</Filter>
+    </ClInclude>
+    <ClInclude Include="backends\imgui_impl_win32.h">
+      <Filter>backends</Filter>
+    </ClInclude>
+    <ClInclude Include="imconfig.h" />
+    <ClInclude Include="imgui.h" />
+    <ClInclude Include="imgui_internal.h" />
+    <ClInclude Include="imstb_rectpack.h" />
+    <ClInclude Include="imstb_textedit.h" />
+    <ClInclude Include="imstb_truetype.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\ImGuiNodeEditor\crude_json.cpp">
+      <Filter>ImGuiNodeEditor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ImGuiNodeEditor\imgui_canvas.cpp">
+      <Filter>ImGuiNodeEditor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ImGuiNodeEditor\imgui_node_editor.cpp">
+      <Filter>ImGuiNodeEditor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ImGuiNodeEditor\imgui_node_editor_api.cpp">
+      <Filter>ImGuiNodeEditor</Filter>
+    </ClCompile>
+    <ClCompile Include="backends\imgui_impl_dx11.cpp">
+      <Filter>backends</Filter>
+    </ClCompile>
+    <ClCompile Include="backends\imgui_impl_win32.cpp">
+      <Filter>backends</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui.cpp" />
+    <ClCompile Include="imgui_demo.cpp" />
+    <ClCompile Include="imgui_draw.cpp" />
+    <ClCompile Include="imgui_tables.cpp" />
+    <ClCompile Include="imgui_widgets.cpp" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,343 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Shipping|x64">
+      <Configuration>Shipping</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="ObjViewer|x64">
+      <Configuration>ObjViewer</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="DebugPublishSymbols|x64">
+      <Configuration>DebugPublishSymbols</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="ReleasePublishSymbols|x64">
+      <Configuration>ReleasePublishSymbols</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{A3643890-0F44-B72B-185C-420284BA1D8D}</ProjectGuid>
+    <IgnoreWarnCompileDuplicatedFilename>true</IgnoreWarnCompileDuplicatedFilename>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>NvCloth</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ObjViewer|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='DebugPublishSymbols|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ReleasePublishSymbols|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="../../../Build/PhysX/PhysXOptions.props" />
+  </ImportGroup>
+  <Import Project="../../../Setup/PhysXBuild.props" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" />
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="../../../Build/PhysX/PhysXOptions.props" />
+  </ImportGroup>
+  <Import Project="../../../Setup/PhysXBuild.props" Condition="'$(Configuration)|$(Platform)'=='Release|x64'" />
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='ObjViewer|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='DebugPublishSymbols|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='ReleasePublishSymbols|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <OutDir>$(ProjectDir)..\..\..\Build\Bin\Debug-windows-x86_64\</OutDir>
+    <IntDir>$(ProjectDir)..\..\..\Build\Intermediate\Debug-windows-x86_64\Debug\NvCloth\</IntDir>
+    <TargetName>NvCloth</TargetName>
+    <TargetExt>.lib</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>$(ProjectDir)..\..\..\Build\Bin\Release-windows-x86_64\</OutDir>
+    <IntDir>$(ProjectDir)..\..\..\Build\Intermediate\Release-windows-x86_64\Release\NvCloth\</IntDir>
+    <TargetName>NvCloth</TargetName>
+    <TargetExt>.lib</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">
+    <OutDir>$(ProjectDir)..\..\..\Build\Bin\Shipping-windows-x86_64\</OutDir>
+    <IntDir>$(ProjectDir)..\..\..\Build\Intermediate\Shipping-windows-x86_64\Shipping\NvCloth\</IntDir>
+    <TargetName>NvCloth</TargetName>
+    <TargetExt>.lib</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ObjViewer|x64'">
+    <OutDir>$(ProjectDir)..\..\..\Build\Bin\ObjViewer-windows-x86_64\</OutDir>
+    <IntDir>$(ProjectDir)..\..\..\Build\Intermediate\ObjViewer-windows-x86_64\ObjViewer\NvCloth\</IntDir>
+    <TargetName>NvCloth</TargetName>
+    <TargetExt>.lib</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='DebugPublishSymbols|x64'">
+    <OutDir>$(ProjectDir)..\..\..\Build\Bin\DebugPublishSymbols-windows-x86_64\</OutDir>
+    <IntDir>$(ProjectDir)..\..\..\Build\Intermediate\DebugPublishSymbols-windows-x86_64\DebugPublishSymbols\NvCloth\</IntDir>
+    <TargetName>NvCloth</TargetName>
+    <TargetExt>.lib</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ReleasePublishSymbols|x64'">
+    <OutDir>$(ProjectDir)..\..\..\Build\Bin\ReleasePublishSymbols-windows-x86_64\</OutDir>
+    <IntDir>$(ProjectDir)..\..\..\Build\Intermediate\ReleasePublishSymbols-windows-x86_64\ReleasePublishSymbols\NvCloth\</IntDir>
+    <TargetName>NvCloth</TargetName>
+    <TargetExt>.lib</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_DEBUG;$(HitoriDebugDefine);$(HitoriPhysXDefines);NV_CLOTH_IMPORT=;NV_CLOTH_ENABLE_CUDA=1;NV_CLOTH_ENABLE_DX11=0;WIN64;_CRT_SECURE_NO_DEPRECATE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\..\..\Intermediate\PhysX-4.1\physx\include;..\..\..\Intermediate\PhysX-4.1\pxshared\include;NvCloth\include;NvCloth\extensions\include;NvCloth\src;NvCloth\extensions\src;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v10.0\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+      <MinimalRebuild>false</MinimalRebuild>
+      <RuntimeLibrary>$(HitoriDebugRuntime)</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_RELEASE;NDEBUG;$(HitoriPhysXDefines);NV_CLOTH_IMPORT=;NV_CLOTH_ENABLE_CUDA=1;NV_CLOTH_ENABLE_DX11=0;WIN64;_CRT_SECURE_NO_DEPRECATE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\..\..\Intermediate\PhysX-4.1\physx\include;..\..\..\Intermediate\PhysX-4.1\pxshared\include;NvCloth\include;NvCloth\extensions\include;NvCloth\src;NvCloth\extensions\src;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v10.0\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Full</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_RELEASE;ENGINE_SHIPPING;NDEBUG;PX_SUPPORT_PVD=0;NV_CLOTH_IMPORT=;NV_CLOTH_ENABLE_CUDA=1;NV_CLOTH_ENABLE_DX11=0;WIN64;_CRT_SECURE_NO_DEPRECATE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\..\..\Intermediate\PhysX-4.1\physx\include;..\..\..\Intermediate\PhysX-4.1\pxshared\include;NvCloth\include;NvCloth\extensions\include;NvCloth\src;NvCloth\extensions\src;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v10.0\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='ObjViewer|x64'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_RELEASE;NDEBUG;OBJ_VIEWER;PX_SUPPORT_PVD=0;NV_CLOTH_IMPORT=;NV_CLOTH_ENABLE_CUDA=1;NV_CLOTH_ENABLE_DX11=0;WIN64;_CRT_SECURE_NO_DEPRECATE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\..\..\Intermediate\PhysX-4.1\physx\include;..\..\..\Intermediate\PhysX-4.1\pxshared\include;NvCloth\include;NvCloth\extensions\include;NvCloth\src;NvCloth\extensions\src;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v10.0\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Full</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='DebugPublishSymbols|x64'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_DEBUG;_DEBUG;PX_DEBUG=1;PX_CHECKED=1;PX_SUPPORT_PVD=1;NV_CLOTH_IMPORT=;NV_CLOTH_ENABLE_CUDA=1;NV_CLOTH_ENABLE_DX11=0;WIN64;_CRT_SECURE_NO_DEPRECATE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\..\..\Intermediate\PhysX-4.1\physx\include;..\..\..\Intermediate\PhysX-4.1\pxshared\include;NvCloth\include;NvCloth\extensions\include;NvCloth\src;NvCloth\extensions\src;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v10.0\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+      <MinimalRebuild>false</MinimalRebuild>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='ReleasePublishSymbols|x64'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_RELEASE;NDEBUG;PX_SUPPORT_PVD=0;NV_CLOTH_IMPORT=;NV_CLOTH_ENABLE_CUDA=1;NV_CLOTH_ENABLE_DX11=0;WIN64;_CRT_SECURE_NO_DEPRECATE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\..\..\Intermediate\PhysX-4.1\physx\include;..\..\..\Intermediate\PhysX-4.1\pxshared\include;NvCloth\include;NvCloth\extensions\include;NvCloth\src;NvCloth\extensions\src;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v10.0\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Full</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="NvCloth\src\cuda\CuCheckSuccess.h" />
+    <ClInclude Include="NvCloth\src\cuda\CuCloth.h" />
+    <ClInclude Include="NvCloth\src\cuda\CuClothData.h" />
+    <ClInclude Include="NvCloth\src\cuda\CuCollision.h" />
+    <ClInclude Include="NvCloth\src\cuda\CuContextLock.h" />
+    <ClInclude Include="NvCloth\src\cuda\CuDevicePointer.h" />
+    <ClInclude Include="NvCloth\src\cuda\CuDeviceVector.h" />
+    <ClInclude Include="NvCloth\src\cuda\CuFabric.h" />
+    <ClInclude Include="NvCloth\src\cuda\CuFactory.h" />
+    <ClInclude Include="NvCloth\src\cuda\CuPhaseConfig.h" />
+    <ClInclude Include="NvCloth\src\cuda\CuPinnedAllocator.h" />
+    <ClInclude Include="NvCloth\src\cuda\CuSelfCollision.h" />
+    <ClInclude Include="NvCloth\src\cuda\CuSolver.h" />
+    <ClInclude Include="NvCloth\src\cuda\CuSolverKernel.h" />
+    <ClInclude Include="NvCloth\src\cuda\CuSolverKernelBlob.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="NvCloth\extensions\src\ClothFabricCooker.cpp" />
+    <ClCompile Include="NvCloth\extensions\src\ClothGeodesicTetherCooker.cpp" />
+    <ClCompile Include="NvCloth\extensions\src\ClothMeshQuadifier.cpp" />
+    <ClCompile Include="NvCloth\extensions\src\ClothSimpleTetherCooker.cpp" />
+    <ClCompile Include="NvCloth\include\NvCloth\ps\PsAllocator.cpp" />
+    <ClCompile Include="NvCloth\src\Allocator.cpp" />
+    <ClCompile Include="NvCloth\src\Callbacks.cpp" />
+    <ClCompile Include="NvCloth\src\Factory.cpp" />
+    <ClCompile Include="NvCloth\src\PhaseConfig.cpp" />
+    <ClCompile Include="NvCloth\src\SwCloth.cpp" />
+    <ClCompile Include="NvCloth\src\SwClothData.cpp" />
+    <ClCompile Include="NvCloth\src\SwCollision.cpp" />
+    <ClCompile Include="NvCloth\src\SwFabric.cpp" />
+    <ClCompile Include="NvCloth\src\SwFactory.cpp" />
+    <ClCompile Include="NvCloth\src\SwInterCollision.cpp" />
+    <ClCompile Include="NvCloth\src\SwSelfCollision.cpp" />
+    <ClCompile Include="NvCloth\src\SwSolver.cpp" />
+    <ClCompile Include="NvCloth\src\SwSolverKernel.cpp" />
+    <ClCompile Include="NvCloth\src\TripletScheduler.cpp" />
+    <ClCompile Include="NvCloth\src\avx\SwSolveConstraints.cpp">
+      <AdditionalOptions>/arch:AVX %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="NvCloth\src\cuda\CuCloth.cpp" />
+    <ClCompile Include="NvCloth\src\cuda\CuClothClone.cpp" />
+    <ClCompile Include="NvCloth\src\cuda\CuClothData.cpp" />
+    <ClCompile Include="NvCloth\src\cuda\CuContextLock.cpp" />
+    <ClCompile Include="NvCloth\src\cuda\CuFabric.cpp" />
+    <ClCompile Include="NvCloth\src\cuda\CuFactory.cpp" />
+    <ClCompile Include="NvCloth\src\cuda\CuSolver.cpp" />
+    <ClCompile Include="NvCloth\src\ps\windows\PsWindowsAtomic.cpp" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

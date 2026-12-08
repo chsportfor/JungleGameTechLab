@@ -1,0 +1,494 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Shipping|x64">
+      <Configuration>Shipping</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{CF6B3E2F-BBCE-CDD3-6454-068A50969956}</ProjectGuid>
+    <IgnoreWarnCompileDuplicatedFilename>true</IgnoreWarnCompileDuplicatedFilename>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>KurisuEditor</RootNamespace>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>$(ProjectDir)..\Bin\Debug-windows-x86_64\</OutDir>
+    <IntDir>$(ProjectDir)..\Intermediate\Debug-windows-x86_64\KurisuEditor\</IntDir>
+    <TargetName>KurisuEditor</TargetName>
+    <TargetExt>.exe</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+    <OutDir>$(ProjectDir)..\Bin\Release-windows-x86_64\</OutDir>
+    <IntDir>$(ProjectDir)..\Intermediate\Release-windows-x86_64\KurisuEditor\</IntDir>
+    <TargetName>KurisuEditor</TargetName>
+    <TargetExt>.exe</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">
+    <LinkIncremental>false</LinkIncremental>
+    <OutDir>$(ProjectDir)..\Bin\Shipping-windows-x86_64\</OutDir>
+    <IntDir>$(ProjectDir)..\Intermediate\Shipping-windows-x86_64\KurisuEditor\</IntDir>
+    <TargetName>KurisuEditor</TargetName>
+    <TargetExt>.exe</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>EnginePCH.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_DEBUG;_DEBUG;FBXSDK_SHARED;PX_DEBUG=1;PX_CHECKED=1;NV_CLOTH_ENABLE_CUDA=0;NV_CLOTH_ENABLE_DX11=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\..\Source\ThirdParty\FBX\include;..\..;..\..\Source\Editor\Resources;..\..\Source\ThirdParty\PhysX\4.1\include;..\..\Source\ThirdParty\NvCloth\1.1.6\include;..\..\Source\ThirdParty\RecastNavigation\1.6.0\include;..\..\Source\ThirdParty\RecastNavigation\1.6.0\include\recastnavigation;..\..\Source;..\..\Source\Runtime;..\..\Source\Programs;..\Generated\Runtime;..\Generated\Editor;..\..\Source\ThirdParty\ImGui;..\..\Source\ThirdParty\ImGui\backends;..\..\Source\ThirdParty\ImGuiNodeEditor;..\..\Source\ThirdParty\stb;..\..\Source\ThirdParty\json;..\..\Source\ThirdParty\lua\src;..\..\Source\ThirdParty\sol2\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+      <MinimalRebuild>false</MinimalRebuild>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_DEBUG;_DEBUG;FBXSDK_SHARED;PX_DEBUG=1;PX_CHECKED=1;NV_CLOTH_ENABLE_CUDA=0;NV_CLOTH_ENABLE_DX11=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\..\Source\ThirdParty\FBX\include;..\..;..\..\Source\Editor\Resources;..\..\Source\ThirdParty\PhysX\4.1\include;..\..\Source\ThirdParty\NvCloth\1.1.6\include;..\..\Source\ThirdParty\RecastNavigation\1.6.0\include;..\..\Source\ThirdParty\RecastNavigation\1.6.0\include\recastnavigation;..\..\Source;..\..\Source\Runtime;..\..\Source\Programs;..\Generated\Runtime;..\Generated\Editor;..\..\Source\ThirdParty\ImGui;..\..\Source\ThirdParty\ImGui\backends;..\..\Source\ThirdParty\ImGuiNodeEditor;..\..\Source\ThirdParty\stb;..\..\Source\ThirdParty\json;..\..\Source\ThirdParty\lua\src;..\..\Source\ThirdParty\sol2\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>libfbxsdk.lib;PhysX_64.lib;PhysXCommon_64.lib;PhysXFoundation_64.lib;PhysXCooking_64.lib;PhysXExtensions_static_64.lib;PhysXPvdSDK_static_64.lib;PhysXVehicle_static_64.lib;PhysXCharacterKinematic_static_64.lib;NvClothDEBUG_x64.lib;Recast-d.lib;Detour-d.lib;DetourCrowd-d.lib;DetourTileCache-d.lib;DebugUtils-d.lib;d3d11.lib;dxgi.lib;dxguid.lib;d3dcompiler.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>..\..\Source\ThirdParty\FBX\lib\x64\debug;..\..\Source\ThirdParty\PhysX\4.1\lib\x64\debug;..\..\Source\ThirdParty\NvCloth\1.1.6\lib\x64\debug;..\..\Source\ThirdParty\RecastNavigation\1.6.0\lib\x64\debug;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>/SOURCELINK:"$(IntDir)sourcelink.json" %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+    <Manifest>
+      <AdditionalManifestFiles>../../Source/Runtime/Launch/KurisuApp.manifest;%(AdditionalManifestFiles)</AdditionalManifestFiles>
+    </Manifest>
+    <PreBuildEvent>
+      <Command>powershell.exe -NoProfile -ExecutionPolicy Bypass -File "..\..\Setup\CrashDump\GenerateSourceLink.ps1" -OutputPath "$(IntDir)sourcelink.json"
+"..\..\Build\Bin\Debug-windows-x86_64\KurisuHeaderTool.exe" Editor "..\..\Build\Generated\Editor" "..\..\Source\Editor"</Command>
+    </PreBuildEvent>
+    <PostBuildEvent>
+      <Command>copy /B /Y "..\..\Source\ThirdParty\FBX\lib\x64\debug\libfbxsdk.dll" "..\Bin\Debug-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\PhysX\4.1\lib\x64\debug\PhysX_64.dll" "..\Bin\Debug-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\PhysX\4.1\lib\x64\debug\PhysXCommon_64.dll" "..\Bin\Debug-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\PhysX\4.1\lib\x64\debug\PhysXFoundation_64.dll" "..\Bin\Debug-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\PhysX\4.1\lib\x64\debug\PhysXCooking_64.dll" "..\Bin\Debug-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\NvCloth\1.1.6\lib\x64\debug\NvClothDEBUG_x64.dll" "..\Bin\Debug-windows-x86_64"</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>EnginePCH.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_RELEASE;NDEBUG;FBXSDK_SHARED;PX_PROFILE=1;NV_CLOTH_ENABLE_CUDA=0;NV_CLOTH_ENABLE_DX11=0;RC_DISABLE_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\..\Source\ThirdParty\FBX\include;..\..;..\..\Source\Editor\Resources;..\..\Source\ThirdParty\PhysX\4.1\include;..\..\Source\ThirdParty\NvCloth\1.1.6\include;..\..\Source\ThirdParty\RecastNavigation\1.6.0\include;..\..\Source\ThirdParty\RecastNavigation\1.6.0\include\recastnavigation;..\..\Source;..\..\Source\Runtime;..\..\Source\Programs;..\Generated\Runtime;..\Generated\Editor;..\..\Source\ThirdParty\ImGui;..\..\Source\ThirdParty\ImGui\backends;..\..\Source\ThirdParty\ImGuiNodeEditor;..\..\Source\ThirdParty\stb;..\..\Source\ThirdParty\json;..\..\Source\ThirdParty\lua\src;..\..\Source\ThirdParty\sol2\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Full</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_RELEASE;NDEBUG;FBXSDK_SHARED;PX_PROFILE=1;NV_CLOTH_ENABLE_CUDA=0;NV_CLOTH_ENABLE_DX11=0;RC_DISABLE_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\..\Source\ThirdParty\FBX\include;..\..;..\..\Source\Editor\Resources;..\..\Source\ThirdParty\PhysX\4.1\include;..\..\Source\ThirdParty\NvCloth\1.1.6\include;..\..\Source\ThirdParty\RecastNavigation\1.6.0\include;..\..\Source\ThirdParty\RecastNavigation\1.6.0\include\recastnavigation;..\..\Source;..\..\Source\Runtime;..\..\Source\Programs;..\Generated\Runtime;..\Generated\Editor;..\..\Source\ThirdParty\ImGui;..\..\Source\ThirdParty\ImGui\backends;..\..\Source\ThirdParty\ImGuiNodeEditor;..\..\Source\ThirdParty\stb;..\..\Source\ThirdParty\json;..\..\Source\ThirdParty\lua\src;..\..\Source\ThirdParty\sol2\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <AdditionalDependencies>libfbxsdk.lib;PhysX_64.lib;PhysXCommon_64.lib;PhysXFoundation_64.lib;PhysXCooking_64.lib;PhysXExtensions_static_64.lib;PhysXPvdSDK_static_64.lib;PhysXVehicle_static_64.lib;PhysXCharacterKinematic_static_64.lib;NvCloth_x64.lib;Recast.lib;Detour.lib;DetourCrowd.lib;DetourTileCache.lib;DebugUtils.lib;d3d11.lib;dxgi.lib;dxguid.lib;d3dcompiler.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>..\..\Source\ThirdParty\FBX\lib\x64\release;..\..\Source\ThirdParty\PhysX\4.1\lib\x64\profile;..\..\Source\ThirdParty\NvCloth\1.1.6\lib\x64\release;..\..\Source\ThirdParty\RecastNavigation\1.6.0\lib\x64\release;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>/SOURCELINK:"$(IntDir)sourcelink.json" %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+    <Manifest>
+      <AdditionalManifestFiles>../../Source/Runtime/Launch/KurisuApp.manifest;%(AdditionalManifestFiles)</AdditionalManifestFiles>
+    </Manifest>
+    <PreBuildEvent>
+      <Command>powershell.exe -NoProfile -ExecutionPolicy Bypass -File "..\..\Setup\CrashDump\GenerateSourceLink.ps1" -OutputPath "$(IntDir)sourcelink.json"
+"..\..\Build\Bin\Release-windows-x86_64\KurisuHeaderTool.exe" Editor "..\..\Build\Generated\Editor" "..\..\Source\Editor"</Command>
+    </PreBuildEvent>
+    <PostBuildEvent>
+      <Command>copy /B /Y "..\..\Source\ThirdParty\FBX\lib\x64\release\libfbxsdk.dll" "..\Bin\Release-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\PhysX\4.1\lib\x64\profile\PhysX_64.dll" "..\Bin\Release-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\PhysX\4.1\lib\x64\profile\PhysXCommon_64.dll" "..\Bin\Release-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\PhysX\4.1\lib\x64\profile\PhysXFoundation_64.dll" "..\Bin\Release-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\PhysX\4.1\lib\x64\profile\PhysXCooking_64.dll" "..\Bin\Release-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\NvCloth\1.1.6\lib\x64\release\NvCloth_x64.dll" "..\Bin\Release-windows-x86_64"
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File "..\..\Setup\Packaging\PackageEditor.ps1" -Configuration Release -VCToolsInstallDir "$(VCToolsInstallDir)."</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>EnginePCH.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_RELEASE;ENGINE_SHIPPING;NDEBUG;FBXSDK_SHARED;PX_PROFILE=1;NV_CLOTH_ENABLE_CUDA=0;NV_CLOTH_ENABLE_DX11=0;RC_DISABLE_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\..\Source\ThirdParty\FBX\include;..\..;..\..\Source\Editor\Resources;..\..\Source\ThirdParty\PhysX\4.1\include;..\..\Source\ThirdParty\NvCloth\1.1.6\include;..\..\Source\ThirdParty\RecastNavigation\1.6.0\include;..\..\Source\ThirdParty\RecastNavigation\1.6.0\include\recastnavigation;..\..\Source;..\..\Source\Runtime;..\..\Source\Programs;..\Generated\Runtime;..\Generated\Editor;..\..\Source\ThirdParty\ImGui;..\..\Source\ThirdParty\ImGui\backends;..\..\Source\ThirdParty\ImGuiNodeEditor;..\..\Source\ThirdParty\stb;..\..\Source\ThirdParty\json;..\..\Source\ThirdParty\lua\src;..\..\Source\ThirdParty\sol2\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_RELEASE;ENGINE_SHIPPING;NDEBUG;FBXSDK_SHARED;PX_PROFILE=1;NV_CLOTH_ENABLE_CUDA=0;NV_CLOTH_ENABLE_DX11=0;RC_DISABLE_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\..\Source\ThirdParty\FBX\include;..\..;..\..\Source\Editor\Resources;..\..\Source\ThirdParty\PhysX\4.1\include;..\..\Source\ThirdParty\NvCloth\1.1.6\include;..\..\Source\ThirdParty\RecastNavigation\1.6.0\include;..\..\Source\ThirdParty\RecastNavigation\1.6.0\include\recastnavigation;..\..\Source;..\..\Source\Runtime;..\..\Source\Programs;..\Generated\Runtime;..\Generated\Editor;..\..\Source\ThirdParty\ImGui;..\..\Source\ThirdParty\ImGui\backends;..\..\Source\ThirdParty\ImGuiNodeEditor;..\..\Source\ThirdParty\stb;..\..\Source\ThirdParty\json;..\..\Source\ThirdParty\lua\src;..\..\Source\ThirdParty\sol2\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <AdditionalDependencies>libfbxsdk.lib;PhysX_64.lib;PhysXCommon_64.lib;PhysXFoundation_64.lib;PhysXCooking_64.lib;PhysXExtensions_static_64.lib;PhysXPvdSDK_static_64.lib;PhysXVehicle_static_64.lib;PhysXCharacterKinematic_static_64.lib;NvCloth_x64.lib;Recast.lib;Detour.lib;DetourCrowd.lib;DetourTileCache.lib;DebugUtils.lib;d3d11.lib;dxgi.lib;dxguid.lib;d3dcompiler.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>..\..\Source\ThirdParty\FBX\lib\x64\release;..\..\Source\ThirdParty\PhysX\4.1\lib\x64\profile;..\..\Source\ThirdParty\NvCloth\1.1.6\lib\x64\release;..\..\Source\ThirdParty\RecastNavigation\1.6.0\lib\x64\release;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>/SOURCELINK:"$(IntDir)sourcelink.json" %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+    <Manifest>
+      <AdditionalManifestFiles>../../Source/Runtime/Launch/KurisuApp.manifest;%(AdditionalManifestFiles)</AdditionalManifestFiles>
+    </Manifest>
+    <PreBuildEvent>
+      <Command>powershell.exe -NoProfile -ExecutionPolicy Bypass -File "..\..\Setup\CrashDump\GenerateSourceLink.ps1" -OutputPath "$(IntDir)sourcelink.json"
+"..\..\Build\Bin\Shipping-windows-x86_64\KurisuHeaderTool.exe" Editor "..\..\Build\Generated\Editor" "..\..\Source\Editor"</Command>
+    </PreBuildEvent>
+    <PostBuildEvent>
+      <Command>copy /B /Y "..\..\Source\ThirdParty\FBX\lib\x64\release\libfbxsdk.dll" "..\Bin\Shipping-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\PhysX\4.1\lib\x64\profile\PhysX_64.dll" "..\Bin\Shipping-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\PhysX\4.1\lib\x64\profile\PhysXCommon_64.dll" "..\Bin\Shipping-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\PhysX\4.1\lib\x64\profile\PhysXFoundation_64.dll" "..\Bin\Shipping-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\PhysX\4.1\lib\x64\profile\PhysXCooking_64.dll" "..\Bin\Shipping-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\NvCloth\1.1.6\lib\x64\release\NvCloth_x64.dll" "..\Bin\Shipping-windows-x86_64"</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\Source\Editor\AnimBlueprintEditor\AnimBlueprintAssetCreator.h" />
+    <ClInclude Include="..\..\Source\Editor\AnimBlueprintEditor\AnimBlueprintEditor.h" />
+    <ClInclude Include="..\..\Source\Editor\AnimBlueprintEditor\AnimBlueprintEditorTab.h" />
+    <ClInclude Include="..\..\Source\Editor\AnimBlueprintEditor\Panels\AnimBlueprintDetailsPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\AnimBlueprintEditor\Panels\AnimBlueprintGraphPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\AnimSequenceEditor\AnimSequenceEditor.h" />
+    <ClInclude Include="..\..\Source\Editor\AnimSequenceEditor\AnimSequenceEditorTab.h" />
+    <ClInclude Include="..\..\Source\Editor\AnimSequenceEditor\Panels\AnimBrowserPanels.h" />
+    <ClInclude Include="..\..\Source\Editor\AnimSequenceEditor\Panels\AnimSequenceDetailsPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\AnimSequenceEditor\Panels\AnimTimelinePanel.h" />
+    <ClInclude Include="..\..\Source\Editor\Asset\FbxImporter\FbxImporter.h" />
+    <ClInclude Include="..\..\Source\Editor\AssetEditor\AssetEditor.h" />
+    <ClInclude Include="..\..\Source\Editor\AssetEditor\AssetEditorPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\AssetEditor\AssetEditorTab.h" />
+    <ClInclude Include="..\..\Source\Editor\AssetEditor\DockedAssetEditorTab.h" />
+    <ClInclude Include="..\..\Source\Editor\AssetEditor\EditorManager.h" />
+    <ClInclude Include="..\..\Source\Editor\AssetEditor\FPreviewScene.h" />
+    <ClInclude Include="..\..\Source\Editor\BlendSpaceEditor\BlendSpaceAssetCreator.h" />
+    <ClInclude Include="..\..\Source\Editor\BlendSpaceEditor\BlendSpaceEditor.h" />
+    <ClInclude Include="..\..\Source\Editor\BlendSpaceEditor\BlendSpaceEditorTab.h" />
+    <ClInclude Include="..\..\Source\Editor\BlendSpaceEditor\Panels\BlendSpacePlayPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\ContentDrawer\ContentDrawerPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\ContentDrawer\MeshThumbnailRenderer.h" />
+    <ClInclude Include="..\..\Source\Editor\Details\DetailsPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\Details\PropertyEditor.h" />
+    <ClInclude Include="..\..\Source\Editor\EditorUI\BottomDrawerBar.h" />
+    <ClInclude Include="..\..\Source\Editor\EditorUI\EditorCommand.h" />
+    <ClInclude Include="..\..\Source\Editor\EditorUI\EditorPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\EditorUI\EditorStyle.h" />
+    <ClInclude Include="..\..\Source\Editor\EditorUI\EditorTab.h" />
+    <ClInclude Include="..\..\Source\Editor\EditorUI\EditorTabContainer.h" />
+    <ClInclude Include="..\..\Source\Editor\EditorUI\EditorTitleBar.h" />
+    <ClInclude Include="..\..\Source\Editor\EditorUI\ImGuiRenderer.h" />
+    <ClInclude Include="..\..\Source\Editor\Gizmo\Gizmo.h" />
+    <ClInclude Include="..\..\Source\Editor\Gizmo\GizmoRenderer.h" />
+    <ClInclude Include="..\..\Source\Editor\KurisuEd\Editor.h" />
+    <ClInclude Include="..\..\Source\Editor\KurisuEd\EditorDragDrop.h" />
+    <ClInclude Include="..\..\Source\Editor\KurisuEd\EditorEngine.h" />
+    <ClInclude Include="..\..\Source\Editor\KurisuEd\EditorFileUtils.h" />
+    <ClInclude Include="..\..\Source\Editor\KurisuEd\EditorHierarchy.h" />
+    <ClInclude Include="..\..\Source\Editor\KurisuEd\EditorSelection.h" />
+    <ClInclude Include="..\..\Source\Editor\KurisuEd\EditorUndo.h" />
+    <ClInclude Include="..\..\Source\Editor\KurisuEd\GamePackager.h" />
+    <ClInclude Include="..\..\Source\Editor\KurisuEd\PlayInEditorDataTypes.h" />
+    <ClInclude Include="..\..\Source\Editor\LevelEditor\LevelEditorTab.h" />
+    <ClInclude Include="..\..\Source\Editor\LevelEditor\LevelEditorToolbar.h" />
+    <ClInclude Include="..\..\Source\Editor\LevelViewportLayout.h" />
+    <ClInclude Include="..\..\Source\Editor\MaterialEditor\MaterialEditor.h" />
+    <ClInclude Include="..\..\Source\Editor\MaterialEditor\MaterialEditorTab.h" />
+    <ClInclude Include="..\..\Source\Editor\MaterialEditor\Panels\MaterialDetailsPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\MaterialEditor\Panels\MaterialEditorPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\MaterialEditor\Panels\MaterialViewportPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\Outliner\OutlinerPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\OutputLog\OutputLogPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\ParticleSystemEditor\DistributionCustomization.h" />
+    <ClInclude Include="..\..\Source\Editor\ParticleSystemEditor\Panels\ParticleSystemCurveEditorPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\ParticleSystemEditor\Panels\ParticleSystemDetailsPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\ParticleSystemEditor\Panels\ParticleSystemEditorPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\ParticleSystemEditor\Panels\ParticleSystemEmitterPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\ParticleSystemEditor\Panels\ParticleSystemViewportPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\ParticleSystemEditor\ParticleSystemEditor.h" />
+    <ClInclude Include="..\..\Source\Editor\ParticleSystemEditor\ParticleSystemEditorTab.h" />
+    <ClInclude Include="..\..\Source\Editor\PhysicalMaterialEditor\PhysicalMaterialEditor.h" />
+    <ClInclude Include="..\..\Source\Editor\PhysicsAssetEditor\Panels\PhysicsAssetDetailsPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\PhysicsAssetEditor\Panels\PhysicsAssetEditorPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\PhysicsAssetEditor\Panels\PhysicsAssetGraphPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\PhysicsAssetEditor\Panels\PhysicsAssetSkeletonTreePanel.h" />
+    <ClInclude Include="..\..\Source\Editor\PhysicsAssetEditor\Panels\PhysicsAssetViewportPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\PhysicsAssetEditor\PhysicsAssetDebugRenderer.h" />
+    <ClInclude Include="..\..\Source\Editor\PhysicsAssetEditor\PhysicsAssetEditor.h" />
+    <ClInclude Include="..\..\Source\Editor\PhysicsAssetEditor\PhysicsAssetEditorMath.h" />
+    <ClInclude Include="..\..\Source\Editor\PhysicsAssetEditor\PhysicsAssetEditorTab.h" />
+    <ClInclude Include="..\..\Source\Editor\ProjectBrowser\ProjectBrowser.h" />
+    <ClInclude Include="..\..\Source\Editor\Rendering\CascadeFloorRenderer.h" />
+    <ClInclude Include="..\..\Source\Editor\Rendering\GridRenderer.h" />
+    <ClInclude Include="..\..\Source\Editor\Rendering\OutLineRenderer.h" />
+    <ClInclude Include="..\..\Source\Editor\Rendering\Outline.h" />
+    <ClInclude Include="..\..\Source\Editor\Rendering\SceneDepthRenderer.h" />
+    <ClInclude Include="..\..\Source\Editor\Settings\EditorSettings.h" />
+    <ClInclude Include="..\..\Source\Editor\SkeletalMeshEditor\Panels\BoneHierarchyPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\SkeletalMeshEditor\Panels\SkeletalMeshClothingPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\SkeletalMeshEditor\Panels\SkeletalMeshDetailsPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\SkeletalMeshEditor\Panels\SkeletalMeshEditorPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\SkeletalMeshEditor\Panels\SkeletalMeshInfoPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\SkeletalMeshEditor\Panels\SkeletalMeshSettingsPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\SkeletalMeshEditor\Panels\SkeletalMeshViewportPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\SkeletalMeshEditor\SkeletalMeshEditor.h" />
+    <ClInclude Include="..\..\Source\Editor\SkeletalMeshEditor\SkeletalMeshEditorTab.h" />
+    <ClInclude Include="..\..\Source\Editor\SkeletalPreviewEditor\SkeletalPreviewEditor.h" />
+    <ClInclude Include="..\..\Source\Editor\SkeletalPreviewEditor\SkeletalPreviewViewportPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\StaticMeshEditor\Panels\StaticMeshDetailsPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\StaticMeshEditor\Panels\StaticMeshEditorPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\StaticMeshEditor\Panels\StaticMeshInfoPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\StaticMeshEditor\Panels\StaticMeshSettingsPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\StaticMeshEditor\Panels\StaticMeshViewportPanel.h" />
+    <ClInclude Include="..\..\Source\Editor\StaticMeshEditor\StaticMeshEditor.h" />
+    <ClInclude Include="..\..\Source\Editor\StaticMeshEditor\StaticMeshEditorTab.h" />
+    <ClInclude Include="..\..\Source\Editor\UIEditor\Panels\UIEditorPanels.h" />
+    <ClInclude Include="..\..\Source\Editor\UIEditor\UIEditor.h" />
+    <ClInclude Include="..\..\Source\Editor\UIEditor\UIEditorTab.h" />
+    <ClInclude Include="..\..\Source\Editor\Viewports\EditorViewportClient.h" />
+    <ClInclude Include="..\..\Source\Editor\Viewports\LevelEditorViewport.h" />
+    <ClInclude Include="..\..\Source\Editor\Viewports\ViewportToolbarWidgets.h" />
+    <ClInclude Include="..\..\Source\Editor\Viewports\ViewportsPanel.h" />
+    <ClInclude Include="..\..\Source\ThirdParty\ImGui\backends\imgui_impl_dx11.h" />
+    <ClInclude Include="..\..\Source\ThirdParty\ImGui\backends\imgui_impl_win32.h" />
+    <ClInclude Include="..\..\Source\ThirdParty\ImGui\imconfig.h" />
+    <ClInclude Include="..\..\Source\ThirdParty\ImGui\imgui.h" />
+    <ClInclude Include="..\..\Source\ThirdParty\ImGui\imgui_internal.h" />
+    <ClInclude Include="..\..\Source\ThirdParty\ImGui\imstb_rectpack.h" />
+    <ClInclude Include="..\..\Source\ThirdParty\ImGui\imstb_textedit.h" />
+    <ClInclude Include="..\..\Source\ThirdParty\ImGui\imstb_truetype.h" />
+    <ClInclude Include="..\..\Source\ThirdParty\ImGuiNodeEditor\crude_json.h" />
+    <ClInclude Include="..\..\Source\ThirdParty\ImGuiNodeEditor\imgui_bezier_math.h" />
+    <ClInclude Include="..\..\Source\ThirdParty\ImGuiNodeEditor\imgui_bezier_math.inl" />
+    <ClInclude Include="..\..\Source\ThirdParty\ImGuiNodeEditor\imgui_canvas.h" />
+    <ClInclude Include="..\..\Source\ThirdParty\ImGuiNodeEditor\imgui_extra_math.h" />
+    <ClInclude Include="..\..\Source\ThirdParty\ImGuiNodeEditor\imgui_extra_math.inl" />
+    <ClInclude Include="..\..\Source\ThirdParty\ImGuiNodeEditor\imgui_node_editor.h" />
+    <ClInclude Include="..\..\Source\ThirdParty\ImGuiNodeEditor\imgui_node_editor_internal.h" />
+    <ClInclude Include="..\..\Source\ThirdParty\ImGuiNodeEditor\imgui_node_editor_internal.inl" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\Source\Editor\AnimBlueprintEditor\AnimBlueprintAssetCreator.cpp" />
+    <ClCompile Include="..\..\Source\Editor\AnimBlueprintEditor\AnimBlueprintEditor.cpp" />
+    <ClCompile Include="..\..\Source\Editor\AnimBlueprintEditor\AnimBlueprintEditorTab.cpp" />
+    <ClCompile Include="..\..\Source\Editor\AnimBlueprintEditor\Panels\AnimBlueprintDetailsPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\AnimBlueprintEditor\Panels\AnimBlueprintGraphPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\AnimSequenceEditor\AnimSequenceEditor.cpp" />
+    <ClCompile Include="..\..\Source\Editor\AnimSequenceEditor\AnimSequenceEditorTab.cpp" />
+    <ClCompile Include="..\..\Source\Editor\AnimSequenceEditor\Panels\AnimBrowserPanels.cpp" />
+    <ClCompile Include="..\..\Source\Editor\AnimSequenceEditor\Panels\AnimSequenceDetailsPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\AnimSequenceEditor\Panels\AnimTimelinePanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\Asset\FbxImporter\FbxImporter.cpp" />
+    <ClCompile Include="..\..\Source\Editor\AssetEditor\AssetEditor.cpp" />
+    <ClCompile Include="..\..\Source\Editor\AssetEditor\AssetEditorPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\AssetEditor\AssetEditorTab.cpp" />
+    <ClCompile Include="..\..\Source\Editor\AssetEditor\DockedAssetEditorTab.cpp" />
+    <ClCompile Include="..\..\Source\Editor\AssetEditor\EditorManager.cpp" />
+    <ClCompile Include="..\..\Source\Editor\AssetEditor\FPreviewScene.cpp" />
+    <ClCompile Include="..\..\Source\Editor\BlendSpaceEditor\BlendSpaceAssetCreator.cpp" />
+    <ClCompile Include="..\..\Source\Editor\BlendSpaceEditor\BlendSpaceEditor.cpp" />
+    <ClCompile Include="..\..\Source\Editor\BlendSpaceEditor\BlendSpaceEditorTab.cpp" />
+    <ClCompile Include="..\..\Source\Editor\BlendSpaceEditor\Panels\BlendSpacePlayPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\ContentDrawer\ContentDrawerPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\ContentDrawer\MeshThumbnailRenderer.cpp" />
+    <ClCompile Include="..\..\Source\Editor\Details\DetailsPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\EditorEntryPoint.cpp" />
+    <ClCompile Include="..\..\Source\Editor\EditorPCH.cpp">
+      <PrecompiledHeader>Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Editor\EditorUI\BottomDrawerBar.cpp" />
+    <ClCompile Include="..\..\Source\Editor\EditorUI\EditorCommand.cpp" />
+    <ClCompile Include="..\..\Source\Editor\EditorUI\EditorTabContainer.cpp" />
+    <ClCompile Include="..\..\Source\Editor\EditorUI\EditorTitleBar.cpp" />
+    <ClCompile Include="..\..\Source\Editor\EditorUI\ImGuiRenderer.cpp" />
+    <ClCompile Include="..\..\Source\Editor\Gizmo\Gizmo.cpp" />
+    <ClCompile Include="..\..\Source\Editor\Gizmo\GizmoRenderer.cpp" />
+    <ClCompile Include="..\..\Source\Editor\KurisuEd\EditorEngine.cpp" />
+    <ClCompile Include="..\..\Source\Editor\KurisuEd\EditorFileUtils.cpp" />
+    <ClCompile Include="..\..\Source\Editor\KurisuEd\EditorSelection.cpp" />
+    <ClCompile Include="..\..\Source\Editor\KurisuEd\EditorUndo.cpp" />
+    <ClCompile Include="..\..\Source\Editor\KurisuEd\GamePackager.cpp" />
+    <ClCompile Include="..\..\Source\Editor\KurisuEd\PlayLevel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\LevelEditor\LevelEditorTab.cpp" />
+    <ClCompile Include="..\..\Source\Editor\LevelEditor\LevelEditorToolbar.cpp" />
+    <ClCompile Include="..\..\Source\Editor\MaterialEditor\MaterialEditor.cpp" />
+    <ClCompile Include="..\..\Source\Editor\MaterialEditor\MaterialEditorTab.cpp" />
+    <ClCompile Include="..\..\Source\Editor\MaterialEditor\Panels\MaterialDetailsPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\MaterialEditor\Panels\MaterialViewportPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\Outliner\OutlinerPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\OutputLog\OutputLogPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\ParticleSystemEditor\DistributionCustomization.cpp" />
+    <ClCompile Include="..\..\Source\Editor\ParticleSystemEditor\Panels\ParticleSystemCurveEditorPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\ParticleSystemEditor\Panels\ParticleSystemDetailsPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\ParticleSystemEditor\Panels\ParticleSystemEmitterPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\ParticleSystemEditor\Panels\ParticleSystemViewportPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\ParticleSystemEditor\ParticleSystemEditor.cpp" />
+    <ClCompile Include="..\..\Source\Editor\ParticleSystemEditor\ParticleSystemEditorTab.cpp" />
+    <ClCompile Include="..\..\Source\Editor\PhysicalMaterialEditor\PhysicalMaterialEditor.cpp" />
+    <ClCompile Include="..\..\Source\Editor\PhysicsAssetEditor\Panels\PhysicsAssetDetailsPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\PhysicsAssetEditor\Panels\PhysicsAssetEditorPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\PhysicsAssetEditor\Panels\PhysicsAssetGraphPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\PhysicsAssetEditor\Panels\PhysicsAssetSkeletonTreePanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\PhysicsAssetEditor\Panels\PhysicsAssetViewportPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\PhysicsAssetEditor\PhysicsAssetDebugRenderer.cpp" />
+    <ClCompile Include="..\..\Source\Editor\PhysicsAssetEditor\PhysicsAssetEditor.cpp" />
+    <ClCompile Include="..\..\Source\Editor\PhysicsAssetEditor\PhysicsAssetEditorTab.cpp" />
+    <ClCompile Include="..\..\Source\Editor\ProjectBrowser\ProjectBrowser.cpp" />
+    <ClCompile Include="..\..\Source\Editor\Rendering\CascadeFloorRenderer.cpp" />
+    <ClCompile Include="..\..\Source\Editor\Rendering\GridRenderer.cpp" />
+    <ClCompile Include="..\..\Source\Editor\Rendering\OutLineRenderer.cpp" />
+    <ClCompile Include="..\..\Source\Editor\Rendering\SceneDepthRenderer.cpp" />
+    <ClCompile Include="..\..\Source\Editor\Settings\EditorSettings.cpp" />
+    <ClCompile Include="..\..\Source\Editor\SkeletalMeshEditor\Panels\BoneHierarchyPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\SkeletalMeshEditor\Panels\SkeletalMeshClothingPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\SkeletalMeshEditor\Panels\SkeletalMeshDetailsPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\SkeletalMeshEditor\Panels\SkeletalMeshEditorPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\SkeletalMeshEditor\Panels\SkeletalMeshInfoPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\SkeletalMeshEditor\Panels\SkeletalMeshSettingsPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\SkeletalMeshEditor\Panels\SkeletalMeshViewportPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\SkeletalMeshEditor\SkeletalMeshEditor.cpp" />
+    <ClCompile Include="..\..\Source\Editor\SkeletalMeshEditor\SkeletalMeshEditorTab.cpp" />
+    <ClCompile Include="..\..\Source\Editor\SkeletalPreviewEditor\SkeletalPreviewEditor.cpp" />
+    <ClCompile Include="..\..\Source\Editor\SkeletalPreviewEditor\SkeletalPreviewViewportPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\StaticMeshEditor\Panels\StaticMeshDetailsPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\StaticMeshEditor\Panels\StaticMeshEditorPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\StaticMeshEditor\Panels\StaticMeshInfoPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\StaticMeshEditor\Panels\StaticMeshSettingsPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\StaticMeshEditor\Panels\StaticMeshViewportPanel.cpp" />
+    <ClCompile Include="..\..\Source\Editor\StaticMeshEditor\StaticMeshEditor.cpp" />
+    <ClCompile Include="..\..\Source\Editor\StaticMeshEditor\StaticMeshEditorTab.cpp" />
+    <ClCompile Include="..\..\Source\Editor\UIEditor\Panels\UIEditorPanels.cpp" />
+    <ClCompile Include="..\..\Source\Editor\UIEditor\UIEditor.cpp" />
+    <ClCompile Include="..\..\Source\Editor\UIEditor\UIEditorTab.cpp" />
+    <ClCompile Include="..\..\Source\Editor\Viewports\EditorViewportClient.cpp" />
+    <ClCompile Include="..\..\Source\Editor\Viewports\LevelEditorViewport.cpp" />
+    <ClCompile Include="..\..\Source\Editor\Viewports\ViewportShowMenu.cpp" />
+    <ClCompile Include="..\..\Source\Editor\Viewports\ViewportToolbar.cpp" />
+    <ClCompile Include="..\..\Source\Editor\Viewports\ViewportsPanel.cpp" />
+    <ClCompile Include="..\..\Source\ThirdParty\ImGui\backends\imgui_impl_dx11.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\ImGui\backends\imgui_impl_win32.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\ImGui\imgui.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\ImGui\imgui_demo.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\ImGui\imgui_draw.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\ImGui\imgui_tables.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\ImGui\imgui_widgets.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\ImGuiNodeEditor\crude_json.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\ImGuiNodeEditor\imgui_canvas.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\ImGuiNodeEditor\imgui_node_editor.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\ImGuiNodeEditor\imgui_node_editor_api.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\..\Source\Runtime\Launch\KurisuApp.manifest" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="..\..\Source\Editor\Resources\KurisuEditor.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="KurisuEngine.vcxproj">
+      <Project>{1E19F22F-0A7C-81D4-B301-BA8A9F434D57}</Project>
+      <UseLibraryDependencyInputs>true</UseLibraryDependencyInputs>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

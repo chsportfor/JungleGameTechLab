@@ -1,0 +1,906 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Assets">
+      <UniqueIdentifier>{3824E0A7-24C6-0A7E-0D81-1ED2F9C191CE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Engine">
+      <UniqueIdentifier>{BD1F1CC7-29E0-97FD-F21A-E17A5E9ADCD9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Engine\Materials">
+      <UniqueIdentifier>{CEB2172B-3AEA-5FC2-43F4-C3E5AFAA86BB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Engine\Primitives">
+      <UniqueIdentifier>{782D3C83-6452-8B03-8D9D-709379218A21}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Engine\Textures">
+      <UniqueIdentifier>{30F68831-1CF0-B183-055D-4894F1F517F0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Fonts">
+      <UniqueIdentifier>{7158FC89-5DBB-8B2E-0641-C4E4F28257B1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\SceneData">
+      <UniqueIdentifier>{8F73FF7B-7B6C-1ECE-A49E-035390F6FDD9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\StaticMeshes">
+      <UniqueIdentifier>{74218F08-E082-6C16-69F0-B2C8D550A3D5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\StaticMeshes\McQueen">
+      <UniqueIdentifier>{510BC86E-BD18-F654-46FF-F13FB20BC20B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\StaticMeshes\McQueen_1">
+      <UniqueIdentifier>{0130F840-6D48-DF6A-36F5-6E04A2CC7304}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Textures">
+      <UniqueIdentifier>{0B35254A-77C0-920E-80D1-1503ECDBEE0E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Config">
+      <UniqueIdentifier>{5B583FAC-47FA-6982-30B5-7DD61CF6F0D2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core">
+      <UniqueIdentifier>{2EB4837C-1AEB-840D-C3D7-6A10AFED000F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\AssetSystem">
+      <UniqueIdentifier>{A2D86A4E-8ED1-89A0-B703-6F25A35B69AC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\AssetSystem\Asset">
+      <UniqueIdentifier>{B1FE0242-9DF8-2B94-8665-C2A472FE9100}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\AssetSystem\AssetFile">
+      <UniqueIdentifier>{B11EFD73-9D2E-A944-06E8-0D63F21698DD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Container">
+      <UniqueIdentifier>{800D9E36-6CDB-913C-556F-026341DC6DA1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\IO">
+      <UniqueIdentifier>{153F7134-811E-F0CF-8A36-7BA6F6945631}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Math">
+      <UniqueIdentifier>{C7E5BF15-3350-748C-7C8E-2532E83752E1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Object">
+      <UniqueIdentifier>{F461078A-6017-807F-E90B-7A5655C07683}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Pointer">
+      <UniqueIdentifier>{1E0B3436-0A6E-C3DA-B3F3-FB909F358F5D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Serialization">
+      <UniqueIdentifier>{3BC542B3-27A9-0309-9009-FE5B7C0CEE8A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Editor">
+      <UniqueIdentifier>{8C1A20B0-78BC-4A86-6177-5EDA4DB8D1D6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine">
+      <UniqueIdentifier>{DBC7D3B0-C769-FE86-B024-12DB9C6585D7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\Assets">
+      <UniqueIdentifier>{5D4A3130-C90A-AD66-9245-F6E3FEC4F142}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\Assets\Importers">
+      <UniqueIdentifier>{3199AF66-9DD0-F7FD-A6DA-5B2112911EF7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\Components">
+      <UniqueIdentifier>{102EE711-7C44-E5A7-C5BB-70C93111B62F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\Serialization">
+      <UniqueIdentifier>{A843FDD7-94D2-86A1-3DF1-9A9C295F9747}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Platform">
+      <UniqueIdentifier>{2AC788B4-1694-E3BF-3FAD-D1672BD9184E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Rendering">
+      <UniqueIdentifier>{E3AE1F7C-4F19-D4F2-9857-85980401B247}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Rendering\Primitives">
+      <UniqueIdentifier>{DE38A865-CAC7-312F-73E6-452A5F5442D5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Rendering\pipelines">
+      <UniqueIdentifier>{FBB399EF-6715-77FD-F082-BDAF5CE3ADBC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources">
+      <UniqueIdentifier>{000BCD17-6C75-818E-B5B3-3234215D5FE3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources\Fonts">
+      <UniqueIdentifier>{3935FD30-A5C0-6AF5-AED1-EDE91ADCC6F5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shaders">
+      <UniqueIdentifier>{EFAC8DF2-5B8C-0C8E-64A4-9764D00273EF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ThirdParty">
+      <UniqueIdentifier>{107145F9-FC28-8746-6530-60A251072237}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ThirdParty\ImGui">
+      <UniqueIdentifier>{3A7282D0-266B-A122-4F9D-86A73BF5802E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ThirdParty\Json">
+      <UniqueIdentifier>{B9A6234C-2532-9110-2E43-14059A4DED10}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\Asset.h">
+      <Filter>Core\AssetSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\Asset\FontAtlasAsset.h">
+      <Filter>Core\AssetSystem\Asset</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\Asset\Material.h">
+      <Filter>Core\AssetSystem\Asset</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\Asset\MeshGeometry.h">
+      <Filter>Core\AssetSystem\Asset</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\Asset\StaticMeshAsset.h">
+      <Filter>Core\AssetSystem\Asset</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\Asset\Texture2DAsset.h">
+      <Filter>Core\AssetSystem\Asset</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\AssetFile\AssetFile.h">
+      <Filter>Core\AssetSystem\AssetFile</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\AssetFile\AssetFileDocument.h">
+      <Filter>Core\AssetSystem\AssetFile</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\AssetFile\AssetFileJson.h">
+      <Filter>Core\AssetSystem\AssetFile</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\AssetFile\AssetFileSchema.h">
+      <Filter>Core\AssetSystem\AssetFile</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\AssetFile\FontAtlasAssetFile.h">
+      <Filter>Core\AssetSystem\AssetFile</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\AssetFile\MaterialAssetFile.h">
+      <Filter>Core\AssetSystem\AssetFile</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\AssetFile\StaticMeshAssetFile.h">
+      <Filter>Core\AssetSystem\AssetFile</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\AssetFile\Texture2DAssetFile.h">
+      <Filter>Core\AssetSystem\AssetFile</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\AssetManager.h">
+      <Filter>Core\AssetSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\HOW_TO_UPGRADE_UASSET.h">
+      <Filter>Core\AssetSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\Container\TArray.h">
+      <Filter>Core\Container</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\Container\TMap.h">
+      <Filter>Core\Container</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\Container\TQueue.h">
+      <Filter>Core\Container</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\Container\TSet.h">
+      <Filter>Core\Container</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\Container\TSparseArray.h">
+      <Filter>Core\Container</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\Container\TSparseArray.inl">
+      <Filter>Core\Container</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\Core.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\FrameTimer.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\IO\FileManager.h">
+      <Filter>Core\IO</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\IO\JsonUtil.h">
+      <Filter>Core\IO</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\Math\Color.h">
+      <Filter>Core\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\Math\FBoundingBox.h">
+      <Filter>Core\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\Math\Frustum.h">
+      <Filter>Core\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\Math\MathUtility.h">
+      <Filter>Core\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\Math\Matrix.h">
+      <Filter>Core\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\Math\Quat.h">
+      <Filter>Core\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\Math\Rotator.h">
+      <Filter>Core\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\Math\Transform.h">
+      <Filter>Core\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\Math\Vector.h">
+      <Filter>Core\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\Name.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\Object\ObejctID.h">
+      <Filter>Core\Object</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\Object\Object.h">
+      <Filter>Core\Object</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\Object\Object.inl">
+      <Filter>Core\Object</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\Object\ObjectArray.h">
+      <Filter>Core\Object</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\Object\ObjectFactory.h">
+      <Filter>Core\Object</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\Object\ObjectFactory.inl">
+      <Filter>Core\Object</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\Object\Objectiterator.h">
+      <Filter>Core\Object</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\Object\PropertyInfo.h">
+      <Filter>Core\Object</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\Object\WeakObjectPtr.h">
+      <Filter>Core\Object</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\Pointer\SharedPointer.h">
+      <Filter>Core\Pointer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\Serialization\Archive.h">
+      <Filter>Core\Serialization</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Core\enum.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Editor\AssetDragDrop.h">
+      <Filter>Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Editor\AssetPropertyPanel.h">
+      <Filter>Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Editor\Console.h">
+      <Filter>Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Editor\ContentBrowser.h">
+      <Filter>Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Editor\EditorCommands.h">
+      <Filter>Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Editor\EditorSetting.h">
+      <Filter>Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Editor\EditorUIManager.h">
+      <Filter>Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Editor\FEditorViewportClient.h">
+      <Filter>Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Editor\FViewport.h">
+      <Filter>Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Editor\Gizmo.h">
+      <Filter>Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Editor\ObjViewer.h">
+      <Filter>Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Editor\OverlayStat.h">
+      <Filter>Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Editor\SSplitter.h">
+      <Filter>Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Editor\SSplitterH.h">
+      <Filter>Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Editor\SSplitterV.h">
+      <Filter>Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Editor\SWindow.h">
+      <Filter>Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Engine\Actor.h">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Engine\Assets\Importers\AssetImporter.h">
+      <Filter>Engine\Assets\Importers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Engine\Assets\Importers\BuiltinAssetImporter.h">
+      <Filter>Engine\Assets\Importers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Engine\Assets\Importers\FontAtlasImporter.h">
+      <Filter>Engine\Assets\Importers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Engine\Assets\Importers\MaterialImporter.h">
+      <Filter>Engine\Assets\Importers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Engine\Assets\Importers\StaticMeshImporter.h">
+      <Filter>Engine\Assets\Importers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Engine\Assets\Importers\Texture2DImporter.h">
+      <Filter>Engine\Assets\Importers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Engine\Assets\InitializeAssets.h">
+      <Filter>Engine\Assets</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Engine\Assets\ObjImporter.h">
+      <Filter>Engine\Assets</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Engine\Assets\StaticMesh.h">
+      <Filter>Engine\Assets</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Engine\Components\ActorComponent.h">
+      <Filter>Engine\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Engine\Components\BillboardComponent.h">
+      <Filter>Engine\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Engine\Components\NameComponent.h">
+      <Filter>Engine\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Engine\Components\ParticleSubUVComponent.h">
+      <Filter>Engine\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Engine\Components\PrimitiveComponent.h">
+      <Filter>Engine\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Engine\Components\SceneComponent.h">
+      <Filter>Engine\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Engine\Components\UMeshComponent.h">
+      <Filter>Engine\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Engine\Components\UStaticMeshComponent.h">
+      <Filter>Engine\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Engine\Picking.h">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Engine\SceneManager.h">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Engine\Serialization\PropertyJson.h">
+      <Filter>Engine\Serialization</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Engine\Serialization\SceneData.h">
+      <Filter>Engine\Serialization</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Engine\StaticMeshActor.h">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Engine\World.h">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Platform\InputState.h">
+      <Filter>Platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Platform\WindowApplication.h">
+      <Filter>Platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Platform\WindowsBinArchive.h">
+      <Filter>Platform</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Rendering\BuiltinAssetNames.h">
+      <Filter>Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Rendering\Camera.h">
+      <Filter>Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Rendering\FontResource.h">
+      <Filter>Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Rendering\GraphicsPipeline.h">
+      <Filter>Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Rendering\Primitives\Circle.h">
+      <Filter>Rendering\Primitives</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Rendering\Primitives\Cube.h">
+      <Filter>Rendering\Primitives</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Rendering\Primitives\GizmoArrow.h">
+      <Filter>Rendering\Primitives</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Rendering\Primitives\Primitives.h">
+      <Filter>Rendering\Primitives</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Rendering\Primitives\Sphere.h">
+      <Filter>Rendering\Primitives</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Rendering\Primitives\Triangle.h">
+      <Filter>Rendering\Primitives</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Rendering\RenderInfo.h">
+      <Filter>Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Rendering\RenderView.h">
+      <Filter>Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Rendering\Renderer.h">
+      <Filter>Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Rendering\RenderingPipeline.h">
+      <Filter>Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Rendering\TextMesh.h">
+      <Filter>Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Rendering\VertexType.h">
+      <Filter>Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Rendering\pipelines\FCircle2DGraphicsPipeline.h">
+      <Filter>Rendering\pipelines</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Rendering\pipelines\FFullscreenGraphicsPipeline.h">
+      <Filter>Rendering\pipelines</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Rendering\pipelines\FLine2DGraphicsPipeline.h">
+      <Filter>Rendering\pipelines</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Rendering\pipelines\FLineGraphicsPipeline.h">
+      <Filter>Rendering\pipelines</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Rendering\pipelines\FMeshGraphicsPipeline.h">
+      <Filter>Rendering\pipelines</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Rendering\pipelines\FMeshShaderConstants.h">
+      <Filter>Rendering\pipelines</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Rendering\pipelines\FQuadGraphicsPipeline.h">
+      <Filter>Rendering\pipelines</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Rendering\pipelines\FStencilMarkGraphicsPipeline.h">
+      <Filter>Rendering\pipelines</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Rendering\pipelines\FStencilOutlineGraphicsPipeline.h">
+      <Filter>Rendering\pipelines</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Rendering\pipelines\FTextGraphicsPipeline.h">
+      <Filter>Rendering\pipelines</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Rendering\pipelines\FTriangle2DGraphicsPipeline.h">
+      <Filter>Rendering\pipelines</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Rendering\pipelines\FWorldAxisGraphicsPipeline.h">
+      <Filter>Rendering\pipelines</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\Rendering\pipelines\FWorldGridGraphicsPipeline.h">
+      <Filter>Rendering\pipelines</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\ThirdParty\ImGui\imconfig.h">
+      <Filter>ThirdParty\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\ThirdParty\ImGui\imgui.h">
+      <Filter>ThirdParty\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\ThirdParty\ImGui\imgui_impl_dx11.h">
+      <Filter>ThirdParty\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\ThirdParty\ImGui\imgui_impl_win32.h">
+      <Filter>ThirdParty\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\ThirdParty\ImGui\imgui_internal.h">
+      <Filter>ThirdParty\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\ThirdParty\ImGui\imstb_rectpack.h">
+      <Filter>ThirdParty\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\ThirdParty\ImGui\imstb_textedit.h">
+      <Filter>ThirdParty\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\ThirdParty\ImGui\imstb_truetype.h">
+      <Filter>ThirdParty\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\ThirdParty\Json\json.hpp">
+      <Filter>ThirdParty\Json</Filter>
+    </ClInclude>
+    <ClInclude Include="..\EngineLib\UMeshComponent.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\EngineLib\Core\AssetSystem\Asset.cpp">
+      <Filter>Core\AssetSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Core\AssetSystem\Asset\FontAtlasAsset.cpp">
+      <Filter>Core\AssetSystem\Asset</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Core\AssetSystem\Asset\Material.cpp">
+      <Filter>Core\AssetSystem\Asset</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Core\AssetSystem\Asset\StaticMeshAsset.cpp">
+      <Filter>Core\AssetSystem\Asset</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Core\AssetSystem\Asset\Texture2DAsset.cpp">
+      <Filter>Core\AssetSystem\Asset</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Core\AssetSystem\AssetFile\AssetFile.cpp">
+      <Filter>Core\AssetSystem\AssetFile</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Core\AssetSystem\AssetFile\AssetFileSchema.cpp">
+      <Filter>Core\AssetSystem\AssetFile</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Core\AssetSystem\AssetFile\FontAtlasAssetFile.cpp">
+      <Filter>Core\AssetSystem\AssetFile</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Core\AssetSystem\AssetFile\MaterialAssetFile.cpp">
+      <Filter>Core\AssetSystem\AssetFile</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Core\AssetSystem\AssetFile\StaticMeshAssetFile.cpp">
+      <Filter>Core\AssetSystem\AssetFile</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Core\AssetSystem\AssetFile\Texture2DAssetFile.cpp">
+      <Filter>Core\AssetSystem\AssetFile</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Core\AssetSystem\AssetManager.cpp">
+      <Filter>Core\AssetSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Core\Core.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Core\IO\FileManager.cpp">
+      <Filter>Core\IO</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Core\IO\JsonUtil.cpp">
+      <Filter>Core\IO</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Core\Math\MathUtility.cpp">
+      <Filter>Core\Math</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Core\Math\Matrix.cpp">
+      <Filter>Core\Math</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Core\Math\Quat.cpp">
+      <Filter>Core\Math</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Core\Math\Vector.cpp">
+      <Filter>Core\Math</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Core\Name.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Core\Object\Object.cpp">
+      <Filter>Core\Object</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Core\Object\ObjectFactory.cpp">
+      <Filter>Core\Object</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Core\Object\WeakObjectPtr.cpp">
+      <Filter>Core\Object</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Editor\AssetDragDrop.cpp">
+      <Filter>Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Editor\AssetPropertyPanel.cpp">
+      <Filter>Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Editor\Console.cpp">
+      <Filter>Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Editor\ContentBrowser.cpp">
+      <Filter>Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Editor\ContentBrowserCreation.cpp">
+      <Filter>Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Editor\ContentBrowserDeletion.cpp">
+      <Filter>Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Editor\EditorUIManager.cpp">
+      <Filter>Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Editor\FEditorViewportClient.cpp">
+      <Filter>Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Editor\FViewport.cpp">
+      <Filter>Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Editor\Gizmo.cpp">
+      <Filter>Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Editor\ObjViewer.cpp">
+      <Filter>Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Editor\OverlayStat.cpp">
+      <Filter>Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Editor\SSplitter.cpp">
+      <Filter>Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Editor\SSplitterH.cpp">
+      <Filter>Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Editor\SSplitterV.cpp">
+      <Filter>Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Editor\SWindow.cpp">
+      <Filter>Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Engine\Actor.cpp">
+      <Filter>Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Engine\Assets\Importers\AssetImporter.cpp">
+      <Filter>Engine\Assets\Importers</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Engine\Assets\Importers\BuiltinAssetImporter.cpp">
+      <Filter>Engine\Assets\Importers</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Engine\Assets\Importers\FontAtlasImporter.cpp">
+      <Filter>Engine\Assets\Importers</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Engine\Assets\Importers\MaterialImporter.cpp">
+      <Filter>Engine\Assets\Importers</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Engine\Assets\Importers\StaticMeshImporter.cpp">
+      <Filter>Engine\Assets\Importers</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Engine\Assets\Importers\Texture2DImporter.cpp">
+      <Filter>Engine\Assets\Importers</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Engine\Assets\InitializeAssets.cpp">
+      <Filter>Engine\Assets</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Engine\Assets\ObjImporter.cpp">
+      <Filter>Engine\Assets</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Engine\Components\ActorComponent.cpp">
+      <Filter>Engine\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Engine\Components\BillboardComponent.cpp">
+      <Filter>Engine\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Engine\Components\NameComponent.cpp">
+      <Filter>Engine\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Engine\Components\ParticleSubUVComponent.cpp">
+      <Filter>Engine\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Engine\Components\PrimitiveComponent.cpp">
+      <Filter>Engine\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Engine\Components\SceneComponent.cpp">
+      <Filter>Engine\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Engine\Components\UMeshComponent.cpp">
+      <Filter>Engine\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Engine\Components\UStaticMeshComponent.cpp">
+      <Filter>Engine\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Engine\Picking.cpp">
+      <Filter>Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Engine\SceneManager.cpp">
+      <Filter>Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Engine\Serialization\SceneData.cpp">
+      <Filter>Engine\Serialization</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Engine\StaticMeshActor.cpp">
+      <Filter>Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Engine\World.cpp">
+      <Filter>Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Platform\WindowsBinArchive.cpp">
+      <Filter>Platform</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Rendering\FontResource.cpp">
+      <Filter>Rendering</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Rendering\GraphicsPipeline.cpp">
+      <Filter>Rendering</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Rendering\Renderer.cpp">
+      <Filter>Rendering</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Rendering\RenderingPipeline.cpp">
+      <Filter>Rendering</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Rendering\TextMesh.cpp">
+      <Filter>Rendering</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Rendering\pipelines\FCircle2DGraphicsPipeline.cpp">
+      <Filter>Rendering\pipelines</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Rendering\pipelines\FFullscreenGraphicsPipeline.cpp">
+      <Filter>Rendering\pipelines</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Rendering\pipelines\FLine2DGraphicsPipeline.cpp">
+      <Filter>Rendering\pipelines</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Rendering\pipelines\FLineGraphicsPipeline.cpp">
+      <Filter>Rendering\pipelines</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Rendering\pipelines\FMeshGraphicsPipeline.cpp">
+      <Filter>Rendering\pipelines</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Rendering\pipelines\FQuadGraphicsPipeline.cpp">
+      <Filter>Rendering\pipelines</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Rendering\pipelines\FStencilMarkGraphicsPipeline.cpp">
+      <Filter>Rendering\pipelines</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Rendering\pipelines\FStencilOutlineGraphicsPipeline.cpp">
+      <Filter>Rendering\pipelines</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Rendering\pipelines\FTextGraphicsPipeline.cpp">
+      <Filter>Rendering\pipelines</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Rendering\pipelines\FTriangle2DGraphicsPipeline.cpp">
+      <Filter>Rendering\pipelines</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Rendering\pipelines\FWorldAxisGraphicsPipeline.cpp">
+      <Filter>Rendering\pipelines</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\Rendering\pipelines\FWorldGridGraphicsPipeline.cpp">
+      <Filter>Rendering\pipelines</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\ThirdParty\ImGui\imgui.cpp">
+      <Filter>ThirdParty\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\ThirdParty\ImGui\imgui_demo.cpp">
+      <Filter>ThirdParty\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\ThirdParty\ImGui\imgui_draw.cpp">
+      <Filter>ThirdParty\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\ThirdParty\ImGui\imgui_impl_dx11.cpp">
+      <Filter>ThirdParty\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\ThirdParty\ImGui\imgui_impl_win32.cpp">
+      <Filter>ThirdParty\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\ThirdParty\ImGui\imgui_tables.cpp">
+      <Filter>ThirdParty\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\ThirdParty\ImGui\imgui_widgets.cpp">
+      <Filter>ThirdParty\ImGui</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\EngineLib\Assets\Engine\Materials\Default.uasset">
+      <Filter>Assets\Engine\Materials</Filter>
+    </None>
+    <None Include="..\EngineLib\Assets\Engine\Primitives\Circle.uasset">
+      <Filter>Assets\Engine\Primitives</Filter>
+    </None>
+    <None Include="..\EngineLib\Assets\Engine\Primitives\Cube.uasset">
+      <Filter>Assets\Engine\Primitives</Filter>
+    </None>
+    <None Include="..\EngineLib\Assets\Engine\Primitives\Fullscreen.uasset">
+      <Filter>Assets\Engine\Primitives</Filter>
+    </None>
+    <None Include="..\EngineLib\Assets\Engine\Primitives\GizmoArrow.uasset">
+      <Filter>Assets\Engine\Primitives</Filter>
+    </None>
+    <None Include="..\EngineLib\Assets\Engine\Primitives\Quad.uasset">
+      <Filter>Assets\Engine\Primitives</Filter>
+    </None>
+    <None Include="..\EngineLib\Assets\Engine\Primitives\Sphere.uasset">
+      <Filter>Assets\Engine\Primitives</Filter>
+    </None>
+    <None Include="..\EngineLib\Assets\Engine\Primitives\Triangle.uasset">
+      <Filter>Assets\Engine\Primitives</Filter>
+    </None>
+    <None Include="..\EngineLib\Assets\Engine\Textures\White.uasset">
+      <Filter>Assets\Engine\Textures</Filter>
+    </None>
+    <None Include="..\EngineLib\Assets\Fonts\KoreanFullAtlas.uasset">
+      <Filter>Assets\Fonts</Filter>
+    </None>
+    <None Include="..\EngineLib\Assets\SceneData\22.Scene">
+      <Filter>Assets\SceneData</Filter>
+    </None>
+    <None Include="..\EngineLib\Assets\SceneData\McQueenTest.Scene">
+      <Filter>Assets\SceneData</Filter>
+    </None>
+    <None Include="..\EngineLib\Assets\SceneData\Test.Scene">
+      <Filter>Assets\SceneData</Filter>
+    </None>
+    <None Include="..\EngineLib\Assets\SceneData\khaha.Scene">
+      <Filter>Assets\SceneData</Filter>
+    </None>
+    <None Include="..\EngineLib\Assets\SceneData\zzzz.Scene">
+      <Filter>Assets\SceneData</Filter>
+    </None>
+    <None Include="..\EngineLib\Assets\StaticMeshes\McQueen\McQueen.obj">
+      <Filter>Assets\StaticMeshes\McQueen</Filter>
+    </None>
+    <None Include="..\EngineLib\Assets\StaticMeshes\McQueen\McQueen.pmesh">
+      <Filter>Assets\StaticMeshes\McQueen</Filter>
+    </None>
+    <None Include="..\EngineLib\Assets\StaticMeshes\McQueen\cube.obj">
+      <Filter>Assets\StaticMeshes\McQueen</Filter>
+    </None>
+    <None Include="..\EngineLib\Assets\StaticMeshes\McQueen_1\McQueen.obj">
+      <Filter>Assets\StaticMeshes\McQueen_1</Filter>
+    </None>
+    <None Include="..\EngineLib\Assets\StaticMeshes\McQueen_1\McQueen.pmesh">
+      <Filter>Assets\StaticMeshes\McQueen_1</Filter>
+    </None>
+    <None Include="..\EngineLib\Assets\Textures\CubeTextureSample.uasset">
+      <Filter>Assets\Textures</Filter>
+    </None>
+    <None Include="..\EngineLib\Assets\Textures\EarthTexture.uasset">
+      <Filter>Assets\Textures</Filter>
+    </None>
+    <None Include="..\EngineLib\Assets\Textures\Explosion_Alpha.uasset">
+      <Filter>Assets\Textures</Filter>
+    </None>
+    <None Include="..\EngineLib\Assets\Textures\LoadingScreen.uasset">
+      <Filter>Assets\Textures</Filter>
+    </None>
+    <None Include="..\EngineLib\Config\editor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\EngineLib\Config\imgui.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\EngineLib\Resources\Fonts\KoreanFullAtlas.json">
+      <Filter>Resources\Fonts</Filter>
+    </None>
+    <None Include="..\EngineLib\Resources\Fonts\KoreanFullAtlas.png">
+      <Filter>Resources\Fonts</Filter>
+    </None>
+    <None Include="..\EngineLib\Resources\Fonts\consola.ttf">
+      <Filter>Resources\Fonts</Filter>
+    </None>
+    <None Include="..\EngineLib\Resources\Fonts\consolab.ttf">
+      <Filter>Resources\Fonts</Filter>
+    </None>
+    <None Include="..\EngineLib\Resources\Fonts\consolai.ttf">
+      <Filter>Resources\Fonts</Filter>
+    </None>
+    <None Include="..\EngineLib\Resources\Fonts\consolaz.ttf">
+      <Filter>Resources\Fonts</Filter>
+    </None>
+    <None Include="..\EngineLib\Resources\Fonts\malgun.ttf">
+      <Filter>Resources\Fonts</Filter>
+    </None>
+    <None Include="..\EngineLib\Resources\Fonts\malgunbd.ttf">
+      <Filter>Resources\Fonts</Filter>
+    </None>
+    <None Include="..\EngineLib\Resources\Fonts\malgunsl.ttf">
+      <Filter>Resources\Fonts</Filter>
+    </None>
+    <None Include="..\EngineLib\Shaders\Circle2D.hlsl">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="..\EngineLib\Shaders\Fullscreen.hlsl">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="..\EngineLib\Shaders\Line.hlsl">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="..\EngineLib\Shaders\Line2D.hlsl">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="..\EngineLib\Shaders\Mesh.hlsl">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="..\EngineLib\Shaders\Quad.hlsl">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="..\EngineLib\Shaders\Text.hlsl">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="..\EngineLib\Shaders\Triangle2D.hlsl">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="..\EngineLib\Shaders\WorldAxis.hlsl">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="..\EngineLib\Shaders\WorldGrid.hlsl">
+      <Filter>Shaders</Filter>
+    </None>
+  </ItemGroup>
+</Project>

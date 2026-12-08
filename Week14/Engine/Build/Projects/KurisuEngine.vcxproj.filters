@@ -1,0 +1,2523 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source">
+      <UniqueIdentifier>{56EB95D1-428D-C0A7-2B48-D4FB178947F8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime">
+      <UniqueIdentifier>{89EE4F15-75BC-431B-5E50-B4414ABD1F80}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Animation">
+      <UniqueIdentifier>{B8260341-A44B-52C1-CD96-3751B91A51DF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Asset">
+      <UniqueIdentifier>{D8A570DD-C434-FAA6-6D53-0EA259C10A4D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Asset\FbxImporter">
+      <UniqueIdentifier>{59DCD48B-452D-C0CD-6E91-AE8F5A415337}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Asset\ObjImporter">
+      <UniqueIdentifier>{940D49DD-805E-341F-A9C2-22E19572C788}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Audio">
+      <UniqueIdentifier>{4A7F71DD-360E-FBA6-DF2C-0FA2CB9A0B4D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Camera">
+      <UniqueIdentifier>{E1AEE68E-4D1B-A289-160F-3AE7823AC4F1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Clothing">
+      <UniqueIdentifier>{10FDC237-7C34-0BCF-853E-6FF2F1F431C8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Collision">
+      <UniqueIdentifier>{E4A267FB-D0C7-B67B-F912-9C0BE596B599}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Components">
+      <UniqueIdentifier>{FE0B2996-6ACE-5C20-B37E-EBAC1F8035FE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Containers">
+      <UniqueIdentifier>{6EE95595-DAAB-891F-235C-18AC8F5D62FD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Core">
+      <UniqueIdentifier>{8190802D-EDF1-5D3B-765F-A4EDE2BF94FA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Core\Async">
+      <UniqueIdentifier>{6EFC404C-DABE-74D6-236F-03638F704DB4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Core\Delegate">
+      <UniqueIdentifier>{8BEACFDE-77A5-BF8A-205D-38D50CF7091B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Core\HAL">
+      <UniqueIdentifier>{C5E98124-3121-CABB-3A2B-2EDFA6E1F0B4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Core\Misc">
+      <UniqueIdentifier>{DC8FC2B4-C8B4-1135-F1FF-F6C4DD831053}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Core\Stats">
+      <UniqueIdentifier>{9FDC864D-0B9F-BAD7-544F-4964C05093B5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Core\Windows">
+      <UniqueIdentifier>{BB2BD3E5-2739-01CC-B01F-FDB61C2CCD82}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Curves">
+      <UniqueIdentifier>{909D5390-FC09-0F8B-C5FD-A6E8312931F3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Engine">
+      <UniqueIdentifier>{EE047994-5A71-348F-2365-CCEC8F9056F7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\GameFramework">
+      <UniqueIdentifier>{8009A58D-6CC4-9439-157C-0D840116DFC9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\GameFramework\Actor">
+      <UniqueIdentifier>{881D1931-7459-1C9B-DD6B-3492C9C6C4B5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\GameFramework\Animation">
+      <UniqueIdentifier>{6FA273FE-5BF4-4AEE-4413-88FE300464D7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Input">
+      <UniqueIdentifier>{48A1FEDD-3430-88A7-DD4E-9CA2C9BC984D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Json">
+      <UniqueIdentifier>{D277842D-3ED9-613B-C746-A8ED33A798FA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Json\Dom">
+      <UniqueIdentifier>{A106DBC7-0D3E-235F-1648-878282FE4958}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Landscape">
+      <UniqueIdentifier>{233925B0-0F5E-7430-38A9-59C0242D734E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Launch">
+      <UniqueIdentifier>{F3A3E9A3-5F10-A59E-2804-3DFC942FC706}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Launch\Windows">
+      <UniqueIdentifier>{2D9109D1-99A9-F0FA-6256-8094CE2D8594}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Math">
+      <UniqueIdentifier>{02D1852D-6E32-633B-F79F-A9ED63009AFA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\NavigationSystem">
+      <UniqueIdentifier>{CD96F5C8-397A-0409-427D-3245AEDFCA59}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Particles">
+      <UniqueIdentifier>{9FB29DDA-8BD7-EC5A-B422-D2EAA0A6EB78}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Particles\Module">
+      <UniqueIdentifier>{747F8488-E062-93C8-E965-C10455C85919}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Physics">
+      <UniqueIdentifier>{FB6AA665-E764-CFB7-D0D1-65C8BC6A3524}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Render">
+      <UniqueIdentifier>{D8F82CB2-4465-E8AC-0D59-800A79840A15}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Render\PostProcess">
+      <UniqueIdentifier>{0CA7B749-7815-0DC9-C1FE-C7C82DAC0265}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Render\RenderGraph">
+      <UniqueIdentifier>{1933376F-85A1-8CEE-CE8A-47EE3A38828A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Script">
+      <UniqueIdentifier>{AD3860B4-19A5-1BAF-E298-B30C4EC43D17}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Serialization">
+      <UniqueIdentifier>{D68250FA-C23D-40A6-6BF5-B8F0578F8A36}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Serialization\Formatter">
+      <UniqueIdentifier>{79992B03-65EB-02F3-4E0A-40033AFB1BDC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Tasks">
+      <UniqueIdentifier>{5E99BEDE-4A28-48A8-F346-5CA3DFB4584E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Terrain">
+      <UniqueIdentifier>{ED8A1092-D984-39E4-C2F1-CFF4AE8A9F50}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\Text">
+      <UniqueIdentifier>{3DB9892D-A91A-673B-3288-ADED9EE89DFA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\UI">
+      <UniqueIdentifier>{1621BDC9-8237-BB5F-CBAE-468137048CE7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Runtime\UObject">
+      <UniqueIdentifier>{046F93AA-F068-BCFC-D9D5-520DC56E2269}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\ThirdParty">
+      <UniqueIdentifier>{50428BA2-BC58-8938-05D0-145A71255AC0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\ThirdParty\DDSLoader">
+      <UniqueIdentifier>{51E5F23E-BDF2-2025-46D9-1C10B2E5ECDB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ThirdParty">
+      <UniqueIdentifier>{107145F9-FC28-8746-6530-60A251072237}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ThirdParty\Lua">
+      <UniqueIdentifier>{A191D211-8D5F-C617-76F3-363E6260A27C}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\Source\Runtime\Animation\AnimBlueprintCompiler.h">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Animation\AnimBlueprintData.h">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Animation\AnimBlueprintFile.h">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Animation\AnimDataModel.h">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Animation\AnimGraphInstance.h">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Animation\AnimInstance.h">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Animation\AnimNodeBase.h">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Animation\AnimNode_BlendSpacePlayer.h">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Animation\AnimNode_SequencePlayer.h">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Animation\AnimNode_SingleNode.h">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Animation\AnimNode_StateMachine.h">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Animation\AnimNode_TwoWayBlend.h">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Animation\AnimNotify.h">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Animation\AnimNotifyQueue.h">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Animation\AnimNotifyState.h">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Animation\AnimSequence.h">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Animation\AnimSequenceBase.h">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Animation\AnimSequenceFile.h">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Animation\AnimSingleNodeInstance.h">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Animation\AnimTypes.h">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Animation\AnimationAsset.h">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Animation\AnimationRuntime.h">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Animation\BlendSpace1D.h">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Animation\BlendSpaceFile.h">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Animation\BonePose.h">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Asset\AssetLoadProfiler.h">
+      <Filter>Source\Runtime\Asset</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Asset\AssetManager.h">
+      <Filter>Source\Runtime\Asset</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Asset\AssetUtils.h">
+      <Filter>Source\Runtime\Asset</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Asset\FbxImporter\FbxMeshBake.h">
+      <Filter>Source\Runtime\Asset\FbxImporter</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Asset\LandscapeHeightmap.h">
+      <Filter>Source\Runtime\Asset</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Asset\ObjImporter\ObjImporter.h">
+      <Filter>Source\Runtime\Asset\ObjImporter</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Asset\ObjImporter\ObjInfo.h">
+      <Filter>Source\Runtime\Asset\ObjImporter</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Asset\ObjImporter\StaticMeshBake.h">
+      <Filter>Source\Runtime\Asset\ObjImporter</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Asset\RenderAsset.h">
+      <Filter>Source\Runtime\Asset</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Audio\ActiveSound.h">
+      <Filter>Source\Runtime\Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Audio\AudioDevice.h">
+      <Filter>Source\Runtime\Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Audio\AudioMixer.h">
+      <Filter>Source\Runtime\Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Audio\AudioPlatform.h">
+      <Filter>Source\Runtime\Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Audio\AudioPlatformMiniaudio.h">
+      <Filter>Source\Runtime\Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Audio\MiniaudioInclude.h">
+      <Filter>Source\Runtime\Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Audio\SoundAttenuation.h">
+      <Filter>Source\Runtime\Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Audio\SoundBase.h">
+      <Filter>Source\Runtime\Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Audio\SoundWave.h">
+      <Filter>Source\Runtime\Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Camera\CameraActor.h">
+      <Filter>Source\Runtime\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Camera\CameraComponent.h">
+      <Filter>Source\Runtime\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Camera\CameraModifier.h">
+      <Filter>Source\Runtime\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Camera\CameraModifier_CameraShake.h">
+      <Filter>Source\Runtime\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Camera\CameraModifier_Photo.h">
+      <Filter>Source\Runtime\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Camera\CameraShakeBase.h">
+      <Filter>Source\Runtime\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Camera\PlayerCameraManager.h">
+      <Filter>Source\Runtime\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Camera\ViewportCameraMovement.h">
+      <Filter>Source\Runtime\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Clothing\ClothCore.h">
+      <Filter>Source\Runtime\Clothing</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Clothing\ClothingAsset.h">
+      <Filter>Source\Runtime\Clothing</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Clothing\ClothingSimulationNv.h">
+      <Filter>Source\Runtime\Clothing</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Clothing\ClothingTypes.h">
+      <Filter>Source\Runtime\Clothing</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Clothing\NvClothIncludes.h">
+      <Filter>Source\Runtime\Clothing</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Collision\GroundPicking.h">
+      <Filter>Source\Runtime\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Collision\HitResult.h">
+      <Filter>Source\Runtime\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Collision\Ray.h">
+      <Filter>Source\Runtime\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\ActorComponent.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\AmbientLightComponent.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\AudioComponent.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\BillboardComponent.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\BoxComponent.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\CapsuleComponent.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\CharacterMovementComponent.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\DecalComponent.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\DirectionalLightComponent.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\ExponentialHeightFogComponent.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\LightComponent.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\LightComponentBase.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\LocalLightComponent.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\MeshComponent.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\MovementComponent.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\ParticleSystemComponent.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\PathFollowingComponent.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\PawnMovementComponent.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\PointLightComponent.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\PrimitiveComponent.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\ProjectileMovementComponent.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\RotatingMovementComponent.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\SceneComponent.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\ScriptComponent.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\ShapeComponent.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\SkeletalMeshComponent.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\SkinnedMeshComponent.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\SphereComponent.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\SpotLightComponent.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\StaticMeshComponent.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Components\TextRenderComponent.h">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Containers\Array.h">
+      <Filter>Source\Runtime\Containers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Containers\Containers.h">
+      <Filter>Source\Runtime\Containers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Containers\IndirectArray.h">
+      <Filter>Source\Runtime\Containers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Containers\Map.h">
+      <Filter>Source\Runtime\Containers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Containers\Queue.h">
+      <Filter>Source\Runtime\Containers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Containers\Set.h">
+      <Filter>Source\Runtime\Containers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Containers\SparseArray.h">
+      <Filter>Source\Runtime\Containers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Containers\StringView.h">
+      <Filter>Source\Runtime\Containers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Core\Async\TaskPool.h">
+      <Filter>Source\Runtime\Core\Async</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Core\ConfigFile.h">
+      <Filter>Source\Runtime\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Core\CoreGlobals.h">
+      <Filter>Source\Runtime\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Core\Delegate\Delegate.h">
+      <Filter>Source\Runtime\Core\Delegate</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Core\EngineLog.h">
+      <Filter>Source\Runtime\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Core\EngineStatics.h">
+      <Filter>Source\Runtime\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Core\EngineString.h">
+      <Filter>Source\Runtime\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Core\EngineTimer.h">
+      <Filter>Source\Runtime\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Core\FrameTime.h">
+      <Filter>Source\Runtime\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Core\HAL\UnrealMemory.h">
+      <Filter>Source\Runtime\Core\HAL</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Core\Misc\Guid.h">
+      <Filter>Source\Runtime\Core\Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Core\Misc\Optional.h">
+      <Filter>Source\Runtime\Core\Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Core\Misc\Paths.h">
+      <Filter>Source\Runtime\Core\Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Core\Misc\Version.h">
+      <Filter>Source\Runtime\Core\Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Core\NamePool.h">
+      <Filter>Source\Runtime\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Core\NameTypes.h">
+      <Filter>Source\Runtime\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Core\SplashScreen.h">
+      <Filter>Source\Runtime\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Core\StatOverlay.h">
+      <Filter>Source\Runtime\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Core\Stats\EditorStats.h">
+      <Filter>Source\Runtime\Core\Stats</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Core\Stats\LightweightStats.h">
+      <Filter>Source\Runtime\Core\Stats</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Core\Types.h">
+      <Filter>Source\Runtime\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Core\Window.h">
+      <Filter>Source\Runtime\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Core\Windows\ResourceIds.h">
+      <Filter>Source\Runtime\Core\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Core\Windows\WindowsPlatformTime.h">
+      <Filter>Source\Runtime\Core\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Curves\CurveFloat.h">
+      <Filter>Source\Runtime\Curves</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Curves\CurveKeyUtils.h">
+      <Filter>Source\Runtime\Curves</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Engine\Engine.h">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Engine\EngineBaseTypes.h">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Engine\EngineTypes.h">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Engine\GameEngine.h">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Engine\GameInstance.h">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Engine\GameSettings.h">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Engine\GameViewportClient.h">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Engine\GameplayStatics.h">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Engine\Level.h">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Engine\LevelLifecycle.h">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Engine\LevelResourceHandlers.h">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Engine\LevelResourceStats.h">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Engine\LightSceneProxy.h">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Engine\ParticleSystemRender.h">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Engine\ParticleSystemSceneProxy.h">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Engine\PhotoCapture.h">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Engine\PostProcessSettings.h">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Engine\PrimitiveSceneProxy.h">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Engine\Scene.h">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Engine\SceneInterface.h">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Engine\SceneManagement.h">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Engine\SkeletalMeshSceneProxy.h">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Engine\ViewportClient.h">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Engine\World.h">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\EnginePCH.h">
+      <Filter>Source\Runtime</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\GameFramework\Actor.h">
+      <Filter>Source\Runtime\GameFramework</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\GameFramework\Actor\AmbientLightActor.h">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\GameFramework\Actor\BillboardActor.h">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\GameFramework\Actor\DecalActor.h">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\GameFramework\Actor\DirectionalLightActor.h">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\GameFramework\Actor\ExponentialHeightFogActor.h">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\GameFramework\Actor\KurisuCharacter.h">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\GameFramework\Actor\LightActorBase.h">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\GameFramework\Actor\MonsterTruckPawn.h">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\GameFramework\Actor\MyCharacter.h">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\GameFramework\Actor\ParticleSystemActor.h">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\GameFramework\Actor\PointLightActor.h">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\GameFramework\Actor\RootMotionTestCharacter.h">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\GameFramework\Actor\SkeletalMeshActor.h">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\GameFramework\Actor\SpotLightActor.h">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\GameFramework\Actor\StaticMeshActor.h">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\GameFramework\Actor\TextRenderActor.h">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\GameFramework\Animation\AnimNotifyState_AttackWindow.h">
+      <Filter>Source\Runtime\GameFramework\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\GameFramework\Animation\KurisuAnimInstance.h">
+      <Filter>Source\Runtime\GameFramework\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\GameFramework\Animation\MixamoAnimNodes.h">
+      <Filter>Source\Runtime\GameFramework\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\GameFramework\Animation\MyAnimInstance.h">
+      <Filter>Source\Runtime\GameFramework\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\GameFramework\Character.h">
+      <Filter>Source\Runtime\GameFramework</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\GameFramework\DefaultPawn.h">
+      <Filter>Source\Runtime\GameFramework</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\GameFramework\LevelTransitionVolume.h">
+      <Filter>Source\Runtime\GameFramework</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\GameFramework\MyPlayerController.h">
+      <Filter>Source\Runtime\GameFramework</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\GameFramework\Pawn.h">
+      <Filter>Source\Runtime\GameFramework</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\GameFramework\PlayerController.h">
+      <Filter>Source\Runtime\GameFramework</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\GameFramework\PlayerStart.h">
+      <Filter>Source\Runtime\GameFramework</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\GameFramework\SpringArmComponent.h">
+      <Filter>Source\Runtime\GameFramework</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Input\GameKeyboardInput.h">
+      <Filter>Source\Runtime\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Input\InputSystem.h">
+      <Filter>Source\Runtime\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Input\KeyCode.h">
+      <Filter>Source\Runtime\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Input\MouseButton.h">
+      <Filter>Source\Runtime\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Json\Dom\JsonObject.h">
+      <Filter>Source\Runtime\Json\Dom</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Json\Dom\JsonValue.h">
+      <Filter>Source\Runtime\Json\Dom</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Landscape\LandScapeRenderSystem.h">
+      <Filter>Source\Runtime\Landscape</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Landscape\LandscapeActor.h">
+      <Filter>Source\Runtime\Landscape</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Landscape\LandscapeCollision.h">
+      <Filter>Source\Runtime\Landscape</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Landscape\LandscapeCollisionComponent.h">
+      <Filter>Source\Runtime\Landscape</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Landscape\LandscapeComponent.h">
+      <Filter>Source\Runtime\Landscape</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Landscape\LandscapeHeightmapAtlas.h">
+      <Filter>Source\Runtime\Landscape</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Landscape\LandscapePicking.h">
+      <Filter>Source\Runtime\Landscape</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Landscape\LandscapeRender.h">
+      <Filter>Source\Runtime\Landscape</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Landscape\LandscapeSharedBuffers.h">
+      <Filter>Source\Runtime\Landscape</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Landscape\LandscapeStats.h">
+      <Filter>Source\Runtime\Landscape</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Landscape\LandscapeVertexFactory.h">
+      <Filter>Source\Runtime\Landscape</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Launch\EntryPoint.h">
+      <Filter>Source\Runtime\Launch</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Launch\LaunchEngineLoop.h">
+      <Filter>Source\Runtime\Launch</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Launch\Windows\WindowsCrashHandler.h">
+      <Filter>Source\Runtime\Launch\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Math\AABB.h">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Math\BVH.h">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Math\Box.h">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Math\BoxSphereBounds.h">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Math\Color.h">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Math\EngineMath.h">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Math\Frustum.h">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Math\MathUtility.h">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Math\Matrix.h">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Math\MatrixRegister.h">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Math\OBBTree.h">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Math\QuadTree.h">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Math\Quat.h">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Math\RandomStream.h">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Math\Rect.h">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Math\Rotator.h">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Math\Sphere.h">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Math\Transform.h">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Math\Vector.h">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Math\Vector2.h">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Math\Vector4.h">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Math\VectorRegister.h">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Math\VectorRegister_SSE.h">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\NavigationSystem\AITypes.h">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\NavigationSystem\NavDataGenerator.h">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\NavigationSystem\NavMeshBoundsVolume.h">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\NavigationSystem\NavMeshDebugStats.h">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\NavigationSystem\NavMeshPath.h">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\NavigationSystem\NavRelevantInterface.h">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\NavigationSystem\NavigationData.h">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\NavigationSystem\NavigationDataInterface.h">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\NavigationSystem\NavigationOctree.h">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\NavigationSystem\NavigationSystem.h">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\NavigationSystem\NavigationSystemHelpers.h">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\NavigationSystem\NavigationTypes.h">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\NavigationSystem\PImplRecastNavMesh.h">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\NavigationSystem\RecastDebugRenderer.h">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\NavigationSystem\RecastGeometryExport.h">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\NavigationSystem\RecastHelpers.h">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\NavigationSystem\RecastIncludes.h">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\NavigationSystem\RecastNavMesh.h">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\NavigationSystem\RecastNavMeshGenerator.h">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\Distributions.h">
+      <Filter>Source\Runtime\Particles</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\Module\ParticleModuleAcceleration.h">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\Module\ParticleModuleBeamNoise.h">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\Module\ParticleModuleCollision.h">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\Module\ParticleModuleColor.h">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\Module\ParticleModuleColorOverLife.h">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\Module\ParticleModuleEventGenerator.h">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\Module\ParticleModuleEventReceiverBase.h">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\Module\ParticleModuleEventReceiverKillAll.h">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\Module\ParticleModuleEventReceiverSpawn.h">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\Module\ParticleModuleLifetime.h">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\Module\ParticleModuleLocation.h">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\Module\ParticleModuleMeshRotationRate.h">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\Module\ParticleModuleRequired.h">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\Module\ParticleModuleSize.h">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\Module\ParticleModuleSizeMultiplyLife.h">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\Module\ParticleModuleSpawn.h">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\Module\ParticleModuleSubUV.h">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\Module\ParticleModuleTypeDataBase.h">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\Module\ParticleModuleTypeDataBeam.h">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\Module\ParticleModuleTypeDataMesh.h">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\Module\ParticleModuleTypeDataRibbon.h">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\Module\ParticleModuleVelocity.h">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\ParticleBeamEmitterInstance.h">
+      <Filter>Source\Runtime\Particles</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\ParticleEmitter.h">
+      <Filter>Source\Runtime\Particles</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\ParticleEmitterInstance.h">
+      <Filter>Source\Runtime\Particles</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\ParticleEventTypes.h">
+      <Filter>Source\Runtime\Particles</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\ParticleHelper.h">
+      <Filter>Source\Runtime\Particles</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\ParticleLODLevel.h">
+      <Filter>Source\Runtime\Particles</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\ParticleMeshEmitterInstance.h">
+      <Filter>Source\Runtime\Particles</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\ParticleModule.h">
+      <Filter>Source\Runtime\Particles</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\ParticleRibbonEmitterInstance.h">
+      <Filter>Source\Runtime\Particles</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\ParticleStats.h">
+      <Filter>Source\Runtime\Particles</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\ParticleSystem.h">
+      <Filter>Source\Runtime\Particles</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\ParticleSystemFile.h">
+      <Filter>Source\Runtime\Particles</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Particles\ParticleTypes.h">
+      <Filter>Source\Runtime\Particles</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Physics\BodyInstance.h">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Physics\BodySetup.h">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Physics\BodySetupCore.h">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Physics\ConstraintInstance.h">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Physics\FPhysXSimulationFilterCallback.h">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Physics\PhysScene.h">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Physics\PhysXConversions.h">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Physics\PhysXFilterShader.h">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Physics\PhysXIncludes.h">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Physics\PhysXSimulationEventCallback.h">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Physics\PhysicalMaterial.h">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Physics\PhysicalMaterialFile.h">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Physics\PhysicsAsset.h">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Physics\PhysicsAssetFile.h">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Physics\PhysicsAssetUtils.h">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Physics\PhysicsConstraintTemplate.h">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Physics\PhysicsCore.h">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Physics\PhysicsDebugDraw.h">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Physics\PhysicsFiltering.h">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Physics\PhysicsLock.h">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Physics\PhysicsQueryTypes.h">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Physics\PhysicsStats.h">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\AtlasAllocator.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\Buffer.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\D3D11TypeConversion.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\DecalData.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\ForwardLightTiles.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\GPUStats.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\GeometryGenerator.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\ImageLoader.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\LightRenderData.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\LightSceneInfo.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\LineBatcher.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\Material.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\MaterialFile.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\MaterialInterface.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\Mesh.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\MeshPassProcessor.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\MeshRenderData.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\ObjectConstants.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\PipelineState.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\PostProcess\CameraOverlayRenderer.h">
+      <Filter>Source\Runtime\Render\PostProcess</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\PostProcess\DepthOfFieldRenderer.h">
+      <Filter>Source\Runtime\Render\PostProcess</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\PostProcess\ExposureMeterRenderer.h">
+      <Filter>Source\Runtime\Render\PostProcess</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\PostProcess\FXAARenderer.h">
+      <Filter>Source\Runtime\Render\PostProcess</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\PostProcess\HeightFogRenderer.h">
+      <Filter>Source\Runtime\Render\PostProcess</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\PostProcess\LensFlareRenderer.h">
+      <Filter>Source\Runtime\Render\PostProcess</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\PostProcess\ToneMapData.h">
+      <Filter>Source\Runtime\Render\PostProcess</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\RealtimeGPUProfiler.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\RenderCommand.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\RenderDevice.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\RenderEnums.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\RenderGraph\RenderGraph.h">
+      <Filter>Source\Runtime\Render\RenderGraph</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\RenderPacket.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\RenderResourceManager.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\RenderStates.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\RenderTypes.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\RenderUtil.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\Renderer.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\RenderingInfo.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\SceneLightResources.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\SceneRenderData.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\SceneRenderOptions.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\SceneRenderer.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\SceneRendering.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\SceneView.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\SceneViewTargets.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\Shader.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\ShadowRendering.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\ShowFlags.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\ShowFlagsValues.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\SkeletalMesh.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\SkeletalMeshData.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\SkeletalMeshObject.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\SkinningStats.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\SkyboxRenderer.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\StaticMeshData.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\Swapchain.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\Texture.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\Texture2D.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\Vertex.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Render\VertexFactory.h">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Script\CoroutineScheduler.h">
+      <Filter>Source\Runtime\Script</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Script\LuaActorRef.h">
+      <Filter>Source\Runtime\Script</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Script\LuaBindings.h">
+      <Filter>Source\Runtime\Script</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Script\LuaBindingsInternal.h">
+      <Filter>Source\Runtime\Script</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Script\LuaScriptInstance.h">
+      <Filter>Source\Runtime\Script</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Script\LuaScriptManager.h">
+      <Filter>Source\Runtime\Script</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Script\LuaWidgetRef.h">
+      <Filter>Source\Runtime\Script</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Serialization\Archive.h">
+      <Filter>Source\Runtime\Serialization</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Serialization\ArchiveUObject.h">
+      <Filter>Source\Runtime\Serialization</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Serialization\DuplicateDataReader.h">
+      <Filter>Source\Runtime\Serialization</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Serialization\DuplicateDataWriter.h">
+      <Filter>Source\Runtime\Serialization</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Serialization\DuplicatedObject.h">
+      <Filter>Source\Runtime\Serialization</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Serialization\Formatter\BinaryArchiveFormatter.h">
+      <Filter>Source\Runtime\Serialization\Formatter</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Serialization\Formatter\JsonArchiveInputFormatter.h">
+      <Filter>Source\Runtime\Serialization\Formatter</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Serialization\Formatter\JsonArchiveOutputFormatter.h">
+      <Filter>Source\Runtime\Serialization\Formatter</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Serialization\JsonArchive.h">
+      <Filter>Source\Runtime\Serialization</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Serialization\LargeMemoryData.h">
+      <Filter>Source\Runtime\Serialization</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Serialization\MathSerialization.h">
+      <Filter>Source\Runtime\Serialization</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Serialization\MemoryArchive.h">
+      <Filter>Source\Runtime\Serialization</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Serialization\MemoryReader.h">
+      <Filter>Source\Runtime\Serialization</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Serialization\MemoryWriter.h">
+      <Filter>Source\Runtime\Serialization</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Serialization\StructuredArchive.h">
+      <Filter>Source\Runtime\Serialization</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Serialization\StructuredArchiveFormatter.h">
+      <Filter>Source\Runtime\Serialization</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Serialization\StructuredArchiveNameHelpers.h">
+      <Filter>Source\Runtime\Serialization</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Serialization\StructuredArchiveSlotBase.h">
+      <Filter>Source\Runtime\Serialization</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Serialization\StructuredArchiveSlots.h">
+      <Filter>Source\Runtime\Serialization</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Serialization\TypeSerializer.h">
+      <Filter>Source\Runtime\Serialization</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Tasks\LowLevelTask.h">
+      <Filter>Source\Runtime\Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Tasks\Task.h">
+      <Filter>Source\Runtime\Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Tasks\TaskBase.h">
+      <Filter>Source\Runtime\Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Tasks\TaskPipe.h">
+      <Filter>Source\Runtime\Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Tasks\TaskScheduler.h">
+      <Filter>Source\Runtime\Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Tasks\TaskTypes.h">
+      <Filter>Source\Runtime\Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Tasks\Tasks.h">
+      <Filter>Source\Runtime\Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Tasks\WorkStealingQueue.h">
+      <Filter>Source\Runtime\Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Terrain\TerrainData.h">
+      <Filter>Source\Runtime\Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Terrain\TerrainPicking.h">
+      <Filter>Source\Runtime\Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Text\Font.h">
+      <Filter>Source\Runtime\Text</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Text\TextRenderer.h">
+      <Filter>Source\Runtime\Text</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\Text\Utf8.h">
+      <Filter>Source\Runtime\Text</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\UI\Button.h">
+      <Filter>Source\Runtime\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\UI\Image.h">
+      <Filter>Source\Runtime\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\UI\PanelWidget.h">
+      <Filter>Source\Runtime\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\UI\ProgressBar.h">
+      <Filter>Source\Runtime\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\UI\TextBlock.h">
+      <Filter>Source\Runtime\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\UI\UIDrawList.h">
+      <Filter>Source\Runtime\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\UI\UIRenderer.h">
+      <Filter>Source\Runtime\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\UI\UserWidget.h">
+      <Filter>Source\Runtime\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\UI\ViewfinderWidget.h">
+      <Filter>Source\Runtime\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\UI\Widget.h">
+      <Filter>Source\Runtime\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\UI\WidgetSerializer.h">
+      <Filter>Source\Runtime\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\UObject\Casts.h">
+      <Filter>Source\Runtime\UObject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\UObject\Class.h">
+      <Filter>Source\Runtime\UObject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\UObject\Enum.h">
+      <Filter>Source\Runtime\UObject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\UObject\Field.h">
+      <Filter>Source\Runtime\UObject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\UObject\FindObjectFlags.h">
+      <Filter>Source\Runtime\UObject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\UObject\Function.h">
+      <Filter>Source\Runtime\UObject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\UObject\Object.h">
+      <Filter>Source\Runtime\UObject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\UObject\ObjectMacros.h">
+      <Filter>Source\Runtime\UObject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\UObject\ObjectPtr.h">
+      <Filter>Source\Runtime\UObject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\UObject\Property.h">
+      <Filter>Source\Runtime\UObject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\UObject\UObjectAnnotation.h">
+      <Filter>Source\Runtime\UObject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\UObject\UObjectGlobals.h">
+      <Filter>Source\Runtime\UObject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\UObject\UObjectHash.h">
+      <Filter>Source\Runtime\UObject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Runtime\UObject\UObjectIterator.h">
+      <Filter>Source\Runtime\UObject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\ThirdParty\DDSLoader\DDSTextureLoader11.h">
+      <Filter>Source\ThirdParty\DDSLoader</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\ThirdParty\lua\src\lapi.h">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\ThirdParty\lua\src\lauxlib.h">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\ThirdParty\lua\src\lcode.h">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\ThirdParty\lua\src\lctype.h">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\ThirdParty\lua\src\ldebug.h">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\ThirdParty\lua\src\ldo.h">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\ThirdParty\lua\src\lfunc.h">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\ThirdParty\lua\src\lgc.h">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\ThirdParty\lua\src\ljumptab.h">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\ThirdParty\lua\src\llex.h">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\ThirdParty\lua\src\llimits.h">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\ThirdParty\lua\src\lmem.h">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\ThirdParty\lua\src\lobject.h">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\ThirdParty\lua\src\lopcodes.h">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\ThirdParty\lua\src\lopnames.h">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\ThirdParty\lua\src\lparser.h">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\ThirdParty\lua\src\lprefix.h">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\ThirdParty\lua\src\lstate.h">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\ThirdParty\lua\src\lstring.h">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\ThirdParty\lua\src\ltable.h">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\ThirdParty\lua\src\ltm.h">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\ThirdParty\lua\src\lua.h">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\ThirdParty\lua\src\luaconf.h">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\ThirdParty\lua\src\lualib.h">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\ThirdParty\lua\src\lundump.h">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\ThirdParty\lua\src\lvm.h">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\ThirdParty\lua\src\lzio.h">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\Source\Runtime\Animation\AnimBlueprintCompiler.cpp">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Animation\AnimBlueprintFile.cpp">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Animation\AnimGraphInstance.cpp">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Animation\AnimInstance.cpp">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Animation\AnimNode_StateMachine.cpp">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Animation\AnimNotify.cpp">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Animation\AnimNotifyQueue.cpp">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Animation\AnimNotifyState.cpp">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Animation\AnimSequence.cpp">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Animation\AnimSequenceBase.cpp">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Animation\AnimSingleNodeInstance.cpp">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Animation\BlendSpace1D.cpp">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Animation\BlendSpaceFile.cpp">
+      <Filter>Source\Runtime\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Asset\AssetManager.cpp">
+      <Filter>Source\Runtime\Asset</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Asset\AssetUtils.cpp">
+      <Filter>Source\Runtime\Asset</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Asset\FbxImporter\FbxMeshBake.cpp">
+      <Filter>Source\Runtime\Asset\FbxImporter</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Asset\LandscapeHeightmap.cpp">
+      <Filter>Source\Runtime\Asset</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Asset\ObjImporter\ObjImporter.cpp">
+      <Filter>Source\Runtime\Asset\ObjImporter</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Asset\ObjImporter\StaticMeshBake.cpp">
+      <Filter>Source\Runtime\Asset\ObjImporter</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Audio\AudioDevice.cpp">
+      <Filter>Source\Runtime\Audio</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Audio\AudioMixer.cpp">
+      <Filter>Source\Runtime\Audio</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Audio\AudioPlatformMiniaudio.cpp">
+      <Filter>Source\Runtime\Audio</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Audio\MiniaudioImpl.cpp">
+      <Filter>Source\Runtime\Audio</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Audio\SoundAttenuation.cpp">
+      <Filter>Source\Runtime\Audio</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Audio\SoundWave.cpp">
+      <Filter>Source\Runtime\Audio</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Camera\CameraActor.cpp">
+      <Filter>Source\Runtime\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Camera\CameraComponent.cpp">
+      <Filter>Source\Runtime\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Camera\CameraModifier.cpp">
+      <Filter>Source\Runtime\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Camera\CameraModifier_CameraShake.cpp">
+      <Filter>Source\Runtime\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Camera\CameraModifier_Photo.cpp">
+      <Filter>Source\Runtime\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Camera\CameraShakeBase.cpp">
+      <Filter>Source\Runtime\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Camera\PlayerCameraManager.cpp">
+      <Filter>Source\Runtime\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Clothing\ClothCore.cpp">
+      <Filter>Source\Runtime\Clothing</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Clothing\ClothingAsset.cpp">
+      <Filter>Source\Runtime\Clothing</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Clothing\ClothingSimulationNv.cpp">
+      <Filter>Source\Runtime\Clothing</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Collision\GroundPicking.cpp">
+      <Filter>Source\Runtime\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Collision\HitResult.cpp">
+      <Filter>Source\Runtime\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Collision\Ray.cpp">
+      <Filter>Source\Runtime\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\ActorComponent.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\AmbientLightComponent.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\AudioComponent.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\BillboardComponent.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\BoxComponent.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\CapsuleComponent.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\CharacterMovementComponent.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\DecalComponent.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\DirectionalLightComponent.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\ExponentialHeightFogComponent.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\LightComponent.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\LightComponentBase.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\LocalLightComponent.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\MeshComponent.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\MovementComponent.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\ParticleSystemComponent.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\PathFollowingComponent.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\PawnMovementComponent.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\PointLightComponent.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\PrimitiveComponent.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\ProjectileMovementComponent.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\RotatingMovementComponent.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\SceneComponent.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\ScriptComponent.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\ShapeComponent.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\SkeletalMeshComponent.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\SkinnedMeshComponent.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\SphereComponent.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\SpotLightComponent.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\StaticMeshComponent.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Components\TextRenderComponent.cpp">
+      <Filter>Source\Runtime\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Core\Async\TaskPool.cpp">
+      <Filter>Source\Runtime\Core\Async</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Core\ConfigFile.cpp">
+      <Filter>Source\Runtime\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Core\CoreGlobals.cpp">
+      <Filter>Source\Runtime\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Core\EngineLog.cpp">
+      <Filter>Source\Runtime\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Core\EngineTimer.cpp">
+      <Filter>Source\Runtime\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Core\HAL\UnrealMemory.cpp">
+      <Filter>Source\Runtime\Core\HAL</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Core\Misc\Paths.cpp">
+      <Filter>Source\Runtime\Core\Misc</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Core\NamePool.cpp">
+      <Filter>Source\Runtime\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Core\NameTypes.cpp">
+      <Filter>Source\Runtime\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Core\SplashScreen.cpp">
+      <Filter>Source\Runtime\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Core\StatOverlay.cpp">
+      <Filter>Source\Runtime\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Core\Window.cpp">
+      <Filter>Source\Runtime\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Core\Windows\WindowsPlatformTime.cpp">
+      <Filter>Source\Runtime\Core\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Curves\CurveFloat.cpp">
+      <Filter>Source\Runtime\Curves</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Curves\CurveKeyUtils.cpp">
+      <Filter>Source\Runtime\Curves</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Engine\Engine.cpp">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Engine\EngineBaseTypes.cpp">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Engine\GameEngine.cpp">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Engine\GameInstance.cpp">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Engine\GameSettings.cpp">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Engine\GameViewportClient.cpp">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Engine\GameplayStatics.cpp">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Engine\Level.cpp">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Engine\LevelLifecycle.cpp">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Engine\LevelResourceHandlers.cpp">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Engine\LevelResourceStats.cpp">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Engine\LightSceneProxy.cpp">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Engine\ParticleSystemRender.cpp">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Engine\ParticleSystemSceneProxy.cpp">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Engine\PhotoCapture.cpp">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Engine\PostProcessSettings.cpp">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Engine\PrimitiveSceneProxy.cpp">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Engine\Scene.cpp">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Engine\SkeletalMeshSceneProxy.cpp">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Engine\World.cpp">
+      <Filter>Source\Runtime\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\EnginePCH.cpp">
+      <Filter>Source\Runtime</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\GameFramework\Actor.cpp">
+      <Filter>Source\Runtime\GameFramework</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\GameFramework\Actor\AmbientLightActor.cpp">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\GameFramework\Actor\BillboardActor.cpp">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\GameFramework\Actor\DecalActor.cpp">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\GameFramework\Actor\DirectionalLightActor.cpp">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\GameFramework\Actor\ExponentialHeightFogActor.cpp">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\GameFramework\Actor\KurisuCharacter.cpp">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\GameFramework\Actor\LightActorBase.cpp">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\GameFramework\Actor\MonsterTruckPawn.cpp">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\GameFramework\Actor\MyCharacter.cpp">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\GameFramework\Actor\ParticleSystemActor.cpp">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\GameFramework\Actor\PointLightActor.cpp">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\GameFramework\Actor\RootMotionTestCharacter.cpp">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\GameFramework\Actor\SkeletalMeshActor.cpp">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\GameFramework\Actor\SpotLightActor.cpp">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\GameFramework\Actor\StaticMeshActor.cpp">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\GameFramework\Actor\TextRenderActor.cpp">
+      <Filter>Source\Runtime\GameFramework\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\GameFramework\Animation\AnimNotifyState_AttackWindow.cpp">
+      <Filter>Source\Runtime\GameFramework\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\GameFramework\Animation\KurisuAnimInstance.cpp">
+      <Filter>Source\Runtime\GameFramework\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\GameFramework\Animation\MixamoAnimNodes.cpp">
+      <Filter>Source\Runtime\GameFramework\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\GameFramework\Animation\MyAnimInstance.cpp">
+      <Filter>Source\Runtime\GameFramework\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\GameFramework\Character.cpp">
+      <Filter>Source\Runtime\GameFramework</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\GameFramework\DefaultPawn.cpp">
+      <Filter>Source\Runtime\GameFramework</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\GameFramework\LevelTransitionVolume.cpp">
+      <Filter>Source\Runtime\GameFramework</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\GameFramework\MyPlayerController.cpp">
+      <Filter>Source\Runtime\GameFramework</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\GameFramework\Pawn.cpp">
+      <Filter>Source\Runtime\GameFramework</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\GameFramework\PlayerController.cpp">
+      <Filter>Source\Runtime\GameFramework</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\GameFramework\PlayerStart.cpp">
+      <Filter>Source\Runtime\GameFramework</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\GameFramework\SpringArmComponent.cpp">
+      <Filter>Source\Runtime\GameFramework</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Input\InputSystem.cpp">
+      <Filter>Source\Runtime\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Landscape\LandscapeActor.cpp">
+      <Filter>Source\Runtime\Landscape</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Landscape\LandscapeCollision.cpp">
+      <Filter>Source\Runtime\Landscape</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Landscape\LandscapeCollisionComponent.cpp">
+      <Filter>Source\Runtime\Landscape</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Landscape\LandscapeComponent.cpp">
+      <Filter>Source\Runtime\Landscape</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Landscape\LandscapeHeightmapAtlas.cpp">
+      <Filter>Source\Runtime\Landscape</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Landscape\LandscapePicking.cpp">
+      <Filter>Source\Runtime\Landscape</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Landscape\LandscapeRender.cpp">
+      <Filter>Source\Runtime\Landscape</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Landscape\LandscapeRenderSystem.cpp">
+      <Filter>Source\Runtime\Landscape</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Landscape\LandscapeSharedBuffers.cpp">
+      <Filter>Source\Runtime\Landscape</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Landscape\LandscapeVertexFactory.cpp">
+      <Filter>Source\Runtime\Landscape</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Launch\Launch.cpp">
+      <Filter>Source\Runtime\Launch</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Launch\LaunchEngineLoop.cpp">
+      <Filter>Source\Runtime\Launch</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Launch\Windows\LaunchWindows.cpp">
+      <Filter>Source\Runtime\Launch\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Launch\Windows\WindowsCrashHandler.cpp">
+      <Filter>Source\Runtime\Launch\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Math\Color.cpp">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Math\Frustum.cpp">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Math\Matrix.cpp">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Math\MatrixRegister.cpp">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Math\OBBTree.cpp">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Math\QuadTree.cpp">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Math\Quat.cpp">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Math\Rotator.cpp">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Math\Transform.cpp">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Math\Vector.cpp">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Math\Vector4.cpp">
+      <Filter>Source\Runtime\Math</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\NavigationSystem\NavMeshBoundsVolume.cpp">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\NavigationSystem\NavMeshPath.cpp">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\NavigationSystem\NavigationData.cpp">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\NavigationSystem\NavigationOctree.cpp">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\NavigationSystem\NavigationSystem.cpp">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\NavigationSystem\NavigationTypes.cpp">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\NavigationSystem\PImplRecastNavMesh.cpp">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\NavigationSystem\RecastDebugRenderer.cpp">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\NavigationSystem\RecastGeometryExport.cpp">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\NavigationSystem\RecastHelpers.cpp">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\NavigationSystem\RecastNavMesh.cpp">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\NavigationSystem\RecastNavMeshGenerator.cpp">
+      <Filter>Source\Runtime\NavigationSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\Distributions.cpp">
+      <Filter>Source\Runtime\Particles</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\Module\ParticleModuleAcceleration.cpp">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\Module\ParticleModuleBeamNoise.cpp">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\Module\ParticleModuleCollision.cpp">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\Module\ParticleModuleColor.cpp">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\Module\ParticleModuleColorOverLife.cpp">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\Module\ParticleModuleEventGenerator.cpp">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\Module\ParticleModuleEventReceiverBase.cpp">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\Module\ParticleModuleEventReceiverKillAll.cpp">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\Module\ParticleModuleEventReceiverSpawn.cpp">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\Module\ParticleModuleLifetime.cpp">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\Module\ParticleModuleLocation.cpp">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\Module\ParticleModuleMeshRotationRate.cpp">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\Module\ParticleModuleRequired.cpp">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\Module\ParticleModuleSize.cpp">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\Module\ParticleModuleSizeMultiplyLife.cpp">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\Module\ParticleModuleSpawn.cpp">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\Module\ParticleModuleSubUV.cpp">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\Module\ParticleModuleTypeDataBase.cpp">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\Module\ParticleModuleTypeDataBeam.cpp">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\Module\ParticleModuleTypeDataMesh.cpp">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\Module\ParticleModuleTypeDataRibbon.cpp">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\Module\ParticleModuleVelocity.cpp">
+      <Filter>Source\Runtime\Particles\Module</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\ParticleBeamEmitterInstance.cpp">
+      <Filter>Source\Runtime\Particles</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\ParticleEmitter.cpp">
+      <Filter>Source\Runtime\Particles</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\ParticleEmitterInstance.cpp">
+      <Filter>Source\Runtime\Particles</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\ParticleLODLevel.cpp">
+      <Filter>Source\Runtime\Particles</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\ParticleMeshEmitterInstance.cpp">
+      <Filter>Source\Runtime\Particles</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\ParticleModule.cpp">
+      <Filter>Source\Runtime\Particles</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\ParticleRibbonEmitterInstance.cpp">
+      <Filter>Source\Runtime\Particles</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\ParticleSystem.cpp">
+      <Filter>Source\Runtime\Particles</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Particles\ParticleSystemFile.cpp">
+      <Filter>Source\Runtime\Particles</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Physics\BodyInstance.cpp">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Physics\BodySetup.cpp">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Physics\BodySetupCore.cpp">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Physics\ConstraintInstance.cpp">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Physics\FPhysXSimulationFilterCallback.cpp">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Physics\PhysScene.cpp">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Physics\PhysXSimulationEventCallback.cpp">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Physics\PhysicalMaterial.cpp">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Physics\PhysicalMaterialFile.cpp">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Physics\PhysicsAsset.cpp">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Physics\PhysicsAssetFile.cpp">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Physics\PhysicsAssetUtils.cpp">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Physics\PhysicsConstraintTemplate.cpp">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Physics\PhysicsCore.cpp">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Physics\PhysicsDebugDraw.cpp">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Physics\PhysicsFiltering.cpp">
+      <Filter>Source\Runtime\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\AtlasAllocator.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\Buffer.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\ForwardLightTiles.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\GeometryGenerator.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\ImageLoader.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\LightSceneInfo.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\LineBatcher.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\Material.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\MaterialFile.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\Mesh.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\MeshPassProcessor.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\PipelineState.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\PostProcess\CameraOverlayRenderer.cpp">
+      <Filter>Source\Runtime\Render\PostProcess</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\PostProcess\DepthOfFieldRenderer.cpp">
+      <Filter>Source\Runtime\Render\PostProcess</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\PostProcess\ExposureMeterRenderer.cpp">
+      <Filter>Source\Runtime\Render\PostProcess</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\PostProcess\FXAARenderer.cpp">
+      <Filter>Source\Runtime\Render\PostProcess</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\PostProcess\HeightFogRenderer.cpp">
+      <Filter>Source\Runtime\Render\PostProcess</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\PostProcess\LensFlareRenderer.cpp">
+      <Filter>Source\Runtime\Render\PostProcess</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\RealtimeGPUProfiler.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\RenderCommand.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\RenderDevice.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\RenderGraph\RenderGraph.cpp">
+      <Filter>Source\Runtime\Render\RenderGraph</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\RenderResourceManager.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\RenderUtil.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\Renderer.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\SceneLightResources.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\SceneRenderer.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\Shader.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\ShadowSetup.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\ShowFlags.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\SkeletalMesh.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\SkeletalMeshData.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\SkeletalMeshObject.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\SkyboxRenderer.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\StaticMeshData.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\Swapchain.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\Texture.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\Texture2D.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\Vertex.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Render\VertexFactory.cpp">
+      <Filter>Source\Runtime\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Script\CoroutineScheduler.cpp">
+      <Filter>Source\Runtime\Script</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Script\LuaActorRef.cpp">
+      <Filter>Source\Runtime\Script</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Script\LuaBindings.cpp">
+      <Filter>Source\Runtime\Script</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Script\LuaBindingsActor.cpp">
+      <Filter>Source\Runtime\Script</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Script\LuaBindingsAnimation.cpp">
+      <Filter>Source\Runtime\Script</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Script\LuaBindingsInput.cpp">
+      <Filter>Source\Runtime\Script</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Script\LuaScriptInstance.cpp">
+      <Filter>Source\Runtime\Script</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Script\LuaScriptManager.cpp">
+      <Filter>Source\Runtime\Script</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Serialization\Archive.cpp">
+      <Filter>Source\Runtime\Serialization</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Serialization\ArchiveUObject.cpp">
+      <Filter>Source\Runtime\Serialization</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Serialization\DuplicateDataReader.cpp">
+      <Filter>Source\Runtime\Serialization</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Serialization\DuplicateDataWriter.cpp">
+      <Filter>Source\Runtime\Serialization</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Serialization\Formatter\BinaryArchiveFormatter.cpp">
+      <Filter>Source\Runtime\Serialization\Formatter</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Serialization\Formatter\JsonArchiveInputFormatter.cpp">
+      <Filter>Source\Runtime\Serialization\Formatter</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Serialization\Formatter\JsonArchiveOutputFormatter.cpp">
+      <Filter>Source\Runtime\Serialization\Formatter</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Serialization\JsonArchive.cpp">
+      <Filter>Source\Runtime\Serialization</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Serialization\LargeMemoryData.cpp">
+      <Filter>Source\Runtime\Serialization</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Serialization\MemoryArchive.cpp">
+      <Filter>Source\Runtime\Serialization</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Serialization\StructuredArchive.cpp">
+      <Filter>Source\Runtime\Serialization</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Serialization\StructuredArchiveFormatter.cpp">
+      <Filter>Source\Runtime\Serialization</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Tasks\TaskBase.cpp">
+      <Filter>Source\Runtime\Tasks</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Tasks\TaskPipe.cpp">
+      <Filter>Source\Runtime\Tasks</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Tasks\TaskScheduler.cpp">
+      <Filter>Source\Runtime\Tasks</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Terrain\TerrainData.cpp">
+      <Filter>Source\Runtime\Terrain</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Terrain\TerrainPicking.cpp">
+      <Filter>Source\Runtime\Terrain</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Text\Font.cpp">
+      <Filter>Source\Runtime\Text</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\Text\TextRenderer.cpp">
+      <Filter>Source\Runtime\Text</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\UI\Button.cpp">
+      <Filter>Source\Runtime\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\UI\Image.cpp">
+      <Filter>Source\Runtime\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\UI\PanelWidget.cpp">
+      <Filter>Source\Runtime\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\UI\ProgressBar.cpp">
+      <Filter>Source\Runtime\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\UI\TextBlock.cpp">
+      <Filter>Source\Runtime\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\UI\UIDrawList.cpp">
+      <Filter>Source\Runtime\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\UI\UIRenderer.cpp">
+      <Filter>Source\Runtime\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\UI\UserWidget.cpp">
+      <Filter>Source\Runtime\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\UI\ViewfinderWidget.cpp">
+      <Filter>Source\Runtime\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\UI\Widget.cpp">
+      <Filter>Source\Runtime\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\UI\WidgetSerializer.cpp">
+      <Filter>Source\Runtime\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\UObject\Class.cpp">
+      <Filter>Source\Runtime\UObject</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\UObject\Function.cpp">
+      <Filter>Source\Runtime\UObject</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\UObject\Object.cpp">
+      <Filter>Source\Runtime\UObject</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\UObject\Property.cpp">
+      <Filter>Source\Runtime\UObject</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\UObject\UObjectGlobals.cpp">
+      <Filter>Source\Runtime\UObject</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Runtime\UObject\UObjectHash.cpp">
+      <Filter>Source\Runtime\UObject</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\DDSLoader\DDSTextureLoader11.cpp">
+      <Filter>Source\ThirdParty\DDSLoader</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\lapi.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\lauxlib.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\lbaselib.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\lcode.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\lcorolib.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\lctype.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\ldblib.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\ldebug.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\ldo.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\ldump.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\lfunc.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\lgc.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\linit.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\liolib.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\llex.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\lmathlib.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\lmem.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\loadlib.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\lobject.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\lopcodes.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\loslib.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\lparser.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\lstate.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\lstring.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\lstrlib.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\ltable.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\ltablib.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\ltm.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\lundump.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\lutf8lib.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\lvm.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\ThirdParty\lua\src\lzio.c">
+      <Filter>ThirdParty\Lua</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

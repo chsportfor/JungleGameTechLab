@@ -1,0 +1,872 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="ObjViewer|x64">
+      <Configuration>ObjViewer</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Benchmark|x64">
+      <Configuration>Benchmark</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Benchmark_Debug|x64">
+      <Configuration>Benchmark_Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Game|x64">
+      <Configuration>Game</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Game_Debug|x64">
+      <Configuration>Game_Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{4A9CC297-36FF-513C-DF84-8AF2CBC61DBF}</ProjectGuid>
+    <IgnoreWarnCompileDuplicatedFilename>true</IgnoreWarnCompileDuplicatedFilename>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>HitoriEngine</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ObjViewer|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Benchmark|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Benchmark_Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Game|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Game_Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='ObjViewer|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Benchmark|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Benchmark_Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Game|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Game_Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <OutDir>$(ProjectDir)..\..\Build\Bin\Debug-windows-x86_64\</OutDir>
+    <IntDir>$(ProjectDir)..\..\Build\Intermediate\Debug-windows-x86_64\Debug\HitoriEngine\</IntDir>
+    <TargetName>HitoriEngine</TargetName>
+    <TargetExt>.lib</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>$(ProjectDir)..\..\Build\Bin\Release-windows-x86_64\</OutDir>
+    <IntDir>$(ProjectDir)..\..\Build\Intermediate\Release-windows-x86_64\Release\HitoriEngine\</IntDir>
+    <TargetName>HitoriEngine</TargetName>
+    <TargetExt>.lib</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ObjViewer|x64'">
+    <OutDir>$(ProjectDir)..\..\Build\Bin\ObjViewer-windows-x86_64\</OutDir>
+    <IntDir>$(ProjectDir)..\..\Build\Intermediate\ObjViewer-windows-x86_64\ObjViewer\HitoriEngine\</IntDir>
+    <TargetName>HitoriEngine</TargetName>
+    <TargetExt>.lib</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Benchmark|x64'">
+    <OutDir>$(ProjectDir)..\..\Build\Bin\Benchmark-windows-x86_64\</OutDir>
+    <IntDir>$(ProjectDir)..\..\Build\Intermediate\Benchmark-windows-x86_64\Benchmark\HitoriEngine\</IntDir>
+    <TargetName>HitoriEngine</TargetName>
+    <TargetExt>.lib</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Benchmark_Debug|x64'">
+    <OutDir>$(ProjectDir)..\..\Build\Bin\Benchmark_Debug-windows-x86_64\</OutDir>
+    <IntDir>$(ProjectDir)..\..\Build\Intermediate\Benchmark_Debug-windows-x86_64\Benchmark_Debug\HitoriEngine\</IntDir>
+    <TargetName>HitoriEngine</TargetName>
+    <TargetExt>.lib</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Game|x64'">
+    <OutDir>$(ProjectDir)..\..\Build\Bin\Game-windows-x86_64\</OutDir>
+    <IntDir>$(ProjectDir)..\..\Build\Intermediate\Game-windows-x86_64\Game\HitoriEngine\</IntDir>
+    <TargetName>HitoriEngine</TargetName>
+    <TargetExt>.lib</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Game_Debug|x64'">
+    <OutDir>$(ProjectDir)..\..\Build\Bin\Game_Debug-windows-x86_64\</OutDir>
+    <IntDir>$(ProjectDir)..\..\Build\Intermediate\Game_Debug-windows-x86_64\Game_Debug\HitoriEngine\</IntDir>
+    <TargetName>HitoriEngine</TargetName>
+    <TargetExt>.lib</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>EnginePCH.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;ENGINE_PLATFORM_WINDOWS;ENGINE_DEBUG;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>.;..\..\Intermediate\Generated\Runtime;..\ThirdParty\stb;..\ThirdParty\json;..\ThirdParty\Lua;..\ThirdParty\sol2;..\ThirdParty\FBX\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+      <MinimalRebuild>false</MinimalRebuild>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/bigobj /utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Lib>
+      <AdditionalDependencies>d3d11.lib;dxgi.lib;dxguid.lib;d3dcompiler.lib;xaudio2.lib;libfbxsdk-md.lib;libxml2-md.lib;zlib-md.lib;bcrypt.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>..\ThirdParty\FBX\lib\x64\debug;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Lib>
+    <ProjectReference>
+    </ProjectReference>
+    <PreBuildEvent>
+      <Command>"$(SolutionDir)/Build/Bin/Debug-windows-x86_64/HitoriHeaderTool.exe" Runtime "$(SolutionDir)/Intermediate/Generated/Runtime" "$(SolutionDir)/Source/Runtime"</Command>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>EnginePCH.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;ENGINE_PLATFORM_WINDOWS;ENGINE_RELEASE;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>.;..\..\Intermediate\Generated\Runtime;..\ThirdParty\stb;..\ThirdParty\json;..\ThirdParty\Lua;..\ThirdParty\sol2;..\ThirdParty\FBX\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Full</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/bigobj /utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+    <Lib>
+      <AdditionalDependencies>d3d11.lib;dxgi.lib;dxguid.lib;d3dcompiler.lib;xaudio2.lib;libfbxsdk-md.lib;libxml2-md.lib;zlib-md.lib;bcrypt.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>..\ThirdParty\FBX\lib\x64\release;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Lib>
+    <ProjectReference>
+    </ProjectReference>
+    <PreBuildEvent>
+      <Command>"$(SolutionDir)/Build/Bin/Release-windows-x86_64/HitoriHeaderTool.exe" Runtime "$(SolutionDir)/Intermediate/Generated/Runtime" "$(SolutionDir)/Source/Runtime"</Command>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='ObjViewer|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>EnginePCH.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;ENGINE_PLATFORM_WINDOWS;ENGINE_RELEASE;NDEBUG;OBJ_VIEWER;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>.;..\..\Intermediate\Generated\Runtime;..\ThirdParty\stb;..\ThirdParty\json;..\ThirdParty\Lua;..\ThirdParty\sol2;..\ThirdParty\FBX\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Full</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/bigobj /utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+    <Lib>
+      <AdditionalDependencies>d3d11.lib;dxgi.lib;dxguid.lib;d3dcompiler.lib;xaudio2.lib;libfbxsdk-md.lib;libxml2-md.lib;zlib-md.lib;bcrypt.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>..\ThirdParty\FBX\lib\x64\release;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Lib>
+    <ProjectReference>
+    </ProjectReference>
+    <PreBuildEvent>
+      <Command>"$(SolutionDir)/Build/Bin/ObjViewer-windows-x86_64/HitoriHeaderTool.exe" Runtime "$(SolutionDir)/Intermediate/Generated/Runtime" "$(SolutionDir)/Source/Runtime"</Command>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Benchmark|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>EnginePCH.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;ENGINE_PLATFORM_WINDOWS;ENGINE_RELEASE;NDEBUG;BENCHMARK;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>.;..\..\Intermediate\Generated\Runtime;..\ThirdParty\stb;..\ThirdParty\json;..\ThirdParty\Lua;..\ThirdParty\sol2;..\ThirdParty\FBX\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <EnableEnhancedInstructionSet>AdvancedVectorExtensions2</EnableEnhancedInstructionSet>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/bigobj /utf-8 /Gw %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+    <Lib>
+      <AdditionalDependencies>d3d11.lib;dxgi.lib;dxguid.lib;d3dcompiler.lib;xaudio2.lib;libfbxsdk-md.lib;libxml2-md.lib;zlib-md.lib;bcrypt.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>..\ThirdParty\FBX\lib\x64\release;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Lib>
+    <ProjectReference>
+    </ProjectReference>
+    <PreBuildEvent>
+      <Command>"$(SolutionDir)/Build/Bin/Benchmark-windows-x86_64/HitoriHeaderTool.exe" Runtime "$(SolutionDir)/Intermediate/Generated/Runtime" "$(SolutionDir)/Source/Runtime"</Command>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Benchmark_Debug|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>EnginePCH.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;ENGINE_PLATFORM_WINDOWS;ENGINE_DEBUG;_DEBUG;BENCHMARK;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>.;..\..\Intermediate\Generated\Runtime;..\ThirdParty\stb;..\ThirdParty\json;..\ThirdParty\Lua;..\ThirdParty\sol2;..\ThirdParty\FBX\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+      <MinimalRebuild>false</MinimalRebuild>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/bigobj /utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Lib>
+      <AdditionalDependencies>d3d11.lib;dxgi.lib;dxguid.lib;d3dcompiler.lib;xaudio2.lib;libfbxsdk-md.lib;libxml2-md.lib;zlib-md.lib;bcrypt.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>..\ThirdParty\FBX\lib\x64\debug;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Lib>
+    <ProjectReference>
+    </ProjectReference>
+    <PreBuildEvent>
+      <Command>"$(SolutionDir)/Build/Bin/Benchmark_Debug-windows-x86_64/HitoriHeaderTool.exe" Runtime "$(SolutionDir)/Intermediate/Generated/Runtime" "$(SolutionDir)/Source/Runtime"</Command>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Game|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>EnginePCH.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;ENGINE_PLATFORM_WINDOWS;ENGINE_RELEASE;NDEBUG;GAME;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>.;..\..\Intermediate\Generated\Runtime;..\ThirdParty\stb;..\ThirdParty\json;..\ThirdParty\Lua;..\ThirdParty\sol2;..\ThirdParty\FBX\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <EnableEnhancedInstructionSet>AdvancedVectorExtensions2</EnableEnhancedInstructionSet>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/bigobj /utf-8 /Gw %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+    <Lib>
+      <AdditionalDependencies>d3d11.lib;dxgi.lib;dxguid.lib;d3dcompiler.lib;xaudio2.lib;libfbxsdk-md.lib;libxml2-md.lib;zlib-md.lib;bcrypt.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>..\ThirdParty\FBX\lib\x64\release;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Lib>
+    <ProjectReference>
+    </ProjectReference>
+    <PreBuildEvent>
+      <Command>"$(SolutionDir)/Build/Bin/Game-windows-x86_64/HitoriHeaderTool.exe" Runtime "$(SolutionDir)/Intermediate/Generated/Runtime" "$(SolutionDir)/Source/Runtime"</Command>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Game_Debug|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>EnginePCH.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;ENGINE_PLATFORM_WINDOWS;ENGINE_DEBUG;_DEBUG;GAME;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>.;..\..\Intermediate\Generated\Runtime;..\ThirdParty\stb;..\ThirdParty\json;..\ThirdParty\Lua;..\ThirdParty\sol2;..\ThirdParty\FBX\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+      <MinimalRebuild>false</MinimalRebuild>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/bigobj /utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Lib>
+      <AdditionalDependencies>d3d11.lib;dxgi.lib;dxguid.lib;d3dcompiler.lib;xaudio2.lib;libfbxsdk-md.lib;libxml2-md.lib;zlib-md.lib;bcrypt.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>..\ThirdParty\FBX\lib\x64\debug;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Lib>
+    <ProjectReference>
+    </ProjectReference>
+    <PreBuildEvent>
+      <Command>"$(SolutionDir)/Build/Bin/Game_Debug-windows-x86_64/HitoriHeaderTool.exe" Runtime "$(SolutionDir)/Intermediate/Generated/Runtime" "$(SolutionDir)/Source/Runtime"</Command>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="Animation\AnimDataModel.h" />
+    <ClInclude Include="Animation\AnimInstance.h" />
+    <ClInclude Include="Animation\AnimNode_Base.h" />
+    <ClInclude Include="Animation\AnimNode_BlendSpacePlayer.h" />
+    <ClInclude Include="Animation\AnimNode_LayeredBoneBlend.h" />
+    <ClInclude Include="Animation\AnimNode_SequencePlayer.h" />
+    <ClInclude Include="Animation\AnimNode_StateMachine.h" />
+    <ClInclude Include="Animation\AnimNode_TwoWayBlend.h" />
+    <ClInclude Include="Animation\AnimSequence.h" />
+    <ClInclude Include="Animation\AnimSingleNodeInstance.h" />
+    <ClInclude Include="Animation\AnimationAsset.h" />
+    <ClInclude Include="Animation\AnimationCurve.h" />
+    <ClInclude Include="Animation\AnimationGraph.h" />
+    <ClInclude Include="Animation\AnimationRuntime.h" />
+    <ClInclude Include="Animation\BlendSpace1D.h" />
+    <ClInclude Include="Animation\Skeleton.h" />
+    <ClInclude Include="Asset\Asset.h" />
+    <ClInclude Include="Asset\AssetManager.h" />
+    <ClInclude Include="Asset\FbxImporter\FbxImporter.h" />
+    <ClInclude Include="Asset\LOD\StaticMeshLODGenerator.h" />
+    <ClInclude Include="Asset\LOD\StaticMeshLODSelector.h" />
+    <ClInclude Include="Asset\ModelBake.h" />
+    <ClInclude Include="Asset\ModelData.h" />
+    <ClInclude Include="Asset\ObjImporter\ObjImporter.h" />
+    <ClInclude Include="Asset\ObjImporter\ObjInfo.h" />
+    <ClInclude Include="Asset\ObjImporter\StaticMeshBake.h" />
+    <ClInclude Include="Camera\CameraActor.h" />
+    <ClInclude Include="Camera\CameraComponent.h" />
+    <ClInclude Include="Camera\CameraModifier.h" />
+    <ClInclude Include="Camera\CameraModifier_CameraShake.h" />
+    <ClInclude Include="Camera\CameraModifier_FOVTest.h" />
+    <ClInclude Include="Camera\CameraShakeBase.h" />
+    <ClInclude Include="Camera\CameraShakeHit.h" />
+    <ClInclude Include="Camera\CameraShakePattern.h" />
+    <ClInclude Include="Camera\CameraShakePatternWave.h" />
+    <ClInclude Include="Camera\CameraShakeSlam.h" />
+    <ClInclude Include="Camera\CameraShakeSourceComponent.h" />
+    <ClInclude Include="Camera\CameraTypes.h" />
+    <ClInclude Include="Camera\PlayerCameraManager.h" />
+    <ClInclude Include="Collision\CollisionShape.h" />
+    <ClInclude Include="Collision\HitResult.h" />
+    <ClInclude Include="Collision\PhysicsInterface.h" />
+    <ClInclude Include="Collision\PhysicsScene.h" />
+    <ClInclude Include="Collision\Ray.h" />
+    <ClInclude Include="Component\ActorComponent.h" />
+    <ClInclude Include="Component\AmbientLightComponent.h" />
+    <ClInclude Include="Component\BillboardComponent.h" />
+    <ClInclude Include="Component\BoxComponent.h" />
+    <ClInclude Include="Component\CapsuleComponent.h" />
+    <ClInclude Include="Component\CharacterMovementComponent.h" />
+    <ClInclude Include="Component\DecalComponent.h" />
+    <ClInclude Include="Component\DirectionalLightComponent.h" />
+    <ClInclude Include="Component\ExponentialHeightFogComponent.h" />
+    <ClInclude Include="Component\LightComponent.h" />
+    <ClInclude Include="Component\LightComponentBase.h" />
+    <ClInclude Include="Component\MeshComponent.h" />
+    <ClInclude Include="Component\MovementComponent.h" />
+    <ClInclude Include="Component\ParticleSubUVComponent.h" />
+    <ClInclude Include="Component\PointLightComponent.h" />
+    <ClInclude Include="Component\PrimitiveComponent.h" />
+    <ClInclude Include="Component\ProjectileMovementComponent.h" />
+    <ClInclude Include="Component\RotatingMovementComponent.h" />
+    <ClInclude Include="Component\SceneComponent.h" />
+    <ClInclude Include="Component\ScriptComponent.h" />
+    <ClInclude Include="Component\ShapeComponent.h" />
+    <ClInclude Include="Component\SkeletalMeshComponent.h" />
+    <ClInclude Include="Component\SkinnedMeshComponent.h" />
+    <ClInclude Include="Component\SphereComponent.h" />
+    <ClInclude Include="Component\SpotLightComponent.h" />
+    <ClInclude Include="Component\StaticMeshComponent.h" />
+    <ClInclude Include="Component\TextRenderComponent.h" />
+    <ClInclude Include="Containers\Array.h" />
+    <ClInclude Include="Containers\Containers.h" />
+    <ClInclude Include="Containers\IndirectArray.h" />
+    <ClInclude Include="Containers\Map.h" />
+    <ClInclude Include="Containers\Queue.h" />
+    <ClInclude Include="Containers\Set.h" />
+    <ClInclude Include="Containers\SparseArray.h" />
+    <ClInclude Include="Containers\StringView.h" />
+    <ClInclude Include="Core\Async\TaskPool.h" />
+    <ClInclude Include="Core\Delegate.h" />
+    <ClInclude Include="Core\Encoding.h" />
+    <ClInclude Include="Core\EngineLog.h" />
+    <ClInclude Include="Core\EngineStatics.h" />
+    <ClInclude Include="Core\EngineString.h" />
+    <ClInclude Include="Core\EngineTimer.h" />
+    <ClInclude Include="Core\HAL\UnrealMemory.h" />
+    <ClInclude Include="Core\Misc\Optional.h" />
+    <ClInclude Include="Core\NamePool.h" />
+    <ClInclude Include="Core\NameTypes.h" />
+    <ClInclude Include="Core\PathUtils.h" />
+    <ClInclude Include="Core\ResourcePaths.h" />
+    <ClInclude Include="Core\SplashScreen.h" />
+    <ClInclude Include="Core\StatOverlay.h" />
+    <ClInclude Include="Core\Stats\EditorStats.h" />
+    <ClInclude Include="Core\Stats\LightweightStats.h" />
+    <ClInclude Include="Core\Types.h" />
+    <ClInclude Include="Core\Window.h" />
+    <ClInclude Include="Core\Windows\WindowsPlatformTime.h" />
+    <ClInclude Include="Engine\DecalSceneProxy.h" />
+    <ClInclude Include="Engine\Engine.h" />
+    <ClInclude Include="Engine\EngineBaseTypes.h" />
+    <ClInclude Include="Engine\EngineTypes.h" />
+    <ClInclude Include="Engine\GameEngine.h" />
+    <ClInclude Include="Engine\GameViewportClient.h" />
+    <ClInclude Include="Engine\Level.h" />
+    <ClInclude Include="Engine\LightSceneProxy.h" />
+    <ClInclude Include="Engine\PrimitiveSceneProxy.h" />
+    <ClInclude Include="Engine\Scene.h" />
+    <ClInclude Include="Engine\World.h" />
+    <ClInclude Include="EnginePCH.h" />
+    <ClInclude Include="Game\Bullet.h" />
+    <ClInclude Include="Game\Coin.h" />
+    <ClInclude Include="Game\CoinLauncher.h" />
+    <ClInclude Include="Game\CoinMovementComponent.h" />
+    <ClInclude Include="Game\CoinRain.h" />
+    <ClInclude Include="GameFramework\Actor.h" />
+    <ClInclude Include="GameFramework\Actor\AmbientLightActor.h" />
+    <ClInclude Include="GameFramework\Actor\BillboardActor.h" />
+    <ClInclude Include="GameFramework\Actor\DecalActor.h" />
+    <ClInclude Include="GameFramework\Actor\DirectionalLightActor.h" />
+    <ClInclude Include="GameFramework\Actor\EnemyActor.h" />
+    <ClInclude Include="GameFramework\Actor\EnemyCharacter.h" />
+    <ClInclude Include="GameFramework\Actor\ExponentialHeightFogActor.h" />
+    <ClInclude Include="GameFramework\Actor\LayerCharacter.h" />
+    <ClInclude Include="GameFramework\Actor\LuaTestActor.h" />
+    <ClInclude Include="GameFramework\Actor\ParticleActor.h" />
+    <ClInclude Include="GameFramework\Actor\PlayerActor.h" />
+    <ClInclude Include="GameFramework\Actor\PointLightActor.h" />
+    <ClInclude Include="GameFramework\Actor\SkeletalMeshActor.h" />
+    <ClInclude Include="GameFramework\Actor\SpotLightActor.h" />
+    <ClInclude Include="GameFramework\Actor\StaticMeshActor.h" />
+    <ClInclude Include="GameFramework\Actor\TextRenderActor.h" />
+    <ClInclude Include="GameFramework\DefaultPawn.h" />
+    <ClInclude Include="GameFramework\Pawn.h" />
+    <ClInclude Include="GameFramework\PlayerController.h" />
+    <ClInclude Include="GameFramework\PlayerStart.h" />
+    <ClInclude Include="GameFramework\SpringArmComponent.h" />
+    <ClInclude Include="Input\InputSystem.h" />
+    <ClInclude Include="Input\KeyCode.h" />
+    <ClInclude Include="Input\MouseButton.h" />
+    <ClInclude Include="Json\Dom\JsonObject.h" />
+    <ClInclude Include="Json\Dom\JsonValue.h" />
+    <ClInclude Include="Launch\EntryPoint.h" />
+    <ClInclude Include="Launch\LaunchEngineLoop.h" />
+    <ClInclude Include="Math\BVH.h" />
+    <ClInclude Include="Math\Box.h" />
+    <ClInclude Include="Math\Color.h" />
+    <ClInclude Include="Math\EngineMath.h" />
+    <ClInclude Include="Math\Frustum.h" />
+    <ClInclude Include="Math\MathUtility.h" />
+    <ClInclude Include="Math\Matrix.h" />
+    <ClInclude Include="Math\MatrixRegister.h" />
+    <ClInclude Include="Math\Quat.h" />
+    <ClInclude Include="Math\Rotator.h" />
+    <ClInclude Include="Math\Sphere.h" />
+    <ClInclude Include="Math\Transform.h" />
+    <ClInclude Include="Math\Vector.h" />
+    <ClInclude Include="Math\Vector2.h" />
+    <ClInclude Include="Math\Vector4.h" />
+    <ClInclude Include="Math\VectorRegister.h" />
+    <ClInclude Include="Math\VectorRegister_SSE.h" />
+    <ClInclude Include="PreviewScene.h" />
+    <ClInclude Include="Render\Buffer.h" />
+    <ClInclude Include="Render\ColorBlendMode.h" />
+    <ClInclude Include="Render\ColorWorkflow.h" />
+    <ClInclude Include="Render\DecalRenderer.h" />
+    <ClInclude Include="Render\DepthViewRenderer.h" />
+    <ClInclude Include="Render\FXAARenderer.h" />
+    <ClInclude Include="Render\FogInfo.h" />
+    <ClInclude Include="Render\FogRenderer.h" />
+    <ClInclude Include="Render\GammaEncodeRenderer.h" />
+    <ClInclude Include="Render\GeometryGenerator.h" />
+    <ClInclude Include="Render\ImageLoader.h" />
+    <ClInclude Include="Render\LightInfo.h" />
+    <ClInclude Include="Render\LineBatcher.h" />
+    <ClInclude Include="Render\LocalLight.h" />
+    <ClInclude Include="Render\Material.h" />
+    <ClInclude Include="Render\MaterialInterface.h" />
+    <ClInclude Include="Render\Mesh.h" />
+    <ClInclude Include="Render\MeshRenderData.h" />
+    <ClInclude Include="Render\Occlusion\GPUOcclusion.h" />
+    <ClInclude Include="Render\PipelineState.h" />
+    <ClInclude Include="Render\RenderCommand.h" />
+    <ClInclude Include="Render\RenderDevice.h" />
+    <ClInclude Include="Render\RenderEnums.h" />
+    <ClInclude Include="Render\RenderPacket.h" />
+    <ClInclude Include="Render\RenderResourceManager.h" />
+    <ClInclude Include="Render\RenderStates.h" />
+    <ClInclude Include="Render\RenderUtil.h" />
+    <ClInclude Include="Render\Renderer.h" />
+    <ClInclude Include="Render\RenderingInfo.h" />
+    <ClInclude Include="Render\SceneRenderTargets.h" />
+    <ClInclude Include="Render\SceneRenderer.h" />
+    <ClInclude Include="Render\Shader.h" />
+    <ClInclude Include="Render\ShadowFilterSettings.h" />
+    <ClInclude Include="Render\ShadowMapManager.h" />
+    <ClInclude Include="Render\SkeletalMesh.h" />
+    <ClInclude Include="Render\SkyboxRenderer.h" />
+    <ClInclude Include="Render\StaticMeshData.h" />
+    <ClInclude Include="Render\Swapchain.h" />
+    <ClInclude Include="Render\Texture.h" />
+    <ClInclude Include="Render\Texture2D.h" />
+    <ClInclude Include="Render\TextureCube.h" />
+    <ClInclude Include="Render\TileLightCulling.h" />
+    <ClInclude Include="Render\Vertex.h" />
+    <ClInclude Include="Render\ViewMode.h" />
+    <ClInclude Include="Script\LuaBindings.h" />
+    <ClInclude Include="Script\LuaCoroutineScheduler.h" />
+    <ClInclude Include="Script\LuaScriptInstance.h" />
+    <ClInclude Include="Script\LuaScriptSystem.h" />
+    <ClInclude Include="Sequence\FloatRange.h" />
+    <ClInclude Include="Sequence\FrameTime.h" />
+    <ClInclude Include="Sequence\LevelSceneSequencePlayer.h" />
+    <ClInclude Include="Sequence\LevelSequence.h" />
+    <ClInclude Include="Sequence\LevelSequenceActor.h" />
+    <ClInclude Include="Sequence\MovieScene.h" />
+    <ClInclude Include="Sequence\MovieScene3DTransformSection.h" />
+    <ClInclude Include="Sequence\MovieScene3DTransformTrack.h" />
+    <ClInclude Include="Sequence\MovieSceneBinding.h" />
+    <ClInclude Include="Sequence\MovieSceneCameraCutSection.h" />
+    <ClInclude Include="Sequence\MovieSceneCameraCutTrack.h" />
+    <ClInclude Include="Sequence\MovieSceneCompletionMode.h" />
+    <ClInclude Include="Sequence\MovieSceneFadeSection.h" />
+    <ClInclude Include="Sequence\MovieSceneFadeTrack.h" />
+    <ClInclude Include="Sequence\MovieSceneFloatChannel.h" />
+    <ClInclude Include="Sequence\MovieSceneFloatValue.h" />
+    <ClInclude Include="Sequence\MovieScenePropertyTrack.h" />
+    <ClInclude Include="Sequence\MovieSceneSection.h" />
+    <ClInclude Include="Sequence\MovieSceneSequence.h" />
+    <ClInclude Include="Sequence\MovieSceneSequencePlayer.h" />
+    <ClInclude Include="Sequence\Sequence.h" />
+    <ClInclude Include="Serialization\Archive.h" />
+    <ClInclude Include="Serialization\ArchiveUObject.h" />
+    <ClInclude Include="Serialization\DuplicateDataReader.h" />
+    <ClInclude Include="Serialization\DuplicateDataWriter.h" />
+    <ClInclude Include="Serialization\DuplicatedObject.h" />
+    <ClInclude Include="Serialization\Formatter\BinaryArchiveFormatter.h" />
+    <ClInclude Include="Serialization\Formatter\JsonArchiveInputFormatter.h" />
+    <ClInclude Include="Serialization\Formatter\JsonArchiveOutputFormatter.h" />
+    <ClInclude Include="Serialization\JsonArchive.h" />
+    <ClInclude Include="Serialization\LargeMemoryData.h" />
+    <ClInclude Include="Serialization\MathSerialization.h" />
+    <ClInclude Include="Serialization\MemoryArchive.h" />
+    <ClInclude Include="Serialization\MemoryReader.h" />
+    <ClInclude Include="Serialization\MemoryWriter.h" />
+    <ClInclude Include="Serialization\SequenceSerialization.h" />
+    <ClInclude Include="Serialization\StructuredArchive.h" />
+    <ClInclude Include="Serialization\StructuredArchiveFormatter.h" />
+    <ClInclude Include="Serialization\StructuredArchiveNameHelpers.h" />
+    <ClInclude Include="Serialization\StructuredArchiveSlotBase.h" />
+    <ClInclude Include="Serialization\StructuredArchiveSlots.h" />
+    <ClInclude Include="Serialization\TypeSerializer.h" />
+    <ClInclude Include="Sound\SoundSystem.h" />
+    <ClInclude Include="Sound\VoiceCallback.h" />
+    <ClInclude Include="Text\Font.h" />
+    <ClInclude Include="Text\TextRenderer.h" />
+    <ClInclude Include="UI\CanvasWidget.h" />
+    <ClInclude Include="UI\ImageWidget.h" />
+    <ClInclude Include="UI\TextWidget.h" />
+    <ClInclude Include="UI\Widget.h" />
+    <ClInclude Include="UI\WidgetDrawElements.h" />
+    <ClInclude Include="UI\WidgetLayout.h" />
+    <ClInclude Include="UI\WidgetTree.h" />
+    <ClInclude Include="UObject\Casts.h" />
+    <ClInclude Include="UObject\Class.h" />
+    <ClInclude Include="UObject\FindObjectFlags.h" />
+    <ClInclude Include="UObject\Function.h" />
+    <ClInclude Include="UObject\Object.h" />
+    <ClInclude Include="UObject\ObjectMacros.h" />
+    <ClInclude Include="UObject\Property.h" />
+    <ClInclude Include="UObject\UObjectAnnotation.h" />
+    <ClInclude Include="UObject\UObjectGlobals.h" />
+    <ClInclude Include="UObject\UObjectHash.h" />
+    <ClInclude Include="UObject\UObjectIterator.h" />
+    <ClInclude Include="resource.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Animation\AnimInstance.cpp" />
+    <ClCompile Include="Animation\AnimNode_BlendSpacePlayer.cpp" />
+    <ClCompile Include="Animation\AnimNode_LayeredBoneBlend.cpp" />
+    <ClCompile Include="Animation\AnimNode_SequencePlayer.cpp" />
+    <ClCompile Include="Animation\AnimNode_StateMachine.cpp" />
+    <ClCompile Include="Animation\AnimNode_TwoWayBlend.cpp" />
+    <ClCompile Include="Animation\AnimSequence.cpp" />
+    <ClCompile Include="Animation\AnimSingleNodeInstance.cpp" />
+    <ClCompile Include="Animation\AnimationGraph.cpp" />
+    <ClCompile Include="Animation\AnimationRuntime.cpp" />
+    <ClCompile Include="Animation\BlendSpace1D.cpp" />
+    <ClCompile Include="Animation\Skeleton.cpp" />
+    <ClCompile Include="Asset\AssetManager.cpp" />
+    <ClCompile Include="Asset\FbxImporter\FbxImporter.cpp" />
+    <ClCompile Include="Asset\LOD\StaticMeshLODGenerator.cpp" />
+    <ClCompile Include="Asset\LOD\StaticMeshLODSelector.cpp" />
+    <ClCompile Include="Asset\ModelBake.cpp" />
+    <ClCompile Include="Asset\ObjImporter\ObjImporter.cpp" />
+    <ClCompile Include="Asset\ObjImporter\StaticMeshBake.cpp" />
+    <ClCompile Include="Camera\CameraActor.cpp" />
+    <ClCompile Include="Camera\CameraComponent.cpp" />
+    <ClCompile Include="Camera\CameraModifier.cpp" />
+    <ClCompile Include="Camera\CameraModifier_CameraShake.cpp" />
+    <ClCompile Include="Camera\CameraModifier_FOVTest.cpp" />
+    <ClCompile Include="Camera\CameraShakeBase.cpp" />
+    <ClCompile Include="Camera\CameraShakeHit.cpp" />
+    <ClCompile Include="Camera\CameraShakePattern.cpp" />
+    <ClCompile Include="Camera\CameraShakePatternWave.cpp" />
+    <ClCompile Include="Camera\CameraShakeSlam.cpp" />
+    <ClCompile Include="Camera\CameraShakeSourceComponent.cpp" />
+    <ClCompile Include="Camera\CameraTypes.cpp" />
+    <ClCompile Include="Camera\PlayerCameraManager.cpp" />
+    <ClCompile Include="Collision\CollisionShape.cpp" />
+    <ClCompile Include="Collision\HitResult.cpp" />
+    <ClCompile Include="Collision\PhysicsInterface.cpp" />
+    <ClCompile Include="Collision\PhysicsScene.cpp" />
+    <ClCompile Include="Collision\Ray.cpp" />
+    <ClCompile Include="Component\ActorComponent.cpp" />
+    <ClCompile Include="Component\AmbientLightComponent.cpp" />
+    <ClCompile Include="Component\BillboardComponent.cpp" />
+    <ClCompile Include="Component\BoxComponent.cpp" />
+    <ClCompile Include="Component\CapsuleComponent.cpp" />
+    <ClCompile Include="Component\CharacterMovementComponent.cpp" />
+    <ClCompile Include="Component\DecalComponent.cpp" />
+    <ClCompile Include="Component\DirectionalLightComponent.cpp" />
+    <ClCompile Include="Component\ExponentialHeightFogComponent.cpp" />
+    <ClCompile Include="Component\LightComponent.cpp" />
+    <ClCompile Include="Component\LightComponentBase.cpp" />
+    <ClCompile Include="Component\MeshComponent.cpp" />
+    <ClCompile Include="Component\MovementComponent.cpp" />
+    <ClCompile Include="Component\ParticleSubUVComponent.cpp" />
+    <ClCompile Include="Component\PointLightComponent.cpp" />
+    <ClCompile Include="Component\PrimitiveComponent.cpp" />
+    <ClCompile Include="Component\ProjectileMovementComponent.cpp" />
+    <ClCompile Include="Component\RotatingMovementComponent.cpp" />
+    <ClCompile Include="Component\SceneComponent.cpp" />
+    <ClCompile Include="Component\ScriptComponent.cpp" />
+    <ClCompile Include="Component\ShapeComponent.cpp" />
+    <ClCompile Include="Component\SkeletalMeshComponent.cpp" />
+    <ClCompile Include="Component\SkinnedMeshComponent.cpp" />
+    <ClCompile Include="Component\SphereComponent.cpp" />
+    <ClCompile Include="Component\SpotLightComponent.cpp" />
+    <ClCompile Include="Component\StaticMeshComponent.cpp" />
+    <ClCompile Include="Component\TextRenderComponent.cpp" />
+    <ClCompile Include="Core\Async\TaskPool.cpp" />
+    <ClCompile Include="Core\EngineLog.cpp" />
+    <ClCompile Include="Core\EngineTimer.cpp" />
+    <ClCompile Include="Core\HAL\UnrealMemory.cpp" />
+    <ClCompile Include="Core\NamePool.cpp" />
+    <ClCompile Include="Core\NameTypes.cpp" />
+    <ClCompile Include="Core\SplashScreen.cpp" />
+    <ClCompile Include="Core\StatOverlay.cpp" />
+    <ClCompile Include="Core\Window.cpp" />
+    <ClCompile Include="Core\Windows\WindowsPlatformTime.cpp" />
+    <ClCompile Include="Engine\DecalSceneProxy.cpp" />
+    <ClCompile Include="Engine\Engine.cpp" />
+    <ClCompile Include="Engine\EngineBaseTypes.cpp" />
+    <ClCompile Include="Engine\GameEngine.cpp" />
+    <ClCompile Include="Engine\GameViewportClient.cpp" />
+    <ClCompile Include="Engine\Level.cpp" />
+    <ClCompile Include="Engine\PrimitiveSceneProxy.cpp" />
+    <ClCompile Include="Engine\Scene.cpp" />
+    <ClCompile Include="Engine\World.cpp" />
+    <ClCompile Include="EnginePCH.cpp">
+      <PrecompiledHeader>Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="Game\Bullet.cpp" />
+    <ClCompile Include="Game\Coin.cpp" />
+    <ClCompile Include="Game\CoinLauncher.cpp" />
+    <ClCompile Include="Game\CoinMovementComponent.cpp" />
+    <ClCompile Include="Game\CoinRain.cpp" />
+    <ClCompile Include="GameFramework\Actor.cpp" />
+    <ClCompile Include="GameFramework\Actor\AmbientLightActor.cpp" />
+    <ClCompile Include="GameFramework\Actor\BillboardActor.cpp" />
+    <ClCompile Include="GameFramework\Actor\DecalActor.cpp" />
+    <ClCompile Include="GameFramework\Actor\DirectionalLightActor.cpp" />
+    <ClCompile Include="GameFramework\Actor\EnemyActor.cpp" />
+    <ClCompile Include="GameFramework\Actor\EnemyCharacter.cpp" />
+    <ClCompile Include="GameFramework\Actor\ExponentialHeightFogActor.cpp" />
+    <ClCompile Include="GameFramework\Actor\LayerCharacter.cpp" />
+    <ClCompile Include="GameFramework\Actor\LuaTestActor.cpp" />
+    <ClCompile Include="GameFramework\Actor\ParticleActor.cpp" />
+    <ClCompile Include="GameFramework\Actor\PlayerActor.cpp" />
+    <ClCompile Include="GameFramework\Actor\PointLightActor.cpp" />
+    <ClCompile Include="GameFramework\Actor\SkeletalMeshActor.cpp" />
+    <ClCompile Include="GameFramework\Actor\SpotLightActor.cpp" />
+    <ClCompile Include="GameFramework\Actor\StaticMeshActor.cpp" />
+    <ClCompile Include="GameFramework\Actor\TextRenderActor.cpp" />
+    <ClCompile Include="GameFramework\DefaultPawn.cpp" />
+    <ClCompile Include="GameFramework\Pawn.cpp" />
+    <ClCompile Include="GameFramework\PlayerController.cpp" />
+    <ClCompile Include="GameFramework\PlayerStart.cpp" />
+    <ClCompile Include="GameFramework\SpringArmComponent.cpp" />
+    <ClCompile Include="Input\InputSystem.cpp" />
+    <ClCompile Include="Launch\LaunchEngineLoop.cpp" />
+    <ClCompile Include="Math\Color.cpp" />
+    <ClCompile Include="Math\Frustum.cpp" />
+    <ClCompile Include="Math\Matrix.cpp" />
+    <ClCompile Include="Math\MatrixRegister.cpp" />
+    <ClCompile Include="Math\Quat.cpp" />
+    <ClCompile Include="Math\Rotator.cpp" />
+    <ClCompile Include="Math\Transform.cpp" />
+    <ClCompile Include="Math\Vector.cpp" />
+    <ClCompile Include="Math\Vector4.cpp" />
+    <ClCompile Include="PreviewScene.cpp" />
+    <ClCompile Include="Render\Buffer.cpp" />
+    <ClCompile Include="Render\DecalRenderer.cpp" />
+    <ClCompile Include="Render\DepthViewRenderer.cpp" />
+    <ClCompile Include="Render\FXAARenderer.cpp" />
+    <ClCompile Include="Render\FogRenderer.cpp" />
+    <ClCompile Include="Render\GammaEncodeRenderer.cpp" />
+    <ClCompile Include="Render\GeometryGenerator.cpp" />
+    <ClCompile Include="Render\ImageLoader.cpp" />
+    <ClCompile Include="Render\LineBatcher.cpp" />
+    <ClCompile Include="Render\LocalLight.cpp" />
+    <ClCompile Include="Render\Material.cpp" />
+    <ClCompile Include="Render\Mesh.cpp" />
+    <ClCompile Include="Render\Occlusion\GPUOcclusion.cpp" />
+    <ClCompile Include="Render\PipelineState.cpp" />
+    <ClCompile Include="Render\RenderCommand.cpp" />
+    <ClCompile Include="Render\RenderDevice.cpp" />
+    <ClCompile Include="Render\RenderResourceManager.cpp" />
+    <ClCompile Include="Render\RenderUtil.cpp" />
+    <ClCompile Include="Render\Renderer.cpp" />
+    <ClCompile Include="Render\SceneRenderTargets.cpp" />
+    <ClCompile Include="Render\SceneRenderer.cpp" />
+    <ClCompile Include="Render\Shader.cpp" />
+    <ClCompile Include="Render\ShadowMapManager.cpp" />
+    <ClCompile Include="Render\SkeletalMesh.cpp" />
+    <ClCompile Include="Render\SkyboxRenderer.cpp" />
+    <ClCompile Include="Render\StaticMeshData.cpp" />
+    <ClCompile Include="Render\Swapchain.cpp" />
+    <ClCompile Include="Render\Texture.cpp" />
+    <ClCompile Include="Render\Texture2D.cpp" />
+    <ClCompile Include="Render\TextureCube.cpp" />
+    <ClCompile Include="Render\TileLightCulling.cpp" />
+    <ClCompile Include="Render\Vertex.cpp" />
+    <ClCompile Include="Script\LuaBindings.cpp" />
+    <ClCompile Include="Script\LuaCoroutineScheduler.cpp" />
+    <ClCompile Include="Script\LuaScriptInstance.cpp" />
+    <ClCompile Include="Script\LuaScriptSystem.cpp" />
+    <ClCompile Include="Sequence\FloatRange.cpp" />
+    <ClCompile Include="Sequence\FrameTime.cpp" />
+    <ClCompile Include="Sequence\LevelSceneSequencePlayer.cpp" />
+    <ClCompile Include="Sequence\LevelSequence.cpp" />
+    <ClCompile Include="Sequence\LevelSequenceActor.cpp" />
+    <ClCompile Include="Sequence\MovieScene.cpp" />
+    <ClCompile Include="Sequence\MovieScene3DTransformSection.cpp" />
+    <ClCompile Include="Sequence\MovieScene3DTransformTrack.cpp" />
+    <ClCompile Include="Sequence\MovieSceneBinding.cpp" />
+    <ClCompile Include="Sequence\MovieSceneCameraCutSection.cpp" />
+    <ClCompile Include="Sequence\MovieSceneCameraCutTrack.cpp" />
+    <ClCompile Include="Sequence\MovieSceneFadeSection.cpp" />
+    <ClCompile Include="Sequence\MovieSceneFadeTrack.cpp" />
+    <ClCompile Include="Sequence\MovieSceneFloatChannel.cpp" />
+    <ClCompile Include="Sequence\MovieSceneFloatValue.cpp" />
+    <ClCompile Include="Sequence\MovieScenePropertyTrack.cpp" />
+    <ClCompile Include="Sequence\MovieSceneSection.cpp" />
+    <ClCompile Include="Sequence\MovieSceneSequence.cpp" />
+    <ClCompile Include="Sequence\MovieSceneSequencePlayer.cpp" />
+    <ClCompile Include="Serialization\Archive.cpp" />
+    <ClCompile Include="Serialization\ArchiveUObject.cpp" />
+    <ClCompile Include="Serialization\DuplicateDataReader.cpp" />
+    <ClCompile Include="Serialization\DuplicateDataWriter.cpp" />
+    <ClCompile Include="Serialization\Formatter\BinaryArchiveFormatter.cpp" />
+    <ClCompile Include="Serialization\Formatter\JsonArchiveInputFormatter.cpp" />
+    <ClCompile Include="Serialization\Formatter\JsonArchiveOutputFormatter.cpp" />
+    <ClCompile Include="Serialization\JsonArchive.cpp" />
+    <ClCompile Include="Serialization\LargeMemoryData.cpp" />
+    <ClCompile Include="Serialization\MemoryArchive.cpp" />
+    <ClCompile Include="Serialization\StructuredArchive.cpp" />
+    <ClCompile Include="Serialization\StructuredArchiveFormatter.cpp" />
+    <ClCompile Include="Sound\SoundSystem.cpp" />
+    <ClCompile Include="Text\Font.cpp" />
+    <ClCompile Include="Text\TextRenderer.cpp" />
+    <ClCompile Include="UI\CanvasWidget.cpp" />
+    <ClCompile Include="UI\ImageWidget.cpp" />
+    <ClCompile Include="UI\TextWidget.cpp" />
+    <ClCompile Include="UI\Widget.cpp" />
+    <ClCompile Include="UI\WidgetDrawElements.cpp" />
+    <ClCompile Include="UI\WidgetLayout.cpp" />
+    <ClCompile Include="UI\WidgetTree.cpp" />
+    <ClCompile Include="UObject\Class.cpp" />
+    <ClCompile Include="UObject\Function.cpp" />
+    <ClCompile Include="UObject\Object.cpp" />
+    <ClCompile Include="UObject\UObjectGlobals.cpp" />
+    <ClCompile Include="UObject\UObjectHash.cpp" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

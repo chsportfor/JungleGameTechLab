@@ -1,0 +1,228 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{02CE487E-EE85-8ACB-578D-6327436425BC}</ProjectGuid>
+    <IgnoreWarnCompileDuplicatedFilename>true</IgnoreWarnCompileDuplicatedFilename>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>KurisuGame</RootNamespace>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>$(ProjectDir)..\Bin\Debug-windows-x86_64\</OutDir>
+    <IntDir>$(ProjectDir)..\Intermediate\Debug-windows-x86_64\KurisuGame\</IntDir>
+    <TargetName>KurisuGame</TargetName>
+    <TargetExt>.exe</TargetExt>
+    <ExternalIncludePath>..\..\Source\ThirdParty\PhysX\include;$(ExternalIncludePath)</ExternalIncludePath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+    <OutDir>$(ProjectDir)..\Bin\Release-windows-x86_64\</OutDir>
+    <IntDir>$(ProjectDir)..\Intermediate\Release-windows-x86_64\KurisuGame\</IntDir>
+    <TargetName>KurisuGame</TargetName>
+    <TargetExt>.exe</TargetExt>
+    <ExternalIncludePath>..\..\Source\ThirdParty\PhysX\include;$(ExternalIncludePath)</ExternalIncludePath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>EnginePCH.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_DEBUG;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\Generated\Gameplay;..\..\Source;..\..\Source\Runtime;..\Generated\Runtime;..\..\Source\ThirdParty\stb;..\..\Source\ThirdParty\json;..\..\Source\ThirdParty\lua\src;..\..\Source\ThirdParty\sol2\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+      <MinimalRebuild>false</MinimalRebuild>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_DEBUG;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\Generated\Gameplay;..\..\Source;..\..\Source\Runtime;..\Generated\Runtime;..\..\Source\ThirdParty\stb;..\..\Source\ThirdParty\json;..\..\Source\ThirdParty\lua\src;..\..\Source\ThirdParty\sol2\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>PhysX_64.lib;PhysXCommon_64.lib;PhysXFoundation_64.lib;PhysXCooking_64.lib;PhysXExtensions_static_64.lib;PhysXPvdSDK_static_64.lib;PhysXCharacterKinematic_static_64.lib;PhysXVehicle_static_64.lib;NvClothDEBUG_x64.lib;d3d11.lib;dxgi.lib;dxguid.lib;d3dcompiler.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>..\..\Source\ThirdParty\PhysX\lib\x64\debug;..\..\Source\ThirdParty\NvCloth\lib\x64\debug;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>/IGNORE:4099 %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+    <Manifest>
+      <AdditionalManifestFiles>../../Source/Runtime/Launch/KurisuApp.manifest;%(AdditionalManifestFiles)</AdditionalManifestFiles>
+    </Manifest>
+    <PreBuildEvent>
+      <Command>"..\..\Build\Bin\Debug-windows-x86_64\KurisuHeaderTool.exe" Gameplay "..\..\Build\Generated\Gameplay" "..\..\Source\Gameplay"</Command>
+    </PreBuildEvent>
+    <PostBuildEvent>
+      <Command>copy /B /Y "..\..\Source\ThirdParty\PhysX\lib\x64\debug\PhysX_64.dll" "..\Bin\Debug-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\PhysX\lib\x64\debug\PhysXCommon_64.dll" "..\Bin\Debug-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\PhysX\lib\x64\debug\PhysXFoundation_64.dll" "..\Bin\Debug-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\PhysX\lib\x64\debug\PhysXCooking_64.dll" "..\Bin\Debug-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\NvCloth\lib\x64\debug\NvClothDEBUG_x64.dll" "..\Bin\Debug-windows-x86_64"</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>EnginePCH.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_RELEASE;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\Generated\Gameplay;..\..\Source;..\..\Source\Runtime;..\Generated\Runtime;..\..\Source\ThirdParty\stb;..\..\Source\ThirdParty\json;..\..\Source\ThirdParty\lua\src;..\..\Source\ThirdParty\sol2\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Full</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_RELEASE;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\Generated\Gameplay;..\..\Source;..\..\Source\Runtime;..\Generated\Runtime;..\..\Source\ThirdParty\stb;..\..\Source\ThirdParty\json;..\..\Source\ThirdParty\lua\src;..\..\Source\ThirdParty\sol2\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <AdditionalDependencies>PhysX_64.lib;PhysXCommon_64.lib;PhysXFoundation_64.lib;PhysXCooking_64.lib;PhysXExtensions_static_64.lib;PhysXPvdSDK_static_64.lib;PhysXCharacterKinematic_static_64.lib;PhysXVehicle_static_64.lib;NvCloth_x64.lib;d3d11.lib;dxgi.lib;dxguid.lib;d3dcompiler.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>..\..\Source\ThirdParty\PhysX\lib\x64\release;..\..\Source\ThirdParty\NvCloth\lib\x64\release;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>/IGNORE:4099 %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+    <Manifest>
+      <AdditionalManifestFiles>../../Source/Runtime/Launch/KurisuApp.manifest;%(AdditionalManifestFiles)</AdditionalManifestFiles>
+    </Manifest>
+    <PreBuildEvent>
+      <Command>"..\..\Build\Bin\Release-windows-x86_64\KurisuHeaderTool.exe" Gameplay "..\..\Build\Generated\Gameplay" "..\..\Source\Gameplay"</Command>
+    </PreBuildEvent>
+    <PostBuildEvent>
+      <Command>copy /B /Y "..\..\Source\ThirdParty\PhysX\lib\x64\release\PhysX_64.dll" "..\Bin\Release-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\PhysX\lib\x64\release\PhysXCommon_64.dll" "..\Bin\Release-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\PhysX\lib\x64\release\PhysXFoundation_64.dll" "..\Bin\Release-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\PhysX\lib\x64\release\PhysXCooking_64.dll" "..\Bin\Release-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\NvCloth\lib\x64\release\NvCloth_x64.dll" "..\Bin\Release-windows-x86_64"</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\Source\Gameplay\Animation\AnimNotifyState_AttackWindow.h" />
+    <ClInclude Include="..\..\Source\Gameplay\Animation\KurisuAnimInstance.h" />
+    <ClInclude Include="..\..\Source\Gameplay\Animation\MyAnimInstance.h" />
+    <ClInclude Include="..\..\Source\Gameplay\EarthGameMode.h" />
+    <ClInclude Include="..\..\Source\Gameplay\KurisuCharacter.h" />
+    <ClInclude Include="..\..\Source\Gameplay\KurisuGameMode.h" />
+    <ClInclude Include="..\..\Source\Gameplay\MainMenu\MainMenu.h" />
+    <ClInclude Include="..\..\Source\Gameplay\Moon\MoonGameMode.h" />
+    <ClInclude Include="..\..\Source\Gameplay\Moon\MoonPlayerController.h" />
+    <ClInclude Include="..\..\Source\Gameplay\MyCharacter.h" />
+    <ClInclude Include="..\..\Source\Gameplay\MyPlayerController.h" />
+    <ClInclude Include="..\..\Source\Gameplay\PhotoPuzzle\CatActor.h" />
+    <ClInclude Include="..\..\Source\Gameplay\PhotoPuzzle\PerspectivePhoto.h" />
+    <ClInclude Include="..\..\Source\Gameplay\PhotoPuzzle\PerspectivePhotoMath.h" />
+    <ClInclude Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoAsset.h" />
+    <ClInclude Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoAudio.h" />
+    <ClInclude Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoBackdropCapture.h" />
+    <ClInclude Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoCaptureCamera.h" />
+    <ClInclude Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoCaptureCameraMath.h" />
+    <ClInclude Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoCuttableComponent.h" />
+    <ClInclude Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoGameplayState.h" />
+    <ClInclude Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoGimmicks.h" />
+    <ClInclude Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoInteraction.h" />
+    <ClInclude Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoPlacementSafety.h" />
+    <ClInclude Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoProtection.h" />
+    <ClInclude Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoPuzzle.h" />
+    <ClInclude Include="..\..\Source\Gameplay\Vehicle\Rover.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\Source\Game\GameEntryPoint.cpp" />
+    <ClCompile Include="..\..\Source\Game\GamePCH.cpp">
+      <PrecompiledHeader>Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Gameplay\Animation\AnimNotifyState_AttackWindow.cpp" />
+    <ClCompile Include="..\..\Source\Gameplay\Animation\KurisuAnimInstance.cpp" />
+    <ClCompile Include="..\..\Source\Gameplay\Animation\MyAnimInstance.cpp" />
+    <ClCompile Include="..\..\Source\Gameplay\EarthGameMode.cpp" />
+    <ClCompile Include="..\..\Source\Gameplay\KurisuCharacter.cpp" />
+    <ClCompile Include="..\..\Source\Gameplay\KurisuGameMode.cpp" />
+    <ClCompile Include="..\..\Source\Gameplay\MainMenu\MainMenu.cpp" />
+    <ClCompile Include="..\..\Source\Gameplay\Moon\MoonGameMode.cpp" />
+    <ClCompile Include="..\..\Source\Gameplay\Moon\MoonPlayerController.cpp" />
+    <ClCompile Include="..\..\Source\Gameplay\MyCharacter.cpp" />
+    <ClCompile Include="..\..\Source\Gameplay\MyPlayerController.cpp" />
+    <ClCompile Include="..\..\Source\Gameplay\PhotoPuzzle\CatActor.cpp" />
+    <ClCompile Include="..\..\Source\Gameplay\PhotoPuzzle\PerspectivePhoto.cpp" />
+    <ClCompile Include="..\..\Source\Gameplay\PhotoPuzzle\PerspectivePhotoMath.cpp" />
+    <ClCompile Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoAsset.cpp" />
+    <ClCompile Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoAudio.cpp" />
+    <ClCompile Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoBackdropCapture.cpp" />
+    <ClCompile Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoCaptureCamera.cpp" />
+    <ClCompile Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoCaptureCameraMath.cpp" />
+    <ClCompile Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoCuttableComponent.cpp" />
+    <ClCompile Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoGameplayState.cpp" />
+    <ClCompile Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoGimmicks.cpp" />
+    <ClCompile Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoInteraction.cpp" />
+    <ClCompile Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoPlacementSafety.cpp" />
+    <ClCompile Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoProtection.cpp" />
+    <ClCompile Include="..\..\Source\Gameplay\PhotoPuzzle\PhotoPuzzle.cpp" />
+    <ClCompile Include="..\..\Source\Gameplay\Vehicle\Rover.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\..\Source\Runtime\Launch\KurisuApp.manifest" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="..\..\Source\Game\Resources\KurisuGame.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="KurisuEngine.vcxproj">
+      <Project>{1E19F22F-0A7C-81D4-B301-BA8A9F434D57}</Project>
+      <UseLibraryDependencyInputs>true</UseLibraryDependencyInputs>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

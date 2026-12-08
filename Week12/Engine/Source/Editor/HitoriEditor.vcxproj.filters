@@ -1,0 +1,501 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="AnimationSequenceEditor">
+      <UniqueIdentifier>{45D2092B-B109-52C2-BA13-B6E526CA78BB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AnimationStateMachine">
+      <UniqueIdentifier>{3B1E476A-A78A-0265-707E-9AC2DCA924CD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AssetEditor">
+      <UniqueIdentifier>{AC5C37AC-1812-B0A1-A106-AA780DBBA6A5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="BlendSpace">
+      <UniqueIdentifier>{D6F2C69D-C2AA-08EB-2BB2-E1461789A3DB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ContentDrawer">
+      <UniqueIdentifier>{0576AA90-7136-26C7-3A71-6F44A6F06AA3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Details">
+      <UniqueIdentifier>{6BE03A6A-D7BF-B905-E0D7-44DC4C362067}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="EditorControls">
+      <UniqueIdentifier>{80EE6D66-6CBC-616C-5550-D29241BD3DD1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="EditorUI">
+      <UniqueIdentifier>{CAF89038-B6C5-EB43-DFDE-D9EBCB0A21D2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Gizmo">
+      <UniqueIdentifier>{2B753F0D-9789-67BE-600B-0B1ECCDE63EF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="HitoriEd">
+      <UniqueIdentifier>{7D688997-6935-E4A2-924E-D24A7E7A1931}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="LevelEditor">
+      <UniqueIdentifier>{A4A34224-1059-BB19-994D-B5F00502B21D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Outliner">
+      <UniqueIdentifier>{37F4D5A8-23C1-30B4-4CDA-1E5C38066642}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="OutputLog">
+      <UniqueIdentifier>{9823C5CD-048E-7944-4DCC-2AEAB9755799}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ParticleEditor">
+      <UniqueIdentifier>{60631245-4C31-064B-35C5-76712132E2AF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ParticleEditor\Panels">
+      <UniqueIdentifier>{B2077C8E-1E74-3789-E767-CFE6539359F1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Programs">
+      <UniqueIdentifier>{508629A2-3C53-84AD-656C-72555198B93B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Programs\Benchmark">
+      <UniqueIdentifier>{0AA54C5B-F688-0DB1-5FE9-07044BECF732}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Programs\ObjViewer">
+      <UniqueIdentifier>{ACF1AA2E-98D5-6B84-0136-66D7ED385606}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Rendering">
+      <UniqueIdentifier>{E3AE1F7C-4F19-D4F2-9857-85980401B247}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Sequencer">
+      <UniqueIdentifier>{B03C30FF-1CA7-E475-65E5-951BD18EC2CA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Settings">
+      <UniqueIdentifier>{F63FCA8A-E20C-2596-0B26-133EF7515A24}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SkeletalMeshEditor">
+      <UniqueIdentifier>{4EA07C06-3A84-3D5C-A3E4-37AF8FE727DE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SkeletalMeshEditor\Panels">
+      <UniqueIdentifier>{E0ACBE67-4C6F-F2F1-951F-817E0121CBCF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="StaticMeshEditor">
+      <UniqueIdentifier>{61AD38FC-4DA6-574E-76D8-3CD36230375A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="StaticMeshEditor\Panels">
+      <UniqueIdentifier>{93E6ACF2-FF1D-F589-0828-59AD74DE1B83}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UIEditor">
+      <UniqueIdentifier>{8A612B89-762E-8694-9F47-743C8B73BB22}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Viewports">
+      <UniqueIdentifier>{18376477-84A1-18EE-CDDF-C9933989F642}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\Programs\Benchmark\BenchmarkApp.h">
+      <Filter>Programs\Benchmark</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Programs\ObjViewer\ObjViewerApp.h">
+      <Filter>Programs\ObjViewer</Filter>
+    </ClInclude>
+    <ClInclude Include="AnimationSequenceEditor\AnimationSequenceEditor.h">
+      <Filter>AnimationSequenceEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="AnimationSequenceEditor\AnimationSequenceEditorPanel.h">
+      <Filter>AnimationSequenceEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="AnimationSequenceEditor\AnimationSequenceEditorTab.h">
+      <Filter>AnimationSequenceEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="AnimationStateMachine\AnimationStateMachinePanel.h">
+      <Filter>AnimationStateMachine</Filter>
+    </ClInclude>
+    <ClInclude Include="AssetEditor\AssetEditor.h">
+      <Filter>AssetEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="AssetEditor\AssetEditorTab.h">
+      <Filter>AssetEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="AssetEditor\EditorManager.h">
+      <Filter>AssetEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="AssetEditor\FPreviewScene.h">
+      <Filter>AssetEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="BlendSpace\BlendSpacePanel.h">
+      <Filter>BlendSpace</Filter>
+    </ClInclude>
+    <ClInclude Include="ContentDrawer\ContentDrawerPanel.h">
+      <Filter>ContentDrawer</Filter>
+    </ClInclude>
+    <ClInclude Include="Details\DetailsPanel.h">
+      <Filter>Details</Filter>
+    </ClInclude>
+    <ClInclude Include="Details\PropertyEditor.h">
+      <Filter>Details</Filter>
+    </ClInclude>
+    <ClInclude Include="EditorControls\EditorControlsPanel.h">
+      <Filter>EditorControls</Filter>
+    </ClInclude>
+    <ClInclude Include="EditorUI\EditorCommand.h">
+      <Filter>EditorUI</Filter>
+    </ClInclude>
+    <ClInclude Include="EditorUI\EditorPanel.h">
+      <Filter>EditorUI</Filter>
+    </ClInclude>
+    <ClInclude Include="EditorUI\EditorTab.h">
+      <Filter>EditorUI</Filter>
+    </ClInclude>
+    <ClInclude Include="EditorUI\EditorTabContainer.h">
+      <Filter>EditorUI</Filter>
+    </ClInclude>
+    <ClInclude Include="EditorUI\EditorTimeline.h">
+      <Filter>EditorUI</Filter>
+    </ClInclude>
+    <ClInclude Include="EditorUI\ImGuiRenderer.h">
+      <Filter>EditorUI</Filter>
+    </ClInclude>
+    <ClInclude Include="Gizmo\BoneGizmoTarget.h">
+      <Filter>Gizmo</Filter>
+    </ClInclude>
+    <ClInclude Include="Gizmo\Gizmo.h">
+      <Filter>Gizmo</Filter>
+    </ClInclude>
+    <ClInclude Include="Gizmo\GizmoRenderer.h">
+      <Filter>Gizmo</Filter>
+    </ClInclude>
+    <ClInclude Include="Gizmo\GizmoTarget.h">
+      <Filter>Gizmo</Filter>
+    </ClInclude>
+    <ClInclude Include="Gizmo\SceneComponentGizmoTarget.h">
+      <Filter>Gizmo</Filter>
+    </ClInclude>
+    <ClInclude Include="HitoriEd\Editor.h">
+      <Filter>HitoriEd</Filter>
+    </ClInclude>
+    <ClInclude Include="HitoriEd\EditorDragDrop.h">
+      <Filter>HitoriEd</Filter>
+    </ClInclude>
+    <ClInclude Include="HitoriEd\EditorEngine.h">
+      <Filter>HitoriEd</Filter>
+    </ClInclude>
+    <ClInclude Include="HitoriEd\EditorFileUtils.h">
+      <Filter>HitoriEd</Filter>
+    </ClInclude>
+    <ClInclude Include="HitoriEd\GamePackager.h">
+      <Filter>HitoriEd</Filter>
+    </ClInclude>
+    <ClInclude Include="HitoriEd\PlayInEditorDataTypes.h">
+      <Filter>HitoriEd</Filter>
+    </ClInclude>
+    <ClInclude Include="LevelEditor\LevelEditorTab.h">
+      <Filter>LevelEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="LevelEditor\LevelEditorToolbar.h">
+      <Filter>LevelEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="LevelViewportLayout.h" />
+    <ClInclude Include="Outliner\OutlinerPanel.h">
+      <Filter>Outliner</Filter>
+    </ClInclude>
+    <ClInclude Include="OutputLog\OutputLogPanel.h">
+      <Filter>OutputLog</Filter>
+    </ClInclude>
+    <ClInclude Include="ParticleEditor\Panels\ParticleCurvePanel.h">
+      <Filter>ParticleEditor\Panels</Filter>
+    </ClInclude>
+    <ClInclude Include="ParticleEditor\Panels\ParticleDetailsPanel.h">
+      <Filter>ParticleEditor\Panels</Filter>
+    </ClInclude>
+    <ClInclude Include="ParticleEditor\Panels\ParticleEditorPanel.h">
+      <Filter>ParticleEditor\Panels</Filter>
+    </ClInclude>
+    <ClInclude Include="ParticleEditor\Panels\ParticleEmittersPanel.h">
+      <Filter>ParticleEditor\Panels</Filter>
+    </ClInclude>
+    <ClInclude Include="ParticleEditor\Panels\ParticleViewportPanel.h">
+      <Filter>ParticleEditor\Panels</Filter>
+    </ClInclude>
+    <ClInclude Include="ParticleEditor\ParticleEditor.h">
+      <Filter>ParticleEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="ParticleEditor\ParticleEditorTab.h">
+      <Filter>ParticleEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="Rendering\CascadeFloorRenderer.h">
+      <Filter>Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="Rendering\GridRenderer.h">
+      <Filter>Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="Rendering\OutLineRenderer.h">
+      <Filter>Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="Rendering\Outline.h">
+      <Filter>Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="Rendering\SceneDepthRenderer.h">
+      <Filter>Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="Sequencer\SequencerPanel.h">
+      <Filter>Sequencer</Filter>
+    </ClInclude>
+    <ClInclude Include="Settings\SettingsPanel.h">
+      <Filter>Settings</Filter>
+    </ClInclude>
+    <ClInclude Include="SkeletalMeshEditor\BoneRenderer.h">
+      <Filter>SkeletalMeshEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="SkeletalMeshEditor\Panels\BoneHierarchyPanel.h">
+      <Filter>SkeletalMeshEditor\Panels</Filter>
+    </ClInclude>
+    <ClInclude Include="SkeletalMeshEditor\Panels\SkeletalMeshDetailsPanel.h">
+      <Filter>SkeletalMeshEditor\Panels</Filter>
+    </ClInclude>
+    <ClInclude Include="SkeletalMeshEditor\Panels\SkeletalMeshEditorPanel.h">
+      <Filter>SkeletalMeshEditor\Panels</Filter>
+    </ClInclude>
+    <ClInclude Include="SkeletalMeshEditor\Panels\SkeletalMeshInfoPanel.h">
+      <Filter>SkeletalMeshEditor\Panels</Filter>
+    </ClInclude>
+    <ClInclude Include="SkeletalMeshEditor\Panels\SkeletalMeshSettingsPanel.h">
+      <Filter>SkeletalMeshEditor\Panels</Filter>
+    </ClInclude>
+    <ClInclude Include="SkeletalMeshEditor\Panels\SkeletalMeshViewportPanel.h">
+      <Filter>SkeletalMeshEditor\Panels</Filter>
+    </ClInclude>
+    <ClInclude Include="SkeletalMeshEditor\SkeletalMeshEditor.h">
+      <Filter>SkeletalMeshEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="SkeletalMeshEditor\SkeletalMeshEditorTab.h">
+      <Filter>SkeletalMeshEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="SkeletalMeshEditor\SkeletalPose.h">
+      <Filter>SkeletalMeshEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="StaticMeshEditor\Panels\StaticMeshDetailsPanel.h">
+      <Filter>StaticMeshEditor\Panels</Filter>
+    </ClInclude>
+    <ClInclude Include="StaticMeshEditor\Panels\StaticMeshEditorPanel.h">
+      <Filter>StaticMeshEditor\Panels</Filter>
+    </ClInclude>
+    <ClInclude Include="StaticMeshEditor\Panels\StaticMeshInfoPanel.h">
+      <Filter>StaticMeshEditor\Panels</Filter>
+    </ClInclude>
+    <ClInclude Include="StaticMeshEditor\Panels\StaticMeshSettingsPanel.h">
+      <Filter>StaticMeshEditor\Panels</Filter>
+    </ClInclude>
+    <ClInclude Include="StaticMeshEditor\Panels\StaticMeshViewportPanel.h">
+      <Filter>StaticMeshEditor\Panels</Filter>
+    </ClInclude>
+    <ClInclude Include="StaticMeshEditor\StaticMeshEditor.h">
+      <Filter>StaticMeshEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="StaticMeshEditor\StaticMeshEditorTab.h">
+      <Filter>StaticMeshEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="UIEditor\UIEditor.h">
+      <Filter>UIEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="UIEditor\UIEditorPanel.h">
+      <Filter>UIEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="UIEditor\UIEditorTab.h">
+      <Filter>UIEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="Viewports\EditorViewportClient.h">
+      <Filter>Viewports</Filter>
+    </ClInclude>
+    <ClInclude Include="Viewports\ViewportsPanel.h">
+      <Filter>Viewports</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\Programs\Benchmark\BenchmarkApp.cpp">
+      <Filter>Programs\Benchmark</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Programs\ObjViewer\ObjViewerApp.cpp">
+      <Filter>Programs\ObjViewer</Filter>
+    </ClCompile>
+    <ClCompile Include="AnimationSequenceEditor\AnimationSequenceEditor.cpp">
+      <Filter>AnimationSequenceEditor</Filter>
+    </ClCompile>
+    <ClCompile Include="AnimationSequenceEditor\AnimationSequenceEditorPanel.cpp">
+      <Filter>AnimationSequenceEditor</Filter>
+    </ClCompile>
+    <ClCompile Include="AnimationSequenceEditor\AnimationSequenceEditorTab.cpp">
+      <Filter>AnimationSequenceEditor</Filter>
+    </ClCompile>
+    <ClCompile Include="AnimationStateMachine\AnimationStateMachinePanel.cpp">
+      <Filter>AnimationStateMachine</Filter>
+    </ClCompile>
+    <ClCompile Include="AssetEditor\AssetEditor.cpp">
+      <Filter>AssetEditor</Filter>
+    </ClCompile>
+    <ClCompile Include="AssetEditor\AssetEditorTab.cpp">
+      <Filter>AssetEditor</Filter>
+    </ClCompile>
+    <ClCompile Include="AssetEditor\EditorManager.cpp">
+      <Filter>AssetEditor</Filter>
+    </ClCompile>
+    <ClCompile Include="AssetEditor\FPreviewScene.cpp">
+      <Filter>AssetEditor</Filter>
+    </ClCompile>
+    <ClCompile Include="BlendSpace\BlendSpacePanel.cpp">
+      <Filter>BlendSpace</Filter>
+    </ClCompile>
+    <ClCompile Include="ContentDrawer\ContentDrawerPanel.cpp">
+      <Filter>ContentDrawer</Filter>
+    </ClCompile>
+    <ClCompile Include="Details\DetailsPanel.cpp">
+      <Filter>Details</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorControls\EditorControlsPanel.cpp">
+      <Filter>EditorControls</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorEntryPoint.cpp" />
+    <ClCompile Include="EditorPCH.cpp" />
+    <ClCompile Include="EditorUI\EditorCommand.cpp">
+      <Filter>EditorUI</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorUI\EditorTabContainer.cpp">
+      <Filter>EditorUI</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorUI\ImGuiRenderer.cpp">
+      <Filter>EditorUI</Filter>
+    </ClCompile>
+    <ClCompile Include="Gizmo\BoneGizmoTarget.cpp">
+      <Filter>Gizmo</Filter>
+    </ClCompile>
+    <ClCompile Include="Gizmo\Gizmo.cpp">
+      <Filter>Gizmo</Filter>
+    </ClCompile>
+    <ClCompile Include="Gizmo\GizmoRenderer.cpp">
+      <Filter>Gizmo</Filter>
+    </ClCompile>
+    <ClCompile Include="Gizmo\SceneComponentGizmoTarget.cpp">
+      <Filter>Gizmo</Filter>
+    </ClCompile>
+    <ClCompile Include="HitoriEd\EditorEngine.cpp">
+      <Filter>HitoriEd</Filter>
+    </ClCompile>
+    <ClCompile Include="HitoriEd\EditorFileUtils.cpp">
+      <Filter>HitoriEd</Filter>
+    </ClCompile>
+    <ClCompile Include="HitoriEd\GamePackager.cpp">
+      <Filter>HitoriEd</Filter>
+    </ClCompile>
+    <ClCompile Include="HitoriEd\PlayLevel.cpp">
+      <Filter>HitoriEd</Filter>
+    </ClCompile>
+    <ClCompile Include="LevelEditor\LevelEditorTab.cpp">
+      <Filter>LevelEditor</Filter>
+    </ClCompile>
+    <ClCompile Include="LevelEditor\LevelEditorToolbar.cpp">
+      <Filter>LevelEditor</Filter>
+    </ClCompile>
+    <ClCompile Include="Outliner\OutlinerPanel.cpp">
+      <Filter>Outliner</Filter>
+    </ClCompile>
+    <ClCompile Include="OutputLog\OutputLogPanel.cpp">
+      <Filter>OutputLog</Filter>
+    </ClCompile>
+    <ClCompile Include="ParticleEditor\Panels\ParticleCurvePanel.cpp">
+      <Filter>ParticleEditor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="ParticleEditor\Panels\ParticleDetailsPanel.cpp">
+      <Filter>ParticleEditor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="ParticleEditor\Panels\ParticleEditorPanel.cpp">
+      <Filter>ParticleEditor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="ParticleEditor\Panels\ParticleEmittersPanel.cpp">
+      <Filter>ParticleEditor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="ParticleEditor\Panels\ParticleViewportPanel.cpp">
+      <Filter>ParticleEditor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="ParticleEditor\ParticleEditor.cpp">
+      <Filter>ParticleEditor</Filter>
+    </ClCompile>
+    <ClCompile Include="ParticleEditor\ParticleEditorTab.cpp">
+      <Filter>ParticleEditor</Filter>
+    </ClCompile>
+    <ClCompile Include="Rendering\CascadeFloorRenderer.cpp">
+      <Filter>Rendering</Filter>
+    </ClCompile>
+    <ClCompile Include="Rendering\GridRenderer.cpp">
+      <Filter>Rendering</Filter>
+    </ClCompile>
+    <ClCompile Include="Rendering\OutLineRenderer.cpp">
+      <Filter>Rendering</Filter>
+    </ClCompile>
+    <ClCompile Include="Rendering\SceneDepthRenderer.cpp">
+      <Filter>Rendering</Filter>
+    </ClCompile>
+    <ClCompile Include="Sequencer\SequencerPanel.cpp">
+      <Filter>Sequencer</Filter>
+    </ClCompile>
+    <ClCompile Include="Settings\SettingsPanel.cpp">
+      <Filter>Settings</Filter>
+    </ClCompile>
+    <ClCompile Include="SkeletalMeshEditor\BoneRenderer.cpp">
+      <Filter>SkeletalMeshEditor</Filter>
+    </ClCompile>
+    <ClCompile Include="SkeletalMeshEditor\Panels\BoneHierarchyPanel.cpp">
+      <Filter>SkeletalMeshEditor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="SkeletalMeshEditor\Panels\SkeletalMeshDetailsPanel.cpp">
+      <Filter>SkeletalMeshEditor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="SkeletalMeshEditor\Panels\SkeletalMeshEditorPanel.cpp">
+      <Filter>SkeletalMeshEditor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="SkeletalMeshEditor\Panels\SkeletalMeshInfoPanel.cpp">
+      <Filter>SkeletalMeshEditor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="SkeletalMeshEditor\Panels\SkeletalMeshSettingsPanel.cpp">
+      <Filter>SkeletalMeshEditor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="SkeletalMeshEditor\Panels\SkeletalMeshViewportPanel.cpp">
+      <Filter>SkeletalMeshEditor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="SkeletalMeshEditor\SkeletalMeshEditor.cpp">
+      <Filter>SkeletalMeshEditor</Filter>
+    </ClCompile>
+    <ClCompile Include="SkeletalMeshEditor\SkeletalMeshEditorTab.cpp">
+      <Filter>SkeletalMeshEditor</Filter>
+    </ClCompile>
+    <ClCompile Include="StaticMeshEditor\Panels\StaticMeshDetailsPanel.cpp">
+      <Filter>StaticMeshEditor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="StaticMeshEditor\Panels\StaticMeshEditorPanel.cpp">
+      <Filter>StaticMeshEditor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="StaticMeshEditor\Panels\StaticMeshInfoPanel.cpp">
+      <Filter>StaticMeshEditor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="StaticMeshEditor\Panels\StaticMeshSettingsPanel.cpp">
+      <Filter>StaticMeshEditor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="StaticMeshEditor\Panels\StaticMeshViewportPanel.cpp">
+      <Filter>StaticMeshEditor\Panels</Filter>
+    </ClCompile>
+    <ClCompile Include="StaticMeshEditor\StaticMeshEditor.cpp">
+      <Filter>StaticMeshEditor</Filter>
+    </ClCompile>
+    <ClCompile Include="StaticMeshEditor\StaticMeshEditorTab.cpp">
+      <Filter>StaticMeshEditor</Filter>
+    </ClCompile>
+    <ClCompile Include="UIEditor\UIEditor.cpp">
+      <Filter>UIEditor</Filter>
+    </ClCompile>
+    <ClCompile Include="UIEditor\UIEditorPanel.cpp">
+      <Filter>UIEditor</Filter>
+    </ClCompile>
+    <ClCompile Include="UIEditor\UIEditorTab.cpp">
+      <Filter>UIEditor</Filter>
+    </ClCompile>
+    <ClCompile Include="Viewports\EditorViewportClient.cpp">
+      <Filter>Viewports</Filter>
+    </ClCompile>
+    <ClCompile Include="Viewports\ViewportsPanel.cpp">
+      <Filter>Viewports</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="EngineProject.rc" />
+  </ItemGroup>
+</Project>

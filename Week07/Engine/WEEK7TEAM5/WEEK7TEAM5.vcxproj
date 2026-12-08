@@ -1,0 +1,644 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug x86|x64">
+      <Configuration>Debug x86</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release x86|x64">
+      <Configuration>Release x86</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="ObjViewerRelease x86|x64">
+      <Configuration>ObjViewerRelease x86</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="ObjViewerRelease|x64">
+      <Configuration>ObjViewerRelease</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{A48D40BC-9045-8209-F94C-5B65E5231DFA}</ProjectGuid>
+    <IgnoreWarnCompileDuplicatedFilename>true</IgnoreWarnCompileDuplicatedFilename>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>WEEK7TEAM5</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug x86|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release x86|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ObjViewerRelease x86|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ObjViewerRelease|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug x86|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release x86|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='ObjViewerRelease x86|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='ObjViewerRelease|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug x86|x64'">
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>$(ProjectDir)bin\x86\Debug\</OutDir>
+    <IntDir>$(ProjectDir)bin-int\x86\Debug\</IntDir>
+    <TargetName>WEEK7TEAM5</TargetName>
+    <TargetExt>.exe</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>$(ProjectDir)bin\x64\Debug\</OutDir>
+    <IntDir>$(ProjectDir)bin-int\x64\Debug\</IntDir>
+    <TargetName>WEEK7TEAM5</TargetName>
+    <TargetExt>.exe</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release x86|x64'">
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>$(ProjectDir)bin\x86\Release\</OutDir>
+    <IntDir>$(ProjectDir)bin-int\x86\Release\</IntDir>
+    <TargetName>WEEK7TEAM5</TargetName>
+    <TargetExt>.exe</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>$(ProjectDir)bin\x64\Release\</OutDir>
+    <IntDir>$(ProjectDir)bin-int\x64\Release\</IntDir>
+    <TargetName>WEEK7TEAM5</TargetName>
+    <TargetExt>.exe</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ObjViewerRelease x86|x64'">
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>$(ProjectDir)bin\x86\ObjViewerRelease\</OutDir>
+    <IntDir>$(ProjectDir)bin-int\x86\ObjViewerRelease\</IntDir>
+    <TargetName>WEEK7TEAM5</TargetName>
+    <TargetExt>.exe</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ObjViewerRelease|x64'">
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>$(ProjectDir)bin\x64\ObjViewerRelease\</OutDir>
+    <IntDir>$(ProjectDir)bin-int\x64\ObjViewerRelease\</IntDir>
+    <TargetName>WEEK7TEAM5</TargetName>
+    <TargetExt>.exe</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug x86|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>UNICODE;_UNICODE;WIN32_LEAN_AND_MEAN;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>.;nvapi;ImGui;Json;..\Vendor\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <ForcedIncludeFiles>pch.h</ForcedIncludeFiles>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+      <MinimalRebuild>false</MinimalRebuild>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>d3d11.lib;d3dcompiler.lib;dwrite.lib;d2d1.lib;dxgi.lib;dwmapi.lib;gdi32.lib;imm32.lib;user32.lib;comdlg32.lib;Ole32.lib;nvapi64.lib;freetyped.lib;nvapi.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>..\Vendor\lib\Debug;nvapi\x86;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>UNICODE;_UNICODE;WIN32_LEAN_AND_MEAN;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>.;nvapi;ImGui;Json;..\Vendor\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <ForcedIncludeFiles>pch.h</ForcedIncludeFiles>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+      <MinimalRebuild>false</MinimalRebuild>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>d3d11.lib;d3dcompiler.lib;dwrite.lib;d2d1.lib;dxgi.lib;dwmapi.lib;gdi32.lib;imm32.lib;user32.lib;comdlg32.lib;Ole32.lib;freetyped.lib;nvapi64.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>..\Vendor\lib\Debug;nvapi\amd64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release x86|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>UNICODE;_UNICODE;WIN32_LEAN_AND_MEAN;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>.;nvapi;ImGui;Json;..\Vendor\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <ForcedIncludeFiles>pch.h</ForcedIncludeFiles>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+      <MinimalRebuild>false</MinimalRebuild>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>d3d11.lib;d3dcompiler.lib;dwrite.lib;d2d1.lib;dxgi.lib;dwmapi.lib;gdi32.lib;imm32.lib;user32.lib;comdlg32.lib;Ole32.lib;nvapi64.lib;freetype.lib;nvapi.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>..\Vendor\lib\Release;nvapi\x86;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>UNICODE;_UNICODE;WIN32_LEAN_AND_MEAN;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>.;nvapi;ImGui;Json;..\Vendor\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <ForcedIncludeFiles>pch.h</ForcedIncludeFiles>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+      <MinimalRebuild>false</MinimalRebuild>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>d3d11.lib;d3dcompiler.lib;dwrite.lib;d2d1.lib;dxgi.lib;dwmapi.lib;gdi32.lib;imm32.lib;user32.lib;comdlg32.lib;Ole32.lib;freetype.lib;nvapi64.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>..\Vendor\lib\Release;nvapi\amd64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='ObjViewerRelease x86|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>IS_OBJ_VIEWER=1;UNICODE;_UNICODE;WIN32_LEAN_AND_MEAN;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>.;nvapi;ImGui;Json;..\Vendor\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <ForcedIncludeFiles>pch.h</ForcedIncludeFiles>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+      <MinimalRebuild>false</MinimalRebuild>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>d3d11.lib;d3dcompiler.lib;dwrite.lib;d2d1.lib;dxgi.lib;dwmapi.lib;gdi32.lib;imm32.lib;user32.lib;comdlg32.lib;Ole32.lib;nvapi64.lib;freetype.lib;nvapi.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>..\Vendor\lib\ObjViewerRelease;..\Vendor\lib\Release;nvapi\x86;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='ObjViewerRelease|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>IS_OBJ_VIEWER=1;UNICODE;_UNICODE;WIN32_LEAN_AND_MEAN;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>.;nvapi;ImGui;Json;..\Vendor\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <ForcedIncludeFiles>pch.h</ForcedIncludeFiles>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+      <MinimalRebuild>false</MinimalRebuild>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>d3d11.lib;d3dcompiler.lib;dwrite.lib;d2d1.lib;dxgi.lib;dwmapi.lib;gdi32.lib;imm32.lib;user32.lib;comdlg32.lib;Ole32.lib;freetype.lib;nvapi64.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>..\Vendor\lib\ObjViewerRelease;..\Vendor\lib\Release;nvapi\amd64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="AHeightFog.h" />
+    <ClInclude Include="ASpotLight.h" />
+    <ClInclude Include="Actor.h" />
+    <ClInclude Include="ActorComponent.h" />
+    <ClInclude Include="AssetDragDrop.h" />
+    <ClInclude Include="AssetFileIOs.h" />
+    <ClInclude Include="Assets.h" />
+    <ClInclude Include="Camera.h" />
+    <ClInclude Include="Circle.h" />
+    <ClInclude Include="Console.h" />
+    <ClInclude Include="Core.h" />
+    <ClInclude Include="Cube.h" />
+    <ClInclude Include="CubeComponent.h" />
+    <ClInclude Include="EngineMathLibrary.h" />
+    <ClInclude Include="EngineStatics.h" />
+    <ClInclude Include="FAABB.h" />
+    <ClInclude Include="FArchive.h" />
+    <ClInclude Include="FAsset.h" />
+    <ClInclude Include="FAssetEditor.h" />
+    <ClInclude Include="FAssetManager.h" />
+    <ClInclude Include="FBVH.h" />
+    <ClInclude Include="FComponentVisualizer.h" />
+    <ClInclude Include="FComputePipeline.h" />
+    <ClInclude Include="FContentBrowser.h" />
+    <ClInclude Include="FDepthPreviewProcess.h" />
+    <ClInclude Include="FDuplicatedDataRW.h" />
+    <ClInclude Include="FEditorEngine.h" />
+    <ClInclude Include="FEditorUIManager.h" />
+    <ClInclude Include="FEditorViewportClient.h" />
+    <ClInclude Include="FEngine.h" />
+    <ClInclude Include="FFXAAProcess.h" />
+    <ClInclude Include="FFogProcess.h" />
+    <ClInclude Include="FFontAtlas.h" />
+    <ClInclude Include="FFontManager.h" />
+    <ClInclude Include="FFrustum.h" />
+    <ClInclude Include="FGBuffer.h" />
+    <ClInclude Include="FGuid.h" />
+    <ClInclude Include="FHiZOcclusionManager.h" />
+    <ClInclude Include="FInstrumentor.h" />
+    <ClInclude Include="FLightShader.h" />
+    <ClInclude Include="FLogManager.h" />
+    <ClInclude Include="FMainToolbar.h" />
+    <ClInclude Include="FMaterialEditor.h" />
+    <ClInclude Include="FMaterialImporter.h" />
+    <ClInclude Include="FMeshDescription.h" />
+    <ClInclude Include="FMeshLODBuilder.h" />
+    <ClInclude Include="FMeshPickingOctree.h" />
+    <ClInclude Include="FName.h" />
+    <ClInclude Include="FNormalPreviewProcess.h" />
+    <ClInclude Include="FObjInfo.h" />
+    <ClInclude Include="FObjViewer.h" />
+    <ClInclude Include="FOutlinerWindow.h" />
+    <ClInclude Include="FPostProcess.h" />
+    <ClInclude Include="FPropertyWindow.h" />
+    <ClInclude Include="FQuaternion.h" />
+    <ClInclude Include="FRenderGraph.h" />
+    <ClInclude Include="FRenderPipeline.h" />
+    <ClInclude Include="FStaticMeshImporter.h" />
+    <ClInclude Include="FTextBuilder.h" />
+    <ClInclude Include="FTexture2DImporter.h" />
+    <ClInclude Include="FileManager.h" />
+    <ClInclude Include="FrameTimer.h" />
+    <ClInclude Include="Gizmo.h" />
+    <ClInclude Include="GizmoArrow.h" />
+    <ClInclude Include="GraphicsManager.h" />
+    <ClInclude Include="ImGui\imconfig.h" />
+    <ClInclude Include="ImGui\imgui.h" />
+    <ClInclude Include="ImGui\imgui_impl_dx11.h" />
+    <ClInclude Include="ImGui\imgui_impl_win32.h" />
+    <ClInclude Include="ImGui\imgui_internal.h" />
+    <ClInclude Include="ImGui\imstb_rectpack.h" />
+    <ClInclude Include="ImGui\imstb_textedit.h" />
+    <ClInclude Include="ImGui\imstb_truetype.h" />
+    <ClInclude Include="InputState.h" />
+    <ClInclude Include="JsonUtil.h" />
+    <ClInclude Include="LaunchEngineLoop.h" />
+    <ClInclude Include="MathUtility.h" />
+    <ClInclude Include="Matrix.h" />
+    <ClInclude Include="MatrixRegister.h" />
+    <ClInclude Include="NativeFileDialog.h" />
+    <ClInclude Include="NvapiHelpers.h" />
+    <ClInclude Include="ObejctID.h" />
+    <ClInclude Include="Object.h" />
+    <ClInclude Include="ObjectFactory.h" />
+    <ClInclude Include="Plane.h" />
+    <ClInclude Include="Primitive.h" />
+    <ClInclude Include="PrimitiveComponent.h" />
+    <ClInclude Include="Projection.h" />
+    <ClInclude Include="RayCast.h" />
+    <ClInclude Include="RenderInfo.h" />
+    <ClInclude Include="RenderUtils.h" />
+    <ClInclude Include="Renderer.h" />
+    <ClInclude Include="Rotator.h" />
+    <ClInclude Include="SceneComponent.h" />
+    <ClInclude Include="SceneData.h" />
+    <ClInclude Include="Serializers.h" />
+    <ClInclude Include="ShowFlags.h" />
+    <ClInclude Include="Sphere.h" />
+    <ClInclude Include="SphereComponent.h" />
+    <ClInclude Include="Stb\stb_image.h" />
+    <ClInclude Include="TActiveTickList.h" />
+    <ClInclude Include="TArray.h" />
+    <ClInclude Include="TMap.h" />
+    <ClInclude Include="TQueue.h" />
+    <ClInclude Include="TRangePool.h" />
+    <ClInclude Include="TSet.h" />
+    <ClInclude Include="TSparseArray.h" />
+    <ClInclude Include="Test11.h" />
+    <ClInclude Include="ThirdParty\meshoptimizer\meshoptimizer.h" />
+    <ClInclude Include="Transform.h" />
+    <ClInclude Include="Triangle.h" />
+    <ClInclude Include="UAmbientLightComponent.h" />
+    <ClInclude Include="UAtlasAnimationComponent.h" />
+    <ClInclude Include="UBillboardComponent.h" />
+    <ClInclude Include="UDirectionalLightComponent.h" />
+    <ClInclude Include="UHeightFogComponent.h" />
+    <ClInclude Include="ULightComponentBase.h" />
+    <ClInclude Include="UPlaneComponent.h" />
+    <ClInclude Include="UPointLightComponent.h" />
+    <ClInclude Include="UProjectileMovementComponent.h" />
+    <ClInclude Include="URotationMovementComponent.h" />
+    <ClInclude Include="USpotLightComponent.h" />
+    <ClInclude Include="UStaticMeshComponent.h" />
+    <ClInclude Include="UTextComponent.h" />
+    <ClInclude Include="Vector.h" />
+    <ClInclude Include="VectorRegister.h" />
+    <ClInclude Include="VectorRegister_SSE.h" />
+    <ClInclude Include="WindowApplication.h" />
+    <ClInclude Include="World.h" />
+    <ClInclude Include="enum.h" />
+    <ClInclude Include="pch.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Actor.cpp" />
+    <ClCompile Include="ActorComponent.cpp" />
+    <ClCompile Include="AssetFileIOs.cpp" />
+    <ClCompile Include="Assets.cpp" />
+    <ClCompile Include="Camera.cpp" />
+    <ClCompile Include="Console.cpp" />
+    <ClCompile Include="Core.cpp" />
+    <ClCompile Include="CubeComponent.cpp" />
+    <ClCompile Include="EngineStatics.cpp" />
+    <ClCompile Include="FAssetManager.cpp" />
+    <ClCompile Include="FComputePipeline.cpp" />
+    <ClCompile Include="FContentBrowser.cpp" />
+    <ClCompile Include="FDepthPreviewProcess.cpp" />
+    <ClCompile Include="FEditorEngine.cpp" />
+    <ClCompile Include="FEditorUIManager.cpp" />
+    <ClCompile Include="FEditorViewportClient.cpp" />
+    <ClCompile Include="FEngine.cpp" />
+    <ClCompile Include="FFXAAProcess.cpp" />
+    <ClCompile Include="FFogProcess.cpp" />
+    <ClCompile Include="FGuid.cpp" />
+    <ClCompile Include="FHiZOcclusionManager.cpp" />
+    <ClCompile Include="FMainToolbar.cpp" />
+    <ClCompile Include="FMaterialImporter.cpp" />
+    <ClCompile Include="FMeshLODBuilder.cpp" />
+    <ClCompile Include="FName.cpp" />
+    <ClCompile Include="FNormalPreviewProcess.cpp" />
+    <ClCompile Include="FObjViewer.cpp" />
+    <ClCompile Include="FOutlinerWindow.cpp" />
+    <ClCompile Include="FPostProcess.cpp" />
+    <ClCompile Include="FPropertyWindow.cpp" />
+    <ClCompile Include="FQuaternion.cpp" />
+    <ClCompile Include="FRenderGraph.cpp" />
+    <ClCompile Include="FRenderPipeline.cpp" />
+    <ClCompile Include="FStaticMeshImporter.cpp" />
+    <ClCompile Include="FTexture2DImporter.cpp" />
+    <ClCompile Include="FileManager.cpp" />
+    <ClCompile Include="Gizmo.cpp" />
+    <ClCompile Include="GraphicsManager.cpp" />
+    <ClCompile Include="ImGui\imgui.cpp">
+      <ForcedIncludeFiles>cstddef</ForcedIncludeFiles>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui_demo.cpp">
+      <ForcedIncludeFiles>cstddef</ForcedIncludeFiles>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui_draw.cpp">
+      <ForcedIncludeFiles>cstddef</ForcedIncludeFiles>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui_impl_dx11.cpp">
+      <ForcedIncludeFiles>cstddef</ForcedIncludeFiles>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui_impl_win32.cpp">
+      <ForcedIncludeFiles>cstddef</ForcedIncludeFiles>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui_tables.cpp">
+      <ForcedIncludeFiles>cstddef</ForcedIncludeFiles>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="ImGui\imgui_widgets.cpp">
+      <ForcedIncludeFiles>cstddef</ForcedIncludeFiles>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="JsonUtil.cpp" />
+    <ClCompile Include="LaunchEngineLoop.cpp" />
+    <ClCompile Include="MathUtility.cpp" />
+    <ClCompile Include="MatrixRegister.cpp" />
+    <ClCompile Include="NativeFileDialog.cpp" />
+    <ClCompile Include="NvapiHelpers.cpp" />
+    <ClCompile Include="Object.cpp" />
+    <ClCompile Include="ObjectFactory.cpp" />
+    <ClCompile Include="PrimitiveComponent.cpp" />
+    <ClCompile Include="RenderInfo.cpp" />
+    <ClCompile Include="Renderer.cpp" />
+    <ClCompile Include="SceneComponent.cpp" />
+    <ClCompile Include="SceneData.cpp" />
+    <ClCompile Include="SphereComponent.cpp" />
+    <ClCompile Include="Stb\stb_image.cpp">
+      <ForcedIncludeFiles>cstddef</ForcedIncludeFiles>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\meshoptimizer\allocator.cpp">
+      <ForcedIncludeFiles>cstddef</ForcedIncludeFiles>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\meshoptimizer\simplifier.cpp">
+      <ForcedIncludeFiles>cstddef</ForcedIncludeFiles>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="UAmbientLightComponent.cpp" />
+    <ClCompile Include="UAtlasAnimationComponent.cpp" />
+    <ClCompile Include="UDirectionalLightComponent.cpp" />
+    <ClCompile Include="ULightComponentBase.cpp" />
+    <ClCompile Include="UPointLightComponent.cpp" />
+    <ClCompile Include="USpotLightComponent.cpp" />
+    <ClCompile Include="UStaticMeshComponent.cpp" />
+    <ClCompile Include="Vector.cpp" />
+    <ClCompile Include="World.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="pch.cpp">
+      <PrecompiledHeader>Create</PrecompiledHeader>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\Assets\Fonts\BMKkubulimTTF.ttf" />
+    <None Include="..\Assets\Fonts\HMKMRHD.TTF" />
+    <None Include="..\Assets\Meshes\12221_Cat_v1_l3.mtl" />
+    <None Include="..\Assets\Meshes\12221_Cat_v1_l3.obj" />
+    <None Include="..\Assets\Meshes\Apple\Bitten_Apple_tgyociqpa_Mid_2K_BaseColor.uasset" />
+    <None Include="..\Assets\Meshes\Apple\Freshly_Bitten_Apple_tgzpdhlpa_Mid_2K_BaseColor.uasset" />
+    <None Include="..\Assets\Meshes\Apple\MatID_1.001.uasset" />
+    <None Include="..\Assets\Meshes\Apple\MatID_1.uasset" />
+    <None Include="..\Assets\Meshes\Apple\NewMaterial.uasset" />
+    <None Include="..\Assets\Meshes\Apple\NewMaterial_1.uasset" />
+    <None Include="..\Assets\Meshes\Apple\NewMaterial_2.uasset" />
+    <None Include="..\Assets\Meshes\Apple\NewMaterial_3.uasset" />
+    <None Include="..\Assets\Meshes\Apple\apple_mid.uasset" />
+    <None Include="..\Assets\Meshes\Apple\bitten_apple_mid.uasset" />
+    <None Include="..\Assets\Meshes\Apple\brick_wall_001_diffuse_1k.uasset" />
+    <None Include="..\Assets\Meshes\Apple\brick_wall_001_nor_dx_1k.uasset" />
+    <None Include="..\Assets\Meshes\Apple\tiled_floor_001_diffuse_1k.uasset" />
+    <None Include="..\Assets\Meshes\Apple\tiled_floor_001_nor_dx_1k.uasset" />
+    <None Include="..\Assets\Meshes\arm_graphics.dds" />
+    <None Include="..\Assets\Meshes\blade.dds" />
+    <None Include="..\Assets\Meshes\clear.dds" />
+    <None Include="..\Assets\Meshes\cvoidPlaque.dds" />
+    <None Include="..\Assets\Meshes\foil_n.dds" />
+    <None Include="..\Assets\Meshes\glass.dds" />
+    <None Include="..\Assets\Meshes\mars_2020_01.dds" />
+    <None Include="..\Assets\Meshes\mars_2020_01_n.dds" />
+    <None Include="..\Assets\Meshes\mars_2020_02.dds" />
+    <None Include="..\Assets\Meshes\mars_2020_02_n.dds" />
+    <None Include="..\Assets\Meshes\mars_2020_03.dds" />
+    <None Include="..\Assets\Meshes\mars_2020_04.dds" />
+    <None Include="..\Assets\Meshes\mars_2020_05.dds" />
+    <None Include="..\Assets\Meshes\mars_2020_05_n.dds" />
+    <None Include="..\Assets\Meshes\mars_2020_05_r.dds" />
+    <None Include="..\Assets\Meshes\mars_2020_06.dds" />
+    <None Include="..\Assets\Meshes\mars_2020_06_n.dds" />
+    <None Include="..\Assets\Meshes\mars_2020_07_BLACKOUT.dds" />
+    <None Include="..\Assets\Meshes\mars_2020_hub.dds" />
+    <None Include="..\Assets\Meshes\mars_2020_hub_n.dds" />
+    <None Include="..\Assets\Meshes\mars_2020_spring_n.dds" />
+    <None Include="..\Assets\Meshes\model.bin" />
+    <None Include="..\Assets\Meshes\model.mtl" />
+    <None Include="..\Assets\Meshes\model.obj" />
+    <None Include="..\Assets\Meshes\nameplate.dds" />
+    <None Include="..\Assets\Meshes\sample_handling_door.dds" />
+    <None Include="..\Assets\Scenes\Presentation1.Scene" />
+    <None Include="..\Assets\Scenes\Presentation2.Scene" />
+    <None Include="..\Assets\Scenes\Test_00100.scene" />
+    <None Include="..\Assets\Scenes\Test_00500.scene" />
+    <None Include="..\Assets\Scenes\Test_01000.scene" />
+    <None Include="..\Assets\Scenes\Test_02500.scene" />
+    <None Include="..\Assets\Scenes\Test_05000.scene" />
+    <None Include="..\Assets\Scenes\Test_10000.scene" />
+    <None Include="..\Assets\Scenes\Test_25000.scene" />
+    <None Include="..\Assets\Scenes\Test_50000.scene" />
+    <None Include="..\Assets\Shaders\Circle2D.hlsl" />
+    <None Include="..\Assets\Shaders\DepthPreviewProcess.hlsl" />
+    <None Include="..\Assets\Shaders\FXAAProcess.hlsl" />
+    <None Include="..\Assets\Shaders\FogProcess.hlsl" />
+    <None Include="..\Assets\Shaders\HiZCulling.hlsl" />
+    <None Include="..\Assets\Shaders\HiZDownsampleInit.hlsl" />
+    <None Include="..\Assets\Shaders\HiZDownsampleMip.hlsl" />
+    <None Include="..\Assets\Shaders\LightCulling.hlsl" />
+    <None Include="..\Assets\Shaders\LightCullingCountCopy.hlsl" />
+    <None Include="..\Assets\Shaders\LightCullingCounts.hlsl" />
+    <None Include="..\Assets\Shaders\Line.hlsl" />
+    <None Include="..\Assets\Shaders\Line2D.hlsl" />
+    <None Include="..\Assets\Shaders\NormalPreviewProcess.hlsl" />
+    <None Include="..\Assets\Shaders\PostOutline.hlsl" />
+    <None Include="..\Assets\Shaders\PreDepth.hlsl" />
+    <None Include="..\Assets\Shaders\PreOutline.hlsl" />
+    <None Include="..\Assets\Shaders\Quad.hlsl" />
+    <None Include="..\Assets\Shaders\Quad2D.hlsl" />
+    <None Include="..\Assets\Shaders\ShaderW0.hlsl" />
+    <None Include="..\Assets\Shaders\StaticMeshShader.hlsl" />
+    <None Include="..\Assets\Shaders\Triangle2D.hlsl" />
+    <None Include="..\Assets\Shaders\US_StaticMesh.hlsl" />
+    <None Include="..\Assets\Shaders\WorldAxis.hlsl" />
+    <None Include="..\Assets\Shaders\WorldGrid.hlsl" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="..\Assets\Meshes\arm_graphics.png" />
+    <Image Include="..\Assets\Meshes\blade.png" />
+    <Image Include="..\Assets\Meshes\clear.png" />
+    <Image Include="..\Assets\Meshes\cvoidPlaque.png" />
+    <Image Include="..\Assets\Meshes\foil_n.jpg" />
+    <Image Include="..\Assets\Meshes\foil_n.png" />
+    <Image Include="..\Assets\Meshes\glass.png" />
+    <Image Include="..\Assets\Meshes\mars_2020_01.png" />
+    <Image Include="..\Assets\Meshes\mars_2020_01_n.png" />
+    <Image Include="..\Assets\Meshes\mars_2020_02.png" />
+    <Image Include="..\Assets\Meshes\mars_2020_02_n.png" />
+    <Image Include="..\Assets\Meshes\mars_2020_03.png" />
+    <Image Include="..\Assets\Meshes\mars_2020_04.png" />
+    <Image Include="..\Assets\Meshes\mars_2020_05.png" />
+    <Image Include="..\Assets\Meshes\mars_2020_05_n.png" />
+    <Image Include="..\Assets\Meshes\mars_2020_05_r.png" />
+    <Image Include="..\Assets\Meshes\mars_2020_06.png" />
+    <Image Include="..\Assets\Meshes\mars_2020_06_n.png" />
+    <Image Include="..\Assets\Meshes\mars_2020_07_BLACKOUT.png" />
+    <Image Include="..\Assets\Meshes\mars_2020_hub.png" />
+    <Image Include="..\Assets\Meshes\mars_2020_hub_n.png" />
+    <Image Include="..\Assets\Meshes\mars_2020_spring_n.png" />
+    <Image Include="..\Assets\Meshes\nameplate.png" />
+    <Image Include="..\Assets\Meshes\sample_handling_door.png" />
+    <Image Include="..\Assets\Textures\Cat_bump.jpg" />
+    <Image Include="..\Assets\Textures\Cat_diffuse.jpg" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

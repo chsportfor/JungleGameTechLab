@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Runtime">
+      <UniqueIdentifier>{4995DAC4-B574-5960-BE8C-E4362AEBBFC1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Runtime\Launch">
+      <UniqueIdentifier>{B3329D15-9F00-911B-8894-014274016D80}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="GameEntryPoint.cpp" />
+    <ClCompile Include="GamePCH.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\Runtime\Launch\HitoriApp.manifest">
+      <Filter>Runtime\Launch</Filter>
+    </None>
+  </ItemGroup>
+</Project>

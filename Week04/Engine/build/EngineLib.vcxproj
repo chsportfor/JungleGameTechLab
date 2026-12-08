@@ -1,0 +1,466 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="ObjViewerDebug|x64">
+      <Configuration>ObjViewerDebug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="ObjViewerRelease|x64">
+      <Configuration>ObjViewerRelease</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{32CF8BD1-9E39-4048-E777-F1ED53211E9D}</ProjectGuid>
+    <IgnoreWarnCompileDuplicatedFilename>true</IgnoreWarnCompileDuplicatedFilename>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>EngineLib</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ObjViewerDebug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ObjViewerRelease|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='ObjViewerDebug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='ObjViewerRelease|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <OutDir>$(ProjectDir)..\bin\Debug\EngineLib\</OutDir>
+    <IntDir>$(ProjectDir)..\bin-int\Debug\EngineLib\</IntDir>
+    <TargetName>EngineLib</TargetName>
+    <TargetExt>.lib</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>$(ProjectDir)..\bin\Release\EngineLib\</OutDir>
+    <IntDir>$(ProjectDir)..\bin-int\Release\EngineLib\</IntDir>
+    <TargetName>EngineLib</TargetName>
+    <TargetExt>.lib</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ObjViewerDebug|x64'">
+    <OutDir>$(ProjectDir)..\bin\ObjViewerDebug\EngineLib\</OutDir>
+    <IntDir>$(ProjectDir)..\bin-int\ObjViewerDebug\EngineLib\</IntDir>
+    <TargetName>EngineLib</TargetName>
+    <TargetExt>.lib</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ObjViewerRelease|x64'">
+    <OutDir>$(ProjectDir)..\bin\ObjViewerRelease\EngineLib\</OutDir>
+    <IntDir>$(ProjectDir)..\bin-int\ObjViewerRelease\EngineLib\</IntDir>
+    <TargetName>EngineLib</TargetName>
+    <TargetExt>.lib</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>_DEBUG;IS_OBJ_VIEWER=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\EngineLib;..\packages\directxtk_desktop_2019.2025.10.28.2\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+      <MinimalRebuild>false</MinimalRebuild>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>false</RuntimeTypeInfo>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>NDEBUG;IS_OBJ_VIEWER=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\EngineLib;..\packages\directxtk_desktop_2019.2025.10.28.2\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <Optimization>Disabled</Optimization>
+      <MinimalRebuild>false</MinimalRebuild>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>false</RuntimeTypeInfo>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='ObjViewerDebug|x64'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>_DEBUG;IS_OBJ_VIEWER=1;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\EngineLib;..\packages\directxtk_desktop_2019.2025.10.28.2\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+      <MinimalRebuild>false</MinimalRebuild>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>false</RuntimeTypeInfo>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='ObjViewerRelease|x64'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>NDEBUG;IS_OBJ_VIEWER=1;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\EngineLib;..\packages\directxtk_desktop_2019.2025.10.28.2\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>false</RuntimeTypeInfo>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\Asset.h" />
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\Asset\FontAtlasAsset.h" />
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\Asset\Material.h" />
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\Asset\MeshGeometry.h" />
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\Asset\StaticMeshAsset.h" />
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\Asset\Texture2DAsset.h" />
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\AssetFile\AssetFile.h" />
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\AssetFile\AssetFileDocument.h" />
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\AssetFile\AssetFileJson.h" />
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\AssetFile\AssetFileSchema.h" />
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\AssetFile\FontAtlasAssetFile.h" />
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\AssetFile\MaterialAssetFile.h" />
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\AssetFile\StaticMeshAssetFile.h" />
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\AssetFile\Texture2DAssetFile.h" />
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\AssetManager.h" />
+    <ClInclude Include="..\EngineLib\Core\AssetSystem\HOW_TO_UPGRADE_UASSET.h" />
+    <ClInclude Include="..\EngineLib\Core\Container\TArray.h" />
+    <ClInclude Include="..\EngineLib\Core\Container\TMap.h" />
+    <ClInclude Include="..\EngineLib\Core\Container\TQueue.h" />
+    <ClInclude Include="..\EngineLib\Core\Container\TSet.h" />
+    <ClInclude Include="..\EngineLib\Core\Container\TSparseArray.h" />
+    <ClInclude Include="..\EngineLib\Core\Container\TSparseArray.inl" />
+    <ClInclude Include="..\EngineLib\Core\Core.h" />
+    <ClInclude Include="..\EngineLib\Core\FrameTimer.h" />
+    <ClInclude Include="..\EngineLib\Core\IO\FileManager.h" />
+    <ClInclude Include="..\EngineLib\Core\IO\JsonUtil.h" />
+    <ClInclude Include="..\EngineLib\Core\Math\Color.h" />
+    <ClInclude Include="..\EngineLib\Core\Math\FBoundingBox.h" />
+    <ClInclude Include="..\EngineLib\Core\Math\Frustum.h" />
+    <ClInclude Include="..\EngineLib\Core\Math\MathUtility.h" />
+    <ClInclude Include="..\EngineLib\Core\Math\Matrix.h" />
+    <ClInclude Include="..\EngineLib\Core\Math\Quat.h" />
+    <ClInclude Include="..\EngineLib\Core\Math\Rotator.h" />
+    <ClInclude Include="..\EngineLib\Core\Math\Transform.h" />
+    <ClInclude Include="..\EngineLib\Core\Math\Vector.h" />
+    <ClInclude Include="..\EngineLib\Core\Name.h" />
+    <ClInclude Include="..\EngineLib\Core\Object\ObejctID.h" />
+    <ClInclude Include="..\EngineLib\Core\Object\Object.h" />
+    <ClInclude Include="..\EngineLib\Core\Object\Object.inl" />
+    <ClInclude Include="..\EngineLib\Core\Object\ObjectArray.h" />
+    <ClInclude Include="..\EngineLib\Core\Object\ObjectFactory.h" />
+    <ClInclude Include="..\EngineLib\Core\Object\ObjectFactory.inl" />
+    <ClInclude Include="..\EngineLib\Core\Object\Objectiterator.h" />
+    <ClInclude Include="..\EngineLib\Core\Object\PropertyInfo.h" />
+    <ClInclude Include="..\EngineLib\Core\Object\WeakObjectPtr.h" />
+    <ClInclude Include="..\EngineLib\Core\Pointer\SharedPointer.h" />
+    <ClInclude Include="..\EngineLib\Core\Serialization\Archive.h" />
+    <ClInclude Include="..\EngineLib\Core\enum.h" />
+    <ClInclude Include="..\EngineLib\Editor\AssetDragDrop.h" />
+    <ClInclude Include="..\EngineLib\Editor\AssetPropertyPanel.h" />
+    <ClInclude Include="..\EngineLib\Editor\Console.h" />
+    <ClInclude Include="..\EngineLib\Editor\ContentBrowser.h" />
+    <ClInclude Include="..\EngineLib\Editor\EditorCommands.h" />
+    <ClInclude Include="..\EngineLib\Editor\EditorSetting.h" />
+    <ClInclude Include="..\EngineLib\Editor\EditorUIManager.h" />
+    <ClInclude Include="..\EngineLib\Editor\FEditorViewportClient.h" />
+    <ClInclude Include="..\EngineLib\Editor\FViewport.h" />
+    <ClInclude Include="..\EngineLib\Editor\Gizmo.h" />
+    <ClInclude Include="..\EngineLib\Editor\ObjViewer.h" />
+    <ClInclude Include="..\EngineLib\Editor\OverlayStat.h" />
+    <ClInclude Include="..\EngineLib\Editor\SSplitter.h" />
+    <ClInclude Include="..\EngineLib\Editor\SSplitterH.h" />
+    <ClInclude Include="..\EngineLib\Editor\SSplitterV.h" />
+    <ClInclude Include="..\EngineLib\Editor\SWindow.h" />
+    <ClInclude Include="..\EngineLib\Engine\Actor.h" />
+    <ClInclude Include="..\EngineLib\Engine\Assets\Importers\AssetImporter.h" />
+    <ClInclude Include="..\EngineLib\Engine\Assets\Importers\BuiltinAssetImporter.h" />
+    <ClInclude Include="..\EngineLib\Engine\Assets\Importers\FontAtlasImporter.h" />
+    <ClInclude Include="..\EngineLib\Engine\Assets\Importers\MaterialImporter.h" />
+    <ClInclude Include="..\EngineLib\Engine\Assets\Importers\StaticMeshImporter.h" />
+    <ClInclude Include="..\EngineLib\Engine\Assets\Importers\Texture2DImporter.h" />
+    <ClInclude Include="..\EngineLib\Engine\Assets\InitializeAssets.h" />
+    <ClInclude Include="..\EngineLib\Engine\Assets\ObjImporter.h" />
+    <ClInclude Include="..\EngineLib\Engine\Assets\StaticMesh.h" />
+    <ClInclude Include="..\EngineLib\Engine\Components\ActorComponent.h" />
+    <ClInclude Include="..\EngineLib\Engine\Components\BillboardComponent.h" />
+    <ClInclude Include="..\EngineLib\Engine\Components\NameComponent.h" />
+    <ClInclude Include="..\EngineLib\Engine\Components\ParticleSubUVComponent.h" />
+    <ClInclude Include="..\EngineLib\Engine\Components\PrimitiveComponent.h" />
+    <ClInclude Include="..\EngineLib\Engine\Components\SceneComponent.h" />
+    <ClInclude Include="..\EngineLib\Engine\Components\UMeshComponent.h" />
+    <ClInclude Include="..\EngineLib\Engine\Components\UStaticMeshComponent.h" />
+    <ClInclude Include="..\EngineLib\Engine\Picking.h" />
+    <ClInclude Include="..\EngineLib\Engine\SceneManager.h" />
+    <ClInclude Include="..\EngineLib\Engine\Serialization\PropertyJson.h" />
+    <ClInclude Include="..\EngineLib\Engine\Serialization\SceneData.h" />
+    <ClInclude Include="..\EngineLib\Engine\StaticMeshActor.h" />
+    <ClInclude Include="..\EngineLib\Engine\World.h" />
+    <ClInclude Include="..\EngineLib\Platform\InputState.h" />
+    <ClInclude Include="..\EngineLib\Platform\WindowApplication.h" />
+    <ClInclude Include="..\EngineLib\Platform\WindowsBinArchive.h" />
+    <ClInclude Include="..\EngineLib\Rendering\BuiltinAssetNames.h" />
+    <ClInclude Include="..\EngineLib\Rendering\Camera.h" />
+    <ClInclude Include="..\EngineLib\Rendering\FontResource.h" />
+    <ClInclude Include="..\EngineLib\Rendering\GraphicsPipeline.h" />
+    <ClInclude Include="..\EngineLib\Rendering\Primitives\Circle.h" />
+    <ClInclude Include="..\EngineLib\Rendering\Primitives\Cube.h" />
+    <ClInclude Include="..\EngineLib\Rendering\Primitives\GizmoArrow.h" />
+    <ClInclude Include="..\EngineLib\Rendering\Primitives\Primitives.h" />
+    <ClInclude Include="..\EngineLib\Rendering\Primitives\Sphere.h" />
+    <ClInclude Include="..\EngineLib\Rendering\Primitives\Triangle.h" />
+    <ClInclude Include="..\EngineLib\Rendering\RenderInfo.h" />
+    <ClInclude Include="..\EngineLib\Rendering\RenderView.h" />
+    <ClInclude Include="..\EngineLib\Rendering\Renderer.h" />
+    <ClInclude Include="..\EngineLib\Rendering\RenderingPipeline.h" />
+    <ClInclude Include="..\EngineLib\Rendering\TextMesh.h" />
+    <ClInclude Include="..\EngineLib\Rendering\VertexType.h" />
+    <ClInclude Include="..\EngineLib\Rendering\pipelines\FCircle2DGraphicsPipeline.h" />
+    <ClInclude Include="..\EngineLib\Rendering\pipelines\FFullscreenGraphicsPipeline.h" />
+    <ClInclude Include="..\EngineLib\Rendering\pipelines\FLine2DGraphicsPipeline.h" />
+    <ClInclude Include="..\EngineLib\Rendering\pipelines\FLineGraphicsPipeline.h" />
+    <ClInclude Include="..\EngineLib\Rendering\pipelines\FMeshGraphicsPipeline.h" />
+    <ClInclude Include="..\EngineLib\Rendering\pipelines\FMeshShaderConstants.h" />
+    <ClInclude Include="..\EngineLib\Rendering\pipelines\FQuadGraphicsPipeline.h" />
+    <ClInclude Include="..\EngineLib\Rendering\pipelines\FStencilMarkGraphicsPipeline.h" />
+    <ClInclude Include="..\EngineLib\Rendering\pipelines\FStencilOutlineGraphicsPipeline.h" />
+    <ClInclude Include="..\EngineLib\Rendering\pipelines\FTextGraphicsPipeline.h" />
+    <ClInclude Include="..\EngineLib\Rendering\pipelines\FTriangle2DGraphicsPipeline.h" />
+    <ClInclude Include="..\EngineLib\Rendering\pipelines\FWorldAxisGraphicsPipeline.h" />
+    <ClInclude Include="..\EngineLib\Rendering\pipelines\FWorldGridGraphicsPipeline.h" />
+    <ClInclude Include="..\EngineLib\ThirdParty\ImGui\imconfig.h" />
+    <ClInclude Include="..\EngineLib\ThirdParty\ImGui\imgui.h" />
+    <ClInclude Include="..\EngineLib\ThirdParty\ImGui\imgui_impl_dx11.h" />
+    <ClInclude Include="..\EngineLib\ThirdParty\ImGui\imgui_impl_win32.h" />
+    <ClInclude Include="..\EngineLib\ThirdParty\ImGui\imgui_internal.h" />
+    <ClInclude Include="..\EngineLib\ThirdParty\ImGui\imstb_rectpack.h" />
+    <ClInclude Include="..\EngineLib\ThirdParty\ImGui\imstb_textedit.h" />
+    <ClInclude Include="..\EngineLib\ThirdParty\ImGui\imstb_truetype.h" />
+    <ClInclude Include="..\EngineLib\ThirdParty\Json\json.hpp" />
+    <ClInclude Include="..\EngineLib\UMeshComponent.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\EngineLib\Core\AssetSystem\Asset.cpp" />
+    <ClCompile Include="..\EngineLib\Core\AssetSystem\Asset\FontAtlasAsset.cpp" />
+    <ClCompile Include="..\EngineLib\Core\AssetSystem\Asset\Material.cpp" />
+    <ClCompile Include="..\EngineLib\Core\AssetSystem\Asset\StaticMeshAsset.cpp" />
+    <ClCompile Include="..\EngineLib\Core\AssetSystem\Asset\Texture2DAsset.cpp" />
+    <ClCompile Include="..\EngineLib\Core\AssetSystem\AssetFile\AssetFile.cpp" />
+    <ClCompile Include="..\EngineLib\Core\AssetSystem\AssetFile\AssetFileSchema.cpp" />
+    <ClCompile Include="..\EngineLib\Core\AssetSystem\AssetFile\FontAtlasAssetFile.cpp" />
+    <ClCompile Include="..\EngineLib\Core\AssetSystem\AssetFile\MaterialAssetFile.cpp" />
+    <ClCompile Include="..\EngineLib\Core\AssetSystem\AssetFile\StaticMeshAssetFile.cpp" />
+    <ClCompile Include="..\EngineLib\Core\AssetSystem\AssetFile\Texture2DAssetFile.cpp" />
+    <ClCompile Include="..\EngineLib\Core\AssetSystem\AssetManager.cpp" />
+    <ClCompile Include="..\EngineLib\Core\Core.cpp" />
+    <ClCompile Include="..\EngineLib\Core\IO\FileManager.cpp" />
+    <ClCompile Include="..\EngineLib\Core\IO\JsonUtil.cpp" />
+    <ClCompile Include="..\EngineLib\Core\Math\MathUtility.cpp" />
+    <ClCompile Include="..\EngineLib\Core\Math\Matrix.cpp" />
+    <ClCompile Include="..\EngineLib\Core\Math\Quat.cpp" />
+    <ClCompile Include="..\EngineLib\Core\Math\Vector.cpp" />
+    <ClCompile Include="..\EngineLib\Core\Name.cpp" />
+    <ClCompile Include="..\EngineLib\Core\Object\Object.cpp" />
+    <ClCompile Include="..\EngineLib\Core\Object\ObjectFactory.cpp" />
+    <ClCompile Include="..\EngineLib\Core\Object\WeakObjectPtr.cpp" />
+    <ClCompile Include="..\EngineLib\Editor\AssetDragDrop.cpp" />
+    <ClCompile Include="..\EngineLib\Editor\AssetPropertyPanel.cpp" />
+    <ClCompile Include="..\EngineLib\Editor\Console.cpp" />
+    <ClCompile Include="..\EngineLib\Editor\ContentBrowser.cpp" />
+    <ClCompile Include="..\EngineLib\Editor\ContentBrowserCreation.cpp" />
+    <ClCompile Include="..\EngineLib\Editor\ContentBrowserDeletion.cpp" />
+    <ClCompile Include="..\EngineLib\Editor\EditorUIManager.cpp" />
+    <ClCompile Include="..\EngineLib\Editor\FEditorViewportClient.cpp" />
+    <ClCompile Include="..\EngineLib\Editor\FViewport.cpp" />
+    <ClCompile Include="..\EngineLib\Editor\Gizmo.cpp" />
+    <ClCompile Include="..\EngineLib\Editor\ObjViewer.cpp" />
+    <ClCompile Include="..\EngineLib\Editor\OverlayStat.cpp" />
+    <ClCompile Include="..\EngineLib\Editor\SSplitter.cpp" />
+    <ClCompile Include="..\EngineLib\Editor\SSplitterH.cpp" />
+    <ClCompile Include="..\EngineLib\Editor\SSplitterV.cpp" />
+    <ClCompile Include="..\EngineLib\Editor\SWindow.cpp" />
+    <ClCompile Include="..\EngineLib\Engine\Actor.cpp" />
+    <ClCompile Include="..\EngineLib\Engine\Assets\Importers\AssetImporter.cpp" />
+    <ClCompile Include="..\EngineLib\Engine\Assets\Importers\BuiltinAssetImporter.cpp" />
+    <ClCompile Include="..\EngineLib\Engine\Assets\Importers\FontAtlasImporter.cpp" />
+    <ClCompile Include="..\EngineLib\Engine\Assets\Importers\MaterialImporter.cpp" />
+    <ClCompile Include="..\EngineLib\Engine\Assets\Importers\StaticMeshImporter.cpp" />
+    <ClCompile Include="..\EngineLib\Engine\Assets\Importers\Texture2DImporter.cpp" />
+    <ClCompile Include="..\EngineLib\Engine\Assets\InitializeAssets.cpp" />
+    <ClCompile Include="..\EngineLib\Engine\Assets\ObjImporter.cpp" />
+    <ClCompile Include="..\EngineLib\Engine\Components\ActorComponent.cpp" />
+    <ClCompile Include="..\EngineLib\Engine\Components\BillboardComponent.cpp" />
+    <ClCompile Include="..\EngineLib\Engine\Components\NameComponent.cpp" />
+    <ClCompile Include="..\EngineLib\Engine\Components\ParticleSubUVComponent.cpp" />
+    <ClCompile Include="..\EngineLib\Engine\Components\PrimitiveComponent.cpp" />
+    <ClCompile Include="..\EngineLib\Engine\Components\SceneComponent.cpp" />
+    <ClCompile Include="..\EngineLib\Engine\Components\UMeshComponent.cpp" />
+    <ClCompile Include="..\EngineLib\Engine\Components\UStaticMeshComponent.cpp" />
+    <ClCompile Include="..\EngineLib\Engine\Picking.cpp" />
+    <ClCompile Include="..\EngineLib\Engine\SceneManager.cpp" />
+    <ClCompile Include="..\EngineLib\Engine\Serialization\SceneData.cpp" />
+    <ClCompile Include="..\EngineLib\Engine\StaticMeshActor.cpp" />
+    <ClCompile Include="..\EngineLib\Engine\World.cpp" />
+    <ClCompile Include="..\EngineLib\Platform\WindowsBinArchive.cpp" />
+    <ClCompile Include="..\EngineLib\Rendering\FontResource.cpp" />
+    <ClCompile Include="..\EngineLib\Rendering\GraphicsPipeline.cpp" />
+    <ClCompile Include="..\EngineLib\Rendering\Renderer.cpp" />
+    <ClCompile Include="..\EngineLib\Rendering\RenderingPipeline.cpp" />
+    <ClCompile Include="..\EngineLib\Rendering\TextMesh.cpp" />
+    <ClCompile Include="..\EngineLib\Rendering\pipelines\FCircle2DGraphicsPipeline.cpp" />
+    <ClCompile Include="..\EngineLib\Rendering\pipelines\FFullscreenGraphicsPipeline.cpp" />
+    <ClCompile Include="..\EngineLib\Rendering\pipelines\FLine2DGraphicsPipeline.cpp" />
+    <ClCompile Include="..\EngineLib\Rendering\pipelines\FLineGraphicsPipeline.cpp" />
+    <ClCompile Include="..\EngineLib\Rendering\pipelines\FMeshGraphicsPipeline.cpp" />
+    <ClCompile Include="..\EngineLib\Rendering\pipelines\FQuadGraphicsPipeline.cpp" />
+    <ClCompile Include="..\EngineLib\Rendering\pipelines\FStencilMarkGraphicsPipeline.cpp" />
+    <ClCompile Include="..\EngineLib\Rendering\pipelines\FStencilOutlineGraphicsPipeline.cpp" />
+    <ClCompile Include="..\EngineLib\Rendering\pipelines\FTextGraphicsPipeline.cpp" />
+    <ClCompile Include="..\EngineLib\Rendering\pipelines\FTriangle2DGraphicsPipeline.cpp" />
+    <ClCompile Include="..\EngineLib\Rendering\pipelines\FWorldAxisGraphicsPipeline.cpp" />
+    <ClCompile Include="..\EngineLib\Rendering\pipelines\FWorldGridGraphicsPipeline.cpp" />
+    <ClCompile Include="..\EngineLib\ThirdParty\ImGui\imgui.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\ThirdParty\ImGui\imgui_demo.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\ThirdParty\ImGui\imgui_draw.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\ThirdParty\ImGui\imgui_impl_dx11.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\ThirdParty\ImGui\imgui_impl_win32.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\ThirdParty\ImGui\imgui_tables.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="..\EngineLib\ThirdParty\ImGui\imgui_widgets.cpp">
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\EngineLib\Assets\Engine\Materials\Default.uasset" />
+    <None Include="..\EngineLib\Assets\Engine\Primitives\Circle.uasset" />
+    <None Include="..\EngineLib\Assets\Engine\Primitives\Cube.uasset" />
+    <None Include="..\EngineLib\Assets\Engine\Primitives\Fullscreen.uasset" />
+    <None Include="..\EngineLib\Assets\Engine\Primitives\GizmoArrow.uasset" />
+    <None Include="..\EngineLib\Assets\Engine\Primitives\Quad.uasset" />
+    <None Include="..\EngineLib\Assets\Engine\Primitives\Sphere.uasset" />
+    <None Include="..\EngineLib\Assets\Engine\Primitives\Triangle.uasset" />
+    <None Include="..\EngineLib\Assets\Engine\Textures\White.uasset" />
+    <None Include="..\EngineLib\Assets\Fonts\KoreanFullAtlas.uasset" />
+    <None Include="..\EngineLib\Assets\SceneData\22.Scene" />
+    <None Include="..\EngineLib\Assets\SceneData\McQueenTest.Scene" />
+    <None Include="..\EngineLib\Assets\SceneData\Test.Scene" />
+    <None Include="..\EngineLib\Assets\SceneData\khaha.Scene" />
+    <None Include="..\EngineLib\Assets\SceneData\zzzz.Scene" />
+    <None Include="..\EngineLib\Assets\StaticMeshes\McQueen\McQueen.obj" />
+    <None Include="..\EngineLib\Assets\StaticMeshes\McQueen\McQueen.pmesh" />
+    <None Include="..\EngineLib\Assets\StaticMeshes\McQueen\cube.obj" />
+    <None Include="..\EngineLib\Assets\StaticMeshes\McQueen_1\McQueen.obj" />
+    <None Include="..\EngineLib\Assets\StaticMeshes\McQueen_1\McQueen.pmesh" />
+    <None Include="..\EngineLib\Assets\Textures\CubeTextureSample.uasset" />
+    <None Include="..\EngineLib\Assets\Textures\EarthTexture.uasset" />
+    <None Include="..\EngineLib\Assets\Textures\Explosion_Alpha.uasset" />
+    <None Include="..\EngineLib\Assets\Textures\LoadingScreen.uasset" />
+    <None Include="..\EngineLib\Config\editor.ini" />
+    <None Include="..\EngineLib\Config\imgui.ini" />
+    <None Include="..\EngineLib\Resources\Fonts\KoreanFullAtlas.json" />
+    <None Include="..\EngineLib\Resources\Fonts\KoreanFullAtlas.png" />
+    <None Include="..\EngineLib\Resources\Fonts\consola.ttf" />
+    <None Include="..\EngineLib\Resources\Fonts\consolab.ttf" />
+    <None Include="..\EngineLib\Resources\Fonts\consolai.ttf" />
+    <None Include="..\EngineLib\Resources\Fonts\consolaz.ttf" />
+    <None Include="..\EngineLib\Resources\Fonts\malgun.ttf" />
+    <None Include="..\EngineLib\Resources\Fonts\malgunbd.ttf" />
+    <None Include="..\EngineLib\Resources\Fonts\malgunsl.ttf" />
+    <None Include="..\EngineLib\Shaders\Circle2D.hlsl" />
+    <None Include="..\EngineLib\Shaders\Fullscreen.hlsl" />
+    <None Include="..\EngineLib\Shaders\Line.hlsl" />
+    <None Include="..\EngineLib\Shaders\Line2D.hlsl" />
+    <None Include="..\EngineLib\Shaders\Mesh.hlsl" />
+    <None Include="..\EngineLib\Shaders\Quad.hlsl" />
+    <None Include="..\EngineLib\Shaders\Text.hlsl" />
+    <None Include="..\EngineLib\Shaders\Triangle2D.hlsl" />
+    <None Include="..\EngineLib\Shaders\WorldAxis.hlsl" />
+    <None Include="..\EngineLib\Shaders\WorldGrid.hlsl" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

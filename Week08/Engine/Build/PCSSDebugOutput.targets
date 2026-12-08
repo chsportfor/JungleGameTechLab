@@ -1,0 +1,1 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003"><ItemDefinitionGroup><Link><OutputFile>$(OutDir)HitoriEditorPCSSDebug.exe</OutputFile><ProgramDatabaseFile>$(OutDir)HitoriEditorPCSSDebug.pdb</ProgramDatabaseFile></Link></ItemDefinitionGroup></Project>

@@ -1,0 +1,277 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="..">
+      <UniqueIdentifier>{61705900-4DFC-870B-B6AA-880BA255880B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="..\Programs">
+      <UniqueIdentifier>{FB684725-671E-C01A-F012-BAF15CC7B61E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="..\Programs\Benchmark">
+      <UniqueIdentifier>{75199A13-E185-550E-AA79-ED6B16A57776}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="..\Programs\Executable">
+      <UniqueIdentifier>{CC5ABA08-B854-E35A-A1C1-796B8D5A49C7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="..\Programs\ObjViewer">
+      <UniqueIdentifier>{1766F8E6-83D2-B3E1-4CC6-4B3FB8F1D549}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="..\ThirdParty">
+      <UniqueIdentifier>{7BAA66BB-E76A-E2F1-B0A5-2B6F1C2527CE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="..\ThirdParty\ImNeoSequencer">
+      <UniqueIdentifier>{EDD39D9B-D98E-8D47-8246-06926EE0D7D7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ContentDrawer">
+      <UniqueIdentifier>{0576AA90-7136-26C7-3A71-6F44A6F06AA3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Details">
+      <UniqueIdentifier>{6BE03A6A-D7BF-B905-E0D7-44DC4C362067}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="EditorControls">
+      <UniqueIdentifier>{80EE6D66-6CBC-616C-5550-D29241BD3DD1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="EditorUI">
+      <UniqueIdentifier>{CAF89038-B6C5-EB43-DFDE-D9EBCB0A21D2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Gizmo">
+      <UniqueIdentifier>{2B753F0D-9789-67BE-600B-0B1ECCDE63EF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="HitoriEd">
+      <UniqueIdentifier>{7D688997-6935-E4A2-924E-D24A7E7A1931}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="LevelEditor">
+      <UniqueIdentifier>{A4A34224-1059-BB19-994D-B5F00502B21D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="LevelEditor\MultipleViewports">
+      <UniqueIdentifier>{7203EA65-DE1B-D18F-A7C8-602913A06529}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="LevelEditor\MultipleViewports\Adapter">
+      <UniqueIdentifier>{E264A5E0-4E29-A4D0-178F-D49A83124006}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="LevelEditor\MultipleViewports\Core">
+      <UniqueIdentifier>{0A1F09B5-F65A-0C1F-5F6D-24164BC8B439}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="MapTools">
+      <UniqueIdentifier>{34ECC1C1-20B9-1CCD-49D2-0A7535FE515B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Outliner">
+      <UniqueIdentifier>{37F4D5A8-23C1-30B4-4CDA-1E5C38066642}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="OutputLog">
+      <UniqueIdentifier>{9823C5CD-048E-7944-4DCC-2AEAB9755799}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Rendering">
+      <UniqueIdentifier>{E3AE1F7C-4F19-D4F2-9857-85980401B247}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Sequence">
+      <UniqueIdentifier>{7EACDA83-6A79-358F-9392-23377FBE6A1D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Settings">
+      <UniqueIdentifier>{F63FCA8A-E20C-2596-0B26-133EF7515A24}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Viewports">
+      <UniqueIdentifier>{18376477-84A1-18EE-CDDF-C9933989F642}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\Programs\Benchmark\BenchmarkApp.h">
+      <Filter>..\Programs\Benchmark</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Programs\Executable\ExecutableApp.h">
+      <Filter>..\Programs\Executable</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Programs\ObjViewer\ObjViewerApp.h">
+      <Filter>..\Programs\ObjViewer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ThirdParty\ImNeoSequencer\imgui_neo_internal.h">
+      <Filter>..\ThirdParty\ImNeoSequencer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ThirdParty\ImNeoSequencer\imgui_neo_sequencer.h">
+      <Filter>..\ThirdParty\ImNeoSequencer</Filter>
+    </ClInclude>
+    <ClInclude Include="ContentDrawer\ContentDrawerPanel.h">
+      <Filter>ContentDrawer</Filter>
+    </ClInclude>
+    <ClInclude Include="Details\DetailsPanel.h">
+      <Filter>Details</Filter>
+    </ClInclude>
+    <ClInclude Include="EditorControls\EditorControlsPanel.h">
+      <Filter>EditorControls</Filter>
+    </ClInclude>
+    <ClInclude Include="EditorEntryPoint.h" />
+    <ClInclude Include="EditorUI\EditorCommand.h">
+      <Filter>EditorUI</Filter>
+    </ClInclude>
+    <ClInclude Include="EditorUI\EditorPanel.h">
+      <Filter>EditorUI</Filter>
+    </ClInclude>
+    <ClInclude Include="EditorUI\EditorUI.h">
+      <Filter>EditorUI</Filter>
+    </ClInclude>
+    <ClInclude Include="EditorUI\ImGuiRenderer.h">
+      <Filter>EditorUI</Filter>
+    </ClInclude>
+    <ClInclude Include="EditorUI\ShowFlagUI.h">
+      <Filter>EditorUI</Filter>
+    </ClInclude>
+    <ClInclude Include="Gizmo\Gizmo.h">
+      <Filter>Gizmo</Filter>
+    </ClInclude>
+    <ClInclude Include="Gizmo\GizmoRenderer.h">
+      <Filter>Gizmo</Filter>
+    </ClInclude>
+    <ClInclude Include="HitoriEd\Editor.h">
+      <Filter>HitoriEd</Filter>
+    </ClInclude>
+    <ClInclude Include="HitoriEd\EditorDragDrop.h">
+      <Filter>HitoriEd</Filter>
+    </ClInclude>
+    <ClInclude Include="HitoriEd\EditorEngine.h">
+      <Filter>HitoriEd</Filter>
+    </ClInclude>
+    <ClInclude Include="HitoriEd\EditorFileUtils.h">
+      <Filter>HitoriEd</Filter>
+    </ClInclude>
+    <ClInclude Include="HitoriEd\EditorResourcePaths.h">
+      <Filter>HitoriEd</Filter>
+    </ClInclude>
+    <ClInclude Include="HitoriEd\EditorViewportClient.h">
+      <Filter>HitoriEd</Filter>
+    </ClInclude>
+    <ClInclude Include="HitoriEd\PlayInEditorDataTypes.h">
+      <Filter>HitoriEd</Filter>
+    </ClInclude>
+    <ClInclude Include="LevelEditor\LevelEditorToolbar.h">
+      <Filter>LevelEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="LevelEditor\MultipleViewports\Adapter\MultipleViewportsAdapter.h">
+      <Filter>LevelEditor\MultipleViewports\Adapter</Filter>
+    </ClInclude>
+    <ClInclude Include="LevelEditor\MultipleViewports\Adapter\MultipleViewportsAdapterTypes.h">
+      <Filter>LevelEditor\MultipleViewports\Adapter</Filter>
+    </ClInclude>
+    <ClInclude Include="LevelEditor\MultipleViewports\Core\MultipleViewports.h">
+      <Filter>LevelEditor\MultipleViewports\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="LevelViewportLayout.h" />
+    <ClInclude Include="MapTools\MapWallGenerator.h">
+      <Filter>MapTools</Filter>
+    </ClInclude>
+    <ClInclude Include="Outliner\OutlinerPanel.h">
+      <Filter>Outliner</Filter>
+    </ClInclude>
+    <ClInclude Include="OutputLog\OutputLogPanel.h">
+      <Filter>OutputLog</Filter>
+    </ClInclude>
+    <ClInclude Include="Rendering\GridRenderer.h">
+      <Filter>Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="Rendering\OutLineRenderer.h">
+      <Filter>Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="Rendering\Outline.h">
+      <Filter>Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="Sequence\SequencePanel.h">
+      <Filter>Sequence</Filter>
+    </ClInclude>
+    <ClInclude Include="Settings\SettingsPanel.h">
+      <Filter>Settings</Filter>
+    </ClInclude>
+    <ClInclude Include="Viewports\ViewportsPanel.h">
+      <Filter>Viewports</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\Programs\Benchmark\BenchmarkApp.cpp">
+      <Filter>..\Programs\Benchmark</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Programs\Executable\ExecutableApp.cpp">
+      <Filter>..\Programs\Executable</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Programs\ObjViewer\ObjViewerApp.cpp">
+      <Filter>..\Programs\ObjViewer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ThirdParty\ImNeoSequencer\imgui_neo_internal.cpp">
+      <Filter>..\ThirdParty\ImNeoSequencer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ThirdParty\ImNeoSequencer\imgui_neo_sequencer.cpp">
+      <Filter>..\ThirdParty\ImNeoSequencer</Filter>
+    </ClCompile>
+    <ClCompile Include="ContentDrawer\ContentDrawerPanel.cpp">
+      <Filter>ContentDrawer</Filter>
+    </ClCompile>
+    <ClCompile Include="Details\DetailsPanel.cpp">
+      <Filter>Details</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorControls\EditorControlsPanel.cpp">
+      <Filter>EditorControls</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorEntryPoint.cpp" />
+    <ClCompile Include="EditorPCH.cpp" />
+    <ClCompile Include="EditorUI\EditorCommand.cpp">
+      <Filter>EditorUI</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorUI\EditorUI.cpp">
+      <Filter>EditorUI</Filter>
+    </ClCompile>
+    <ClCompile Include="EditorUI\ImGuiRenderer.cpp">
+      <Filter>EditorUI</Filter>
+    </ClCompile>
+    <ClCompile Include="Gizmo\Gizmo.cpp">
+      <Filter>Gizmo</Filter>
+    </ClCompile>
+    <ClCompile Include="Gizmo\GizmoRenderer.cpp">
+      <Filter>Gizmo</Filter>
+    </ClCompile>
+    <ClCompile Include="HitoriEd\EditorEngine.cpp">
+      <Filter>HitoriEd</Filter>
+    </ClCompile>
+    <ClCompile Include="HitoriEd\EditorFileUtils.cpp">
+      <Filter>HitoriEd</Filter>
+    </ClCompile>
+    <ClCompile Include="HitoriEd\EditorViewportClient.cpp">
+      <Filter>HitoriEd</Filter>
+    </ClCompile>
+    <ClCompile Include="HitoriEd\PlayLevel.cpp">
+      <Filter>HitoriEd</Filter>
+    </ClCompile>
+    <ClCompile Include="LevelEditor\LevelEditorToolbar.cpp">
+      <Filter>LevelEditor</Filter>
+    </ClCompile>
+    <ClCompile Include="LevelEditor\MultipleViewports\Adapter\MultipleViewportsAdapter.cpp">
+      <Filter>LevelEditor\MultipleViewports\Adapter</Filter>
+    </ClCompile>
+    <ClCompile Include="LevelEditor\MultipleViewports\Core\MultipleViewports.cpp">
+      <Filter>LevelEditor\MultipleViewports\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="MapTools\MapWallGenerator.cpp">
+      <Filter>MapTools</Filter>
+    </ClCompile>
+    <ClCompile Include="Outliner\OutlinerPanel.cpp">
+      <Filter>Outliner</Filter>
+    </ClCompile>
+    <ClCompile Include="OutputLog\OutputLogPanel.cpp">
+      <Filter>OutputLog</Filter>
+    </ClCompile>
+    <ClCompile Include="Rendering\GridRenderer.cpp">
+      <Filter>Rendering</Filter>
+    </ClCompile>
+    <ClCompile Include="Rendering\OutLineRenderer.cpp">
+      <Filter>Rendering</Filter>
+    </ClCompile>
+    <ClCompile Include="Sequence\SequencePanel.cpp">
+      <Filter>Sequence</Filter>
+    </ClCompile>
+    <ClCompile Include="Settings\SettingsPanel.cpp">
+      <Filter>Settings</Filter>
+    </ClCompile>
+    <ClCompile Include="Viewports\ViewportsPanel.cpp">
+      <Filter>Viewports</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="EngineProject.rc" />
+  </ItemGroup>
+</Project>

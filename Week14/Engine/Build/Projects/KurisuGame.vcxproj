@@ -1,0 +1,238 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Shipping|x64">
+      <Configuration>Shipping</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{02CE487E-EE85-8ACB-578D-6327436425BC}</ProjectGuid>
+    <IgnoreWarnCompileDuplicatedFilename>true</IgnoreWarnCompileDuplicatedFilename>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>KurisuGame</RootNamespace>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>$(ProjectDir)..\Bin\Debug-windows-x86_64\</OutDir>
+    <IntDir>$(ProjectDir)..\Intermediate\Debug-windows-x86_64\KurisuGame\</IntDir>
+    <TargetName>KurisuGame</TargetName>
+    <TargetExt>.exe</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+    <OutDir>$(ProjectDir)..\Bin\Release-windows-x86_64\</OutDir>
+    <IntDir>$(ProjectDir)..\Intermediate\Release-windows-x86_64\KurisuGame\</IntDir>
+    <TargetName>KurisuGame</TargetName>
+    <TargetExt>.exe</TargetExt>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">
+    <LinkIncremental>false</LinkIncremental>
+    <OutDir>$(ProjectDir)..\Bin\Shipping-windows-x86_64\</OutDir>
+    <IntDir>$(ProjectDir)..\Intermediate\Shipping-windows-x86_64\KurisuGame\</IntDir>
+    <TargetName>KurisuGame</TargetName>
+    <TargetExt>.exe</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>EnginePCH.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_DEBUG;_DEBUG;PX_DEBUG=1;PX_CHECKED=1;NV_CLOTH_ENABLE_CUDA=0;NV_CLOTH_ENABLE_DX11=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\..\Source\ThirdParty\PhysX\4.1\include;..\..\Source\ThirdParty\NvCloth\1.1.6\include;..\..\Source\ThirdParty\RecastNavigation\1.6.0\include;..\..\Source\ThirdParty\RecastNavigation\1.6.0\include\recastnavigation;..\..\Source;..\..\Source\Runtime;..\Generated\Runtime;..\..\Source\ThirdParty\stb;..\..\Source\ThirdParty\json;..\..\Source\ThirdParty\lua\src;..\..\Source\ThirdParty\sol2\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+      <MinimalRebuild>false</MinimalRebuild>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_DEBUG;_DEBUG;PX_DEBUG=1;PX_CHECKED=1;NV_CLOTH_ENABLE_CUDA=0;NV_CLOTH_ENABLE_DX11=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\..\Source\ThirdParty\PhysX\4.1\include;..\..\Source\ThirdParty\NvCloth\1.1.6\include;..\..\Source\ThirdParty\RecastNavigation\1.6.0\include;..\..\Source\ThirdParty\RecastNavigation\1.6.0\include\recastnavigation;..\..\Source;..\..\Source\Runtime;..\Generated\Runtime;..\..\Source\ThirdParty\stb;..\..\Source\ThirdParty\json;..\..\Source\ThirdParty\lua\src;..\..\Source\ThirdParty\sol2\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>PhysX_64.lib;PhysXCommon_64.lib;PhysXFoundation_64.lib;PhysXCooking_64.lib;PhysXExtensions_static_64.lib;PhysXPvdSDK_static_64.lib;PhysXVehicle_static_64.lib;PhysXCharacterKinematic_static_64.lib;NvClothDEBUG_x64.lib;Recast-d.lib;Detour-d.lib;DetourCrowd-d.lib;DetourTileCache-d.lib;DebugUtils-d.lib;d3d11.lib;dxgi.lib;dxguid.lib;d3dcompiler.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>..\..\Source\ThirdParty\PhysX\4.1\lib\x64\debug;..\..\Source\ThirdParty\NvCloth\1.1.6\lib\x64\debug;..\..\Source\ThirdParty\RecastNavigation\1.6.0\lib\x64\debug;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>/SOURCELINK:"$(IntDir)sourcelink.json" %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+    <Manifest>
+      <AdditionalManifestFiles>../../Source/Runtime/Launch/KurisuApp.manifest;%(AdditionalManifestFiles)</AdditionalManifestFiles>
+    </Manifest>
+    <PreBuildEvent>
+      <Command>powershell.exe -NoProfile -ExecutionPolicy Bypass -File "..\..\Setup\CrashDump\GenerateSourceLink.ps1" -OutputPath "$(IntDir)sourcelink.json"</Command>
+    </PreBuildEvent>
+    <PostBuildEvent>
+      <Command>copy /B /Y "..\..\Source\ThirdParty\PhysX\4.1\lib\x64\debug\PhysX_64.dll" "..\Bin\Debug-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\PhysX\4.1\lib\x64\debug\PhysXCommon_64.dll" "..\Bin\Debug-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\PhysX\4.1\lib\x64\debug\PhysXFoundation_64.dll" "..\Bin\Debug-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\PhysX\4.1\lib\x64\debug\PhysXCooking_64.dll" "..\Bin\Debug-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\NvCloth\1.1.6\lib\x64\debug\NvClothDEBUG_x64.dll" "..\Bin\Debug-windows-x86_64"</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>EnginePCH.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_RELEASE;NDEBUG;PX_PROFILE=1;NV_CLOTH_ENABLE_CUDA=0;NV_CLOTH_ENABLE_DX11=0;RC_DISABLE_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\..\Source\ThirdParty\PhysX\4.1\include;..\..\Source\ThirdParty\NvCloth\1.1.6\include;..\..\Source\ThirdParty\RecastNavigation\1.6.0\include;..\..\Source\ThirdParty\RecastNavigation\1.6.0\include\recastnavigation;..\..\Source;..\..\Source\Runtime;..\Generated\Runtime;..\..\Source\ThirdParty\stb;..\..\Source\ThirdParty\json;..\..\Source\ThirdParty\lua\src;..\..\Source\ThirdParty\sol2\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Full</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_RELEASE;NDEBUG;PX_PROFILE=1;NV_CLOTH_ENABLE_CUDA=0;NV_CLOTH_ENABLE_DX11=0;RC_DISABLE_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\..\Source\ThirdParty\PhysX\4.1\include;..\..\Source\ThirdParty\NvCloth\1.1.6\include;..\..\Source\ThirdParty\RecastNavigation\1.6.0\include;..\..\Source\ThirdParty\RecastNavigation\1.6.0\include\recastnavigation;..\..\Source;..\..\Source\Runtime;..\Generated\Runtime;..\..\Source\ThirdParty\stb;..\..\Source\ThirdParty\json;..\..\Source\ThirdParty\lua\src;..\..\Source\ThirdParty\sol2\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <AdditionalDependencies>PhysX_64.lib;PhysXCommon_64.lib;PhysXFoundation_64.lib;PhysXCooking_64.lib;PhysXExtensions_static_64.lib;PhysXPvdSDK_static_64.lib;PhysXVehicle_static_64.lib;PhysXCharacterKinematic_static_64.lib;NvCloth_x64.lib;Recast.lib;Detour.lib;DetourCrowd.lib;DetourTileCache.lib;DebugUtils.lib;d3d11.lib;dxgi.lib;dxguid.lib;d3dcompiler.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>..\..\Source\ThirdParty\PhysX\4.1\lib\x64\profile;..\..\Source\ThirdParty\NvCloth\1.1.6\lib\x64\release;..\..\Source\ThirdParty\RecastNavigation\1.6.0\lib\x64\release;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>/SOURCELINK:"$(IntDir)sourcelink.json" %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+    <Manifest>
+      <AdditionalManifestFiles>../../Source/Runtime/Launch/KurisuApp.manifest;%(AdditionalManifestFiles)</AdditionalManifestFiles>
+    </Manifest>
+    <PreBuildEvent>
+      <Command>powershell.exe -NoProfile -ExecutionPolicy Bypass -File "..\..\Setup\CrashDump\GenerateSourceLink.ps1" -OutputPath "$(IntDir)sourcelink.json"</Command>
+    </PreBuildEvent>
+    <PostBuildEvent>
+      <Command>copy /B /Y "..\..\Source\ThirdParty\PhysX\4.1\lib\x64\profile\PhysX_64.dll" "..\Bin\Release-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\PhysX\4.1\lib\x64\profile\PhysXCommon_64.dll" "..\Bin\Release-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\PhysX\4.1\lib\x64\profile\PhysXFoundation_64.dll" "..\Bin\Release-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\PhysX\4.1\lib\x64\profile\PhysXCooking_64.dll" "..\Bin\Release-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\NvCloth\1.1.6\lib\x64\release\NvCloth_x64.dll" "..\Bin\Release-windows-x86_64"</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>EnginePCH.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_RELEASE;ENGINE_SHIPPING;NDEBUG;PX_PROFILE=1;NV_CLOTH_ENABLE_CUDA=0;NV_CLOTH_ENABLE_DX11=0;RC_DISABLE_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\..\Source\ThirdParty\PhysX\4.1\include;..\..\Source\ThirdParty\NvCloth\1.1.6\include;..\..\Source\ThirdParty\RecastNavigation\1.6.0\include;..\..\Source\ThirdParty\RecastNavigation\1.6.0\include\recastnavigation;..\..\Source;..\..\Source\Runtime;..\Generated\Runtime;..\..\Source\ThirdParty\stb;..\..\Source\ThirdParty\json;..\..\Source\ThirdParty\lua\src;..\..\Source\ThirdParty\sol2\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;UNICODE;_UNICODE;SOL_ALL_SAFETIES_ON=1;ENGINE_PLATFORM_WINDOWS;ENGINE_RELEASE;ENGINE_SHIPPING;NDEBUG;PX_PROFILE=1;NV_CLOTH_ENABLE_CUDA=0;NV_CLOTH_ENABLE_DX11=0;RC_DISABLE_ASSERTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>..\..\Source\ThirdParty\PhysX\4.1\include;..\..\Source\ThirdParty\NvCloth\1.1.6\include;..\..\Source\ThirdParty\RecastNavigation\1.6.0\include;..\..\Source\ThirdParty\RecastNavigation\1.6.0\include\recastnavigation;..\..\Source;..\..\Source\Runtime;..\Generated\Runtime;..\..\Source\ThirdParty\stb;..\..\Source\ThirdParty\json;..\..\Source\ThirdParty\lua\src;..\..\Source\ThirdParty\sol2\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <AdditionalDependencies>PhysX_64.lib;PhysXCommon_64.lib;PhysXFoundation_64.lib;PhysXCooking_64.lib;PhysXExtensions_static_64.lib;PhysXPvdSDK_static_64.lib;PhysXVehicle_static_64.lib;PhysXCharacterKinematic_static_64.lib;NvCloth_x64.lib;Recast.lib;Detour.lib;DetourCrowd.lib;DetourTileCache.lib;DebugUtils.lib;d3d11.lib;dxgi.lib;dxguid.lib;d3dcompiler.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>..\..\Source\ThirdParty\PhysX\4.1\lib\x64\profile;..\..\Source\ThirdParty\NvCloth\1.1.6\lib\x64\release;..\..\Source\ThirdParty\RecastNavigation\1.6.0\lib\x64\release;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>/SOURCELINK:"$(IntDir)sourcelink.json" %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+    <ProjectReference>
+    </ProjectReference>
+    <Manifest>
+      <AdditionalManifestFiles>../../Source/Runtime/Launch/KurisuApp.manifest;%(AdditionalManifestFiles)</AdditionalManifestFiles>
+    </Manifest>
+    <PreBuildEvent>
+      <Command>powershell.exe -NoProfile -ExecutionPolicy Bypass -File "..\..\Setup\CrashDump\GenerateSourceLink.ps1" -OutputPath "$(IntDir)sourcelink.json"</Command>
+    </PreBuildEvent>
+    <PostBuildEvent>
+      <Command>copy /B /Y "..\..\Source\ThirdParty\PhysX\4.1\lib\x64\profile\PhysX_64.dll" "..\Bin\Shipping-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\PhysX\4.1\lib\x64\profile\PhysXCommon_64.dll" "..\Bin\Shipping-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\PhysX\4.1\lib\x64\profile\PhysXFoundation_64.dll" "..\Bin\Shipping-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\PhysX\4.1\lib\x64\profile\PhysXCooking_64.dll" "..\Bin\Shipping-windows-x86_64"
+copy /B /Y "..\..\Source\ThirdParty\NvCloth\1.1.6\lib\x64\release\NvCloth_x64.dll" "..\Bin\Shipping-windows-x86_64"</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\Source\Game\GameEntryPoint.cpp" />
+    <ClCompile Include="..\..\Source\Game\GamePCH.cpp">
+      <PrecompiledHeader>Create</PrecompiledHeader>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\..\Source\Runtime\Launch\KurisuApp.manifest" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="..\..\Source\Game\Resources\KurisuGame.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="KurisuEngine.vcxproj">
+      <Project>{1E19F22F-0A7C-81D4-B301-BA8A9F434D57}</Project>
+      <UseLibraryDependencyInputs>true</UseLibraryDependencyInputs>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
